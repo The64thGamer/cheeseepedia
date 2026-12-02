@@ -41,7 +41,11 @@
     "<a href=\"http://youtube.com/post/UgkxTJJUdwfpBILP4M82CncynLc19ykMmzJU?si=dD5Dwnx27liIHLaw\">http://youtube.com/post/UgkxTJJUdwfpBILP4M82CncynLc19ykMmzJU?si=dD5Dwnx27liIHLaw/</a>",
     "<a href=\"https://www.youtube.com/watch?v=VmQbZn6w_bY/</a>",
     "https://www.youtube.com/watch?v=AhSTGP95Gsg",
-    "https://www.facebook.com/share/p/1bYuaJEfpo/"
+    "https://www.facebook.com/share/p/1bYuaJEfpo/",
+    " https://eztrak.cagis.org/CitizenAccess/CAGIS/CAGISReport.aspx Permit: 26HAM-PMT-001558",
+    " https://eztrak.cagis.org/CitizenAccess/CAGIS/CAGISReport.aspx Permit: 26HAM-PMT-005084",
+    "https://www.facebook.com/share/p/1EVAZ7LDFu/",
+    "https://www.youtube.com/watch?v=pO4nUYcLOes"
   ],
   "storeNumber": "561",
   "sqft": "10,406",
@@ -348,7 +352,7 @@
     },
     {
       "n": "Teenage Mutant Ninja Turtles (2018)",
-      "s": "2018-00-00",
+      "s": "2018-08-00",
       "e": "2019-09-22"
     },
     {
@@ -511,7 +515,7 @@
   "remodels": [
     {
       "n": "SPT 1980's Remodel Program",
-      "s": "1989-00-00"
+      "s": "1988-00-00"
     },
     {
       "n": "SPT 1990's Remodel Program",
@@ -546,7 +550,8 @@
     {
       "n": "Classic Stage",
       "s": "1981-11-11",
-      "e": "1991-05-02"
+      "e": "1991-05-02",
+      "desc": ""
     },
     {
       "n": "Concept Unification Stage (3-Stage)",
@@ -568,5 +573,373 @@
   "type": "Locations",
   "tags": [
     "ShowBiz Pizza Place"
+  ],
+  "fixtures": [
+    {
+      "n": "Chuck E. Cheese (1988 Portrait)",
+      "desc": "",
+      "s": "1988-00-00",
+      "e": "1992-00-00"
+    },
+    {
+      "n": "Helen Henny (1988 Portrait)",
+      "desc": "",
+      "s": "1988-00-00",
+      "e": "1992-00-00"
+    },
+    {
+      "n": "Mr. Munch (1988 Portrait)",
+      "desc": "",
+      "s": "1988-00-00",
+      "e": "1992-00-00"
+    },
+    {
+      "n": "Jasper T. Jowls (1988 Portrait)",
+      "desc": "",
+      "s": "1988-00-00",
+      "e": "1992-00-00"
+    },
+    {
+      "n": "Pasqually (1988 Portrait)",
+      "desc": "",
+      "s": "1988-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "'Prizes / Gifts' (Neon Sign)",
+      "desc": "",
+      "s": "1988-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "'Salad Bar' (Neon Sign)",
+      "desc": "",
+      "s": "1988-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "'Order' (Neon Sign)",
+      "desc": "",
+      "s": "1988-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "'Yellow Submarine Sandwich' (CD Award)",
+      "desc": "Silver Award",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "'I've-a-Gotta-Da-Pizza' (CD Award)",
+      "desc": "Silver Award",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "'Bad Dog' (CD Award)",
+      "desc": "Silver Award",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "'Brawn In The USA' (CD Award)",
+      "desc": "Silver Award",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "'Saturday Night Retriever' (CD Award)",
+      "desc": "Silver Award",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Artifact Shelves",
+      "desc": "Sports Theme, Music Theme",
+      "s": "1996-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Ballpark (SPT Décor)",
+      "desc": "",
+      "s": "1996-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Cheese Guitar (SPT Décor)",
+      "desc": "x2, one in showroom, one in Salad Bar/Beverage section removed by 2002",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Broadway (SPT Décor)",
+      "desc": "",
+      "s": "1996-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Wall Sconce Planters (SPT Décor)",
+      "desc": "",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Dinner Lights",
+      "desc": "",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Wild West (Magazine)",
+      "desc": "",
+      "s": "1996-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "GQ Chuck E. Charming (Magazine)",
+      "desc": "",
+      "s": "1996-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Golf (Magazine)",
+      "desc": "",
+      "s": "1996-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Rolling Stone (Magazine)",
+      "desc": "",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Show Room Signs (SPT Signage)",
+      "desc": "",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Big City (1991 Postcard)",
+      "desc": "Replaced by 'Tropics (1991 Postcard) in 2002",
+      "s": "1992-00-00",
+      "e": "2002-00-00"
+    },
+    {
+      "n": "Tropics (1991 Postcard)",
+      "desc": "Relocated in 2002 where 'Big City (1991 Postcard)' originally was located.",
+      "s": "1992-00-00",
+      "e": "2002-00-00"
+    },
+    {
+      "n": "Hollywood (1991 Postcard)",
+      "desc": "",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Italy (1991 Postcard)",
+      "desc": "",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Big City (2001 Postcard)",
+      "desc": "Installed in 2002 where 'Tropics (1991)' originally was located, formerly in the Salad Bar / Beverage section.",
+      "s": "2002-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Star Cap Round Logo (SPT Signage)",
+      "desc": "",
+      "s": "1992-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Our Promise To Deliver Entrance Sign (SPT Signage)",
+      "desc": "",
+      "s": "1996-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Sepia Tone (SPT Décor)",
+      "desc": "",
+      "s": "1996-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Toddler Zone Sandbox (CEC Décor)",
+      "desc": "",
+      "s": "2002-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "'Chuck E. Cheese's Pizza' - Letters / Logo (SPT Exterior Signage)",
+      "desc": "",
+      "s": "1989-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "'Chuck E. Cheese's' - 'Cool Chuck' Logo (CEC Exterior Signage)",
+      "desc": "",
+      "s": "2008-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Chuck E. Cheese's' - Letters / Thumb Logo (C Cap) (CEC Exterior Signage)",
+      "desc": "Damaged during storm",
+      "s": "1996-00-00",
+      "e": "2008-00-00"
+    },
+    {
+      "n": "Tennis (Magazine)",
+      "desc": "",
+      "s": "1996-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Basketball (Magazine)",
+      "desc": "",
+      "s": "1996-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "TIME Space Race (Magazine)",
+      "desc": "",
+      "s": "1996-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "Soccer (Magazine)",
+      "desc": "",
+      "s": "1996-00-00",
+      "e": "2009-00-00"
+    },
+    {
+      "n": "2005 Costume Portrait (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Rub Token For Good Luck!' Token (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "Cool Chuck Logo (CEC Signage)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Grand Marshal of Games' (CEC Décor)",
+      "desc": "Sent to Eastgate",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "Chuck E. (1999 Portrait)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "PBS Kids Sponsorship (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "CEC Warhol - Quad (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "Red CEC Tickets (CEC Décor)",
+      "desc": "x4, 2 sent to Eastgate",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Where A Kid Can Be A Kid.' Token (CEC Décor)",
+      "desc": "x3",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Fresly Made Pizza' (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'The King of Cool' (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Ambassador of Fun' (CEC Décor)",
+      "desc": "Sent to Eastgate",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "Salad Farm Jasper (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "Salad Farm Chuck E. (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Smiles' (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Memories' (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Play' (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Family' (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Winning' (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Friends' (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    },
+    {
+      "n": "'Celebration' (CEC Décor)",
+      "desc": "",
+      "s": "2009-00-00",
+      "e": "2019-09-22"
+    }
   ]
 }

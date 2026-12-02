@@ -1,34 +1,38 @@
 {
-    "title": "Lodi, CA (550 S Cherokee Lane)",
-    "storeNumber": "",
-    "startDate": "1982-09-26",
-    "endDate": "1983-00-00",
-    "remodels": [
-        {
-            "n": "PTT Standard Layout",
-            "s": "1982-09-26"
-        }
-    ],
-    "stages": [
-        {
-            "n": "Balcony Stage",
-            "s": "1982-09-26",
-            "e": "1983-00-00"
-        }
-    ],
-    "franchisees": [],
-    "attractions": [],
-    "sqft": "",
-    "latitudeLongitude": [
-        "38.1120527",
-        "-121.2604017"
-    ],
-    "citations": [],
-    "contributors": [],
-    "downloadLinks": [],
-    "pageThumbnailFile": "bhe1myxk02en7uiy.avif",
-    "type": "Locations",
-    "tags": [
-        "Pizza Time Theatre"
-    ]
+  "title": "Lodi, CA (550 S Cherokee Lane)",
+  "storeNumber": "",
+  "startDate": "1982-09-26",
+  "endDate": "1983-00-00",
+  "remodels": [
+    {
+      "n": "PTT Standard Layout",
+      "s": "1982-09-26"
+    }
+  ],
+  "stages": [
+    {
+      "n": "Balcony Stage",
+      "s": "1982-09-26",
+      "e": "1983-00-00"
+    }
+  ],
+  "franchisees": [],
+  "attractions": [],
+  "sqft": "",
+  "latitudeLongitude": [
+    "38.1120527",
+    "-121.2604017"
+  ],
+  "citations": [
+    "https://records.lodi.gov/WebLink/DocView.aspx?id=7008&dbid=0&repo=CITY-RECORDS"
+  ],
+  "contributors": [
+    "CECmodesto81"
+  ],
+  "downloadLinks": [],
+  "pageThumbnailFile": "3w1r03p4lo52tev5",
+  "type": "Locations",
+  "tags": [
+    "Pizza Time Theatre"
+  ]
 }

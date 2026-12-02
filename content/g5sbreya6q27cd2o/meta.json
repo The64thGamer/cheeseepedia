@@ -1,18 +1,18 @@
 {
   "title": "Granada Hills, CA (16269 San Fernando Mission)",
   "storeNumber": "",
-  "startDate": "1981-00-00",
+  "startDate": "1982-00-00",
   "endDate": "2021-03-01",
   "remodels": [
     {
       "n": "PTT Standard Layout",
-      "s": "1981-00-00"
+      "s": "1982-00-00"
     }
   ],
   "stages": [
     {
       "n": "Balcony Stage",
-      "s": "1981-00-00",
+      "s": "1982-00-00",
       "e": "0000-00-00",
       "desc": "One of many installed in California."
     },

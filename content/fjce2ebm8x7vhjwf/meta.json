@@ -1,7 +1,8 @@
 {
   "title": "Captain Andy",
   "contributors": [
-    "Kathydra"
+    "Kathydra",
+    "bluefaceproductions"
   ],
   "citations": [
     "https://youtu.be/N9dm8NZh8PQ?si=a4jhzaqZWES4_Dxy&t=363",
@@ -12,7 +13,13 @@
   "credits": [],
   "type": "Animatronics",
   "tags": [
-    "Unknown Manufacturers",
-    "Captain Andy's Rivertowne"
-  ]
+    "Captain Andy's Rivertowne",
+    "Captain Andy"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "startDate": "1981-00-00",
+  "endDate": ""
 }

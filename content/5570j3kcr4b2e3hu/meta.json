@@ -1,18 +1,18 @@
 {
   "title": "Columbus, OH (5842 Columbus Square)",
   "storeNumber": "",
-  "startDate": "1982-01-00",
+  "startDate": "1981-12-29",
   "endDate": "1991-11-00",
   "remodels": [
     {
       "n": "PTT Standard Layout",
-      "s": "1982-01-00"
+      "s": "1982-12-29"
     }
   ],
   "stages": [
     {
       "n": "Balcony Stage",
-      "s": "1982-01-00",
+      "s": "1981-12-29",
       "e": "0000-00-00"
     },
     {
@@ -24,7 +24,7 @@
   "franchisees": [
     {
       "n": "Electronic Theatre Restaurants, Inc.",
-      "s": "1982-01-00",
+      "s": "1981-12-29",
       "e": "0000-00-00"
     }
   ],

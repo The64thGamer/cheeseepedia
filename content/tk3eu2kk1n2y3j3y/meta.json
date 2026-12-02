@@ -1,25 +1,25 @@
 {
   "title": "Pasadena, TX (4111 Fairmont Pkwy)",
   "storeNumber": "",
-  "startDate": "1982-06-00",
-  "endDate": "1984-00-00",
+  "startDate": "1982-06-15",
+  "endDate": "1984-12-00",
   "remodels": [
     {
       "n": "PTT Standard Layout",
-      "s": "1982-06-00"
+      "s": "1982-06-15"
     }
   ],
   "stages": [
     {
       "n": "Balcony Stage",
-      "s": "1982-06-00",
-      "e": "1984-00-00"
+      "s": "1982-06-15",
+      "e": "1984-12-00"
     }
   ],
   "franchisees": [
     {
       "n": "Electronic Theatre Restaurants, Inc.",
-      "s": "1982-06-00",
+      "s": "1982-06-15",
       "e": "0000-00-00"
     }
   ],

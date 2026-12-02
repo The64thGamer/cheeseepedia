@@ -2,7 +2,7 @@
   "title": "Topeka, KS (1301 SW Gage Blvd)",
   "storeNumber": "",
   "startDate": "1980-12-01",
-  "endDate": "1985-00-00",
+  "endDate": "1985-11-24",
   "remodels": [
     {
       "n": "SPP Standard Layout",
@@ -13,7 +13,7 @@
     {
       "n": "Classic Stage",
       "s": "1980-12-01",
-      "e": "1985-00-00"
+      "e": "1985-11-24"
     }
   ],
   "franchisees": [],
@@ -24,7 +24,9 @@
     "-95.72677743"
   ],
   "citations": [],
-  "contributors": [],
+  "contributors": [
+    "Getretrofit"
+  ],
   "downloadLinks": [],
   "pageThumbnailFile": "pTJS5mhFi5y4Tvhlnx_k.avif",
   "type": "Locations",

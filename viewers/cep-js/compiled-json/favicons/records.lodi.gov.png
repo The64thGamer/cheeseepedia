@@ -1,0 +1,31 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+    <base href="/WebLink/" />
+    <meta http-equiv="Content-Style-Type" content="text/css"><meta http-equiv="Content-Script-Type" content="text/javascript"><link rel="SHORTCUT ICON" href="favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="./styles.css?v=11.0.2411.10" /> 
+    <style>.LoginSquare { background-image: url(images/WatermarkLogin.gif); }.LeftPanel, .DocViewerMainTable .LeftPanelContentDiv, .DocViewerMainTable .LeftPanelContentDivMobile { background-image: url(images/WatermarkSideNav.gif); }.DocumentPageToolbar8, .DocumentPageToolbar, .DocumentPageToolbar8Mobile, .DocumentPageToolbarMobile { background-image: url(images/docTBbg.gif); }</style><title>
+	Error
+</title></head>
+<body class="PageBackground ltr" dir='ltr'>
+    <div>
+        <!-- Logo image -->
+        <div class="TopBar actionBar">
+          <img style="z-index: 102; left: 9px; top: 7px" alt="Laserfiche Public Portal" src="images/LfWLLogo.gif" border="0" />
+        </div>
+        <div style="text-align: center; width: 50%; margin: auto; margin-top: 140px;">
+            <div dir='ltr' role="main" tabindex="0">
+                <p id="ErrorMsg" style="font-size: 24px; color: #555">Cookies are not enabled for this website.  Cookies must be enabled in order to sign in to WebLink.</p>
+                <p id="ErrorMsg2" style="margin-top: 30px;"></p>
+			</div>
+            
+            <div id="SignOutDiv" style="margin-top: 30px;">
+                <a style="padding-left: 15px; padding-right: 15px;" href="/WebLink/Login.aspx?showLogin=yes&">Sign Out</a>
+		    </div>
+		</div>        
+	</div>
+</body>
+</html>
