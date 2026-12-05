@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json, os, subprocess, sys, calendar, datetime
+import builtins, json, os, subprocess, sys, calendar, datetime
 from pathlib import Path
 import re, shutil, tempfile, html, io, heapq, secrets, string, sqlite3, time, threading
 import urllib.request, urllib.error, urllib.parse
@@ -20,7 +20,6 @@ OFFICIAL_CHANNELS = [
     "@animdude",
     "@SteelWoolStudios"
 ]
-
 #This list of channels is not an endorsement of any listed.
 #They are simply semi-popular channels that post mostly
 #CEC/RAE/animatronic centric videos that are worth tagging
@@ -95,7 +94,6 @@ FAN_CHANNELS = [
     "@premationstation",
     "@hallsofvallhalla",
     "@Cec.ptt45",
-    "@Dawko",
     "@JonnyBlox"
 ]
 
@@ -127,23 +125,20 @@ LINKEDIN_MIN_IMAGE_PX = 200
 LINKEDIN_URN_RE = re.compile(r"urn:li:(activity|ugcPost|share):(\d+)")
 LINKEDIN_REJECT_PREFIX = "li:"
 
-# (handle without @, tag/article title the posts get tagged with, first month to scan as YYYY-MM-DD)
 TWITTER_ACCOUNTS = [
     ("ChuckECheese", "Chuck E. Cheese Twitter Account", "2010-01-01"),
 ]
-# X blocks logins from Playwright-launched browsers, so we launch a normal Chrome ourselves
-# (no automation flags), you log in by hand once, and Playwright just attaches to it over CDP.
 TWITTER_CHROME_PROFILE = os.path.join(os.path.expanduser("~"), ".cep-twitter-chrome")
 TWITTER_CDP_PORT = 9222
-TWITTER_CHROME_PATH = ""          # set this if Chrome isn't found automatically
+TWITTER_CHROME_PATH = ""
 TWITTER_POST_TYPE = "Twitter Post"
 TWITTER_PHOTO_TYPE = "Photos"
 TWITTER_REJECT_PREFIX = "tw:"
 TWITTER_EPOCH_MS = 1288834974657
-TWITTER_WINDOW_DAYS = 31          # search window size; shrinks automatically if a window looks capped
-TWITTER_IDLE_LIMIT = 4            # scroll rounds with no new posts before a window is considered done
+TWITTER_WINDOW_DAYS = 31
+TWITTER_IDLE_LIMIT = 4
 TWITTER_SCROLL_WAIT_MS = 1800
-TWITTER_DELAY = (1.5, 3.5)        # pause between search windows
+TWITTER_DELAY = (1.5, 3.5)
 TWITTER_USE_SEARCH = False
 TWITTER_PROFILE_SCROLL_PX = (700, 1300)
 TWITTER_PROFILE_WAIT = (3.0, 7.0)
@@ -151,7 +146,7 @@ TWITTER_PROFILE_IDLE_LIMIT = 12
 TWITTER_PROFILE_LONG_BREAK_EVERY = 40
 TWITTER_PROFILE_LONG_BREAK = (20, 45)
 TWITTER_DETAIL_WORKERS = 4
-TWITTER_DETAIL_INTERVAL = 0.4     # min seconds between syndication requests (shared by all workers)
+TWITTER_DETAIL_INTERVAL = 0.4
 TWITTER_INCLUDE_REPLIES = True
 TWITTER_STATUS_RE = re.compile(r"/([A-Za-z0-9_]{1,15})/status/(\d+)")
 
@@ -180,7 +175,10 @@ URL_RE = re.compile(r"https?://\S+")
 MD_CHARS_RE = re.compile(r"[*_`#>\[\]!|]")
 DICT_TAG_FIELDS = ("remodels", "stages", "animatronics", "franchisees", "attractions", "credits")
 STRING_TAG_FIELDS = ("tags", "pages", "page")
-NO_TITLE_TAG_TYPES = {"videos", "photos", "reviews", "theories", "steam comment", "linkedin post", "twitter post"}
+MEDIA = {"photos", "videos"}
+META = {"reviews", "meta", "transcriptions"}
+SOCIAL_MEDIA = {LINKEDIN_POST_TYPE.lower(), TWITTER_POST_TYPE.lower(), "steam comment"}
+NO_TITLE_TAG_TYPES = MEDIA | SOCIAL_MEDIA | {"reviews", "theories"}
 BRACKET_TAG_RE = re.compile(r"\[([^\[\]]+)\](?!\()")
 STATE_CODE_RE = re.compile(r", ([A-Z]{2})(?= \(|$)")
 US_STATES = {
@@ -216,7 +214,7 @@ OUT_RECENT_FAN_VIDEOS = os.path.join(os.path.dirname(__file__), "..", "compiled-
 OUT_RECENT_OFFICIAL_VIDEOS = os.path.join(os.path.dirname(__file__), "..", "compiled-json/recentofficialvideos.json")
 RECENT_VIDEOS_COUNT = 15
 OUT_ANNIVERSARIES = os.path.join(os.path.dirname(__file__), "..", "compiled-json/anniversaries.json")
-ANNIVERSARY_EXCLUDE_TYPES = {'photos', 'videos', 'reviews', 'user', 'steam comment', 'theories', 'meta', 'transcriptions', "linkedin post", "twitter post"}
+ANNIVERSARY_EXCLUDE_TYPES = MEDIA | META | SOCIAL_MEDIA | {"user", "theories"}
 COMPILED_DIR = os.path.join(os.path.dirname(__file__), "..", "compiled-json")
 AVATAR_DIR = os.path.join(COMPILED_DIR, "avatars")
 NEWS_IMG_DIR = os.path.join(COMPILED_DIR, "images")
@@ -254,18 +252,17 @@ BADGE_TIERS = [
 ]
 THUMB_FIELD = "pageThumbnailVideo"
 THUMB_FILE_FIELD = "pageThumbnailFile"
-TAGGED_BY_TYPES = {"steam comment", "reviews", "videos", "photos", "transcriptions", "linkedin post", "twitter post"}
+TAGGED_BY_TYPES = MEDIA | SOCIAL_MEDIA | {"reviews", "transcriptions"}
 OUT_TAGGED_BY = os.path.join(os.path.dirname(__file__), "..", "compiled-json/taggedByIDs.json")
 THUMB_CANDIDATES = ["maxresdefault", "sddefault", "hqdefault", "mqdefault", "default"]
 PHOTO_SIM_BITS = 9
 PHOTO_HASH_CACHE = os.path.join(os.path.dirname(__file__), "..", "compiled-json/photo_hashes.json")
 OUT_REJECTED = os.path.join(os.path.dirname(__file__), "..", "permanent-json/rejected_videos.json")
 OUT_FAILED_THUMBS = os.path.join(os.path.dirname(__file__), "..", "permanent-json/failed_thumbnails.json")
-MEDIA_TYPES = {"Photos", "Videos"}
 ID_ALPHABET = string.ascii_lowercase + string.digits
 PREFETCH = 3
 MAX_SUGGESTIONS = 8
-NO_BODY_TAG_TYPES = {"transcriptions", "videos", "linkedin post", "twitter post"}
+NO_BODY_TAG_TYPES = (SOCIAL_MEDIA - {"steam comment"}) | {"videos", "transcriptions"}
 TAG_OPEN = "Open/Operating/In Production"
 TAG_CLOSED = "Closed/Shut Down/Production Stopped"
 
@@ -283,6 +280,68 @@ def yellow(t): return color(t, "33")
 def red(t): return color(t, "31")
 def cyan(t): return color(t, "36")
 def dim(t): return color(t, "2")
+def bold(t): return color(t, "1")
+
+
+BAR_WIDTH = 30
+LOAD_SHARE = 50
+PROGRESS_INTERVAL = 0.5
+progress = {"percent": 0, "label": "", "shown": False}
+print_lock = threading.RLock()
+
+
+def clear_bar():
+    with print_lock:
+        if progress["shown"]:
+            sys.stdout.write("\r\033[K")
+            sys.stdout.flush()
+            progress["shown"] = False
+
+
+def draw_bar():
+    with print_lock:
+        if not USE_COLOR or not progress["label"]:
+            return
+        percent = progress["percent"]
+        filled = percent * BAR_WIDTH // 100
+        sys.stdout.write(f"\r[{green('#' * filled)}{dim('-' * (BAR_WIDTH - filled))}] {bold(f'{percent:3d}%')} {progress['label']}\033[K")
+        sys.stdout.flush()
+        progress["shown"] = True
+
+
+def print(*args, **kwargs):
+    with print_lock:
+        clear_bar()
+        builtins.print(*args, **kwargs)
+        if kwargs.get("end", "\n") == "\n":
+            draw_bar()
+
+
+def set_label(label):
+    with print_lock:
+        clear_bar()
+        progress["label"] = label
+        draw_bar()
+
+
+def step(label, percent):
+    progress["percent"] = percent
+    set_label(label)
+
+
+def finish_progress():
+    step("Done", 100)
+    if progress["shown"]:
+        builtins.print()
+    progress.update(label="", shown=False)
+
+
+def change(verb, folder, detail="", tint=green):
+    print(f"{tint(verb.ljust(10))} {cyan(folder)}  {detail}".rstrip())
+
+
+def tally(*pairs):
+    return "  ".join(f"{bold(f'{n:,}')} {dim(label)}" for n, label in pairs)
 
 
 REMODEL_PIN_MAP = {
@@ -311,6 +370,7 @@ TRACKED_REMODELS = set(REMODEL_PIN_MAP.keys()) | {
 
 
 def ask(question):
+    clear_bar()
     try:
         return input(yellow(f"{question} [y/N] ")).strip().lower() in ("y", "yes")
     except EOFError:
@@ -331,12 +391,15 @@ def main():
         dedupe_photos()
         dedupe_linkedin_posts()
 
+    step("Loading articles", 0)
     search_db = new_search_db()
     articles, indexed, rows = load_articles(search_db)
     write_search_db(search_db, indexed, rows)
     copy_search_worker()
+    step("Channel handles", 50)
     fill_video_channel_handles(articles)
 
+    step("Building indexes", 60)
     title_to_id = build_title_to_id_map(articles)
     id_to_title = build_id_to_title_map(title_to_id)
     type_to_ids = build_type_to_ids(articles)
@@ -363,23 +426,17 @@ def main():
     stats = build_stats(articles, len(tags))
     write_json(stats, OUT_STATS)
 
-    print(green(f'Wrote {len(title_to_id)} titles -> {OUT_TITLE_TO_ID}'))
-    print(green(f'Wrote {len(id_to_title)} ids -> {OUT_ID_TO_TITLE}'))
-    print(green(f'Wrote {len(type_to_ids)} types -> {OUT_TYPE_TO_IDS}'))
-    print(green(f'Wrote {len(sort_keys)} sort keys -> {OUT_SORT_KEYS}'))
-    print(green(f'Wrote {len(tagged_by)} tagged-by lists -> {OUT_TAGGED_BY}'))
-    print(green(f'Wrote {len(tags)} tags -> {OUT_TAGS}'))
-    print(green(f'Wrote {len(id_tags)} articles with tags -> {OUT_ID_TO_TAGS}'))
-    print(green(f'Wrote {len(recent_fan)} recent fan videos -> {OUT_RECENT_FAN_VIDEOS}'))
-    print(green(f'Wrote {len(recent_official)} recent official videos -> {OUT_RECENT_OFFICIAL_VIDEOS}'))
-    print(green(f'Wrote {len(anniversaries)} anniversary days -> {OUT_ANNIVERSARIES}'))
-    print(green(f'Wrote {len(inventory)} inventory keys, {sum(len(v) for v in inventory.values())} entries -> {OUT_INVENTORY}'))
-    print(green(f'Wrote stats: {stats["photos"]} photos, {stats["videos"]} videos, {stats["articles"]} other, {stats["contributors"]} contributors, {stats["tags"]} tags -> {OUT_STATS}'))
+    print(f"{green('Indexed'.ljust(10))} " + tally((stats["photos"], "photos"), (stats["videos"], "videos"), (stats["social"], "social posts"), (stats["articles"], "other")))
+    print(" " * 11 + tally((stats["tags"], "tags"), (stats["contributors"], "contributors"), (len(sort_keys), "total pages")))
 
+    step("Discourse", 70)
     pull_discourse(articles)
+    step("Map pins", 80)
     build_map_pins(articles)
 
+    step("Site build", 90)
     run_solid_build()
+    finish_progress()
 
 
 def read_file(path, encoding="utf-8"):
@@ -410,14 +467,12 @@ def read_article(name):
         meta = {}
     indent = 2 if raw is not None and "\n" in raw.strip() else None
 
-    cleaned = False
     text, text_stamp = read_file(folder / "content.md")
     if text is not None and "\\" in text:
         text = text.replace("\\", "")
         (folder / "content.md").write_text(text, encoding="utf-8")
         text_stamp = time.time()
-        cleaned = True
-        print(yellow(f"Removed backslashes from: {folder / 'content.md'}"))
+        change("Cleaned", name, dim("removed backslashes"), yellow)
 
     old_path = folder / "old.md"
     if text and text.strip():
@@ -434,7 +489,6 @@ def read_article(name):
         "kind": kind,
         "indent": indent,
         "mtime": max(meta_stamp, text_stamp, old_stamp),
-        "cleaned": cleaned,
         "body_tags": extract_body_tags(body) if body and kind not in NO_BODY_TAG_TYPES else [],
     }
     return article, list(chunk_body(body)) if body else []
@@ -443,11 +497,16 @@ def read_article(name):
 def load_articles(con):
     with os.scandir(CONTENT_DIR) as it:
         names = sorted(e.name for e in it if e.is_dir())
-    articles, indexed, rows, cleaned = [], 0, 0, 0
+    articles, indexed, rows = [], 0, 0
+    loaded, last_update = 0, time.monotonic()
     with ThreadPoolExecutor(max_workers=IO_WORKERS) as executor:
         for start in range(0, len(names), SCAN_BATCH):
             for article, chunks in executor.map(read_article, names[start:start + SCAN_BATCH]):
-                cleaned += article["cleaned"]
+                loaded += 1
+                if time.monotonic() - last_update >= PROGRESS_INTERVAL:
+                    progress["percent"] = loaded * LOAD_SHARE // len(names)
+                    draw_bar()
+                    last_update = time.monotonic()
                 if article["meta"]:
                     articles.append(article)
                 if chunks:
@@ -457,9 +516,8 @@ def load_articles(con):
                     )
                     indexed += 1
                     rows += len(chunks)
-    if cleaned:
-        print(green(f"Cleaned backslashes in {cleaned} content.md file(s)."))
-    print(cyan(f"Scanned {len(names)} folders, {len(articles)} with readable meta"))
+    unread = len(names) - len(articles)
+    print(f"{green('Scanned'.ljust(10))} {tally((len(names), 'folders'))}" + (f"  {yellow(f'{unread} without readable meta')}" if unread else ""))
     return articles, indexed, rows
 
 
@@ -558,7 +616,6 @@ def write_search_db(con, articles, rows):
     con.close()
     os.makedirs(os.path.dirname(OUT_SEARCH_DB), exist_ok=True)
     write_bytes(data, OUT_SEARCH_DB)
-    print(green(f'Wrote search db: {articles} articles, {rows} chunks -> {OUT_SEARCH_DB}'))
 
 
 def copy_search_worker():
@@ -575,7 +632,6 @@ def copy_search_worker():
             print(red(f"Missing {src}"), file=sys.stderr)
             return
         write_bytes(src.read_bytes(), out_dir / name)
-    print(green(f"Copied search worker files -> {out_dir}"))
 
 
 def fts_query(text):
@@ -673,7 +729,7 @@ def build_tags(articles):
         seen = set()
         meta_tags = extract_meta_tags(a["meta"])
         article_tags = meta_tags + a["body_tags"]
-        if a["kind"] in ("photos", "videos"):
+        if a["kind"] in MEDIA:
             for tag in meta_tags:
                 article_tags += location_extras.get(tag.lower(), [])
         for tag in article_tags:
@@ -716,9 +772,9 @@ def force_image_thumbnails(articles):
             continue
         meta[THUMB_FILE_FIELD] = image
         changed.append(a)
+        change("Thumbnail", a["id"], dim(image))
     with ThreadPoolExecutor(max_workers=IO_WORKERS) as executor:
         list(executor.map(write_meta, changed))
-    print(green(f"Set {THUMB_FILE_FIELD} on {len(changed)} article(s)"))
 
 
 def build_tagged_by(tags, articles):
@@ -797,20 +853,17 @@ def fill_video_channel_handles(articles):
         vid = youtube_id(find_video_url(meta))
         if vid:
             todo.append((a, vid))
-    print(cyan(f"{len(todo)} videos missing a channel handle"))
     if not todo:
         return
-    filled = 0
     with ThreadPoolExecutor(max_workers=HANDLE_WORKERS) as executor:
         for (a, vid), handle in zip(todo, executor.map(fetch_channel_handle, [v for _, v in todo])):
             if handle is None:
+                change("Failed", a["id"], dim("no channel handle"), red)
                 continue
             a["meta"]["videoChannelHandle"] = handle
             a["indent"] = 2
             write_meta(a)
-            filled += 1
-            print(green(f"  {a['id']}: {handle or '(none)'}"))
-    print(green(f"Channel handles: {filled} filled, {len(todo) - filled} failed"))
+            change("Handle", a["id"], handle or dim("(none)"))
 
 
 def build_id_to_title_map(title_to_id):
@@ -894,7 +947,6 @@ def build_remodels(remodels):
 
 
 def build_map_pins(articles):
-    print(cyan(f"Scanning {len(articles)} articles for map pins..."))
 
     locations = []
     locations_with_remodels = 0
@@ -931,8 +983,7 @@ def build_map_pins(articles):
 
     write_json({'locations': locations}, OUT_MAP_PINS)
 
-    print(green(f"mapPins.json — {len(locations)} locations written"))
-    print(dim(f"  locations with tracked remodels: {locations_with_remodels}"))
+    print(f"{green('Map pins'.ljust(10))} {tally((len(locations), 'locations'), (locations_with_remodels, 'with remodels'))}")
 
 def build_inventory_index(articles):
     index = {}
@@ -963,13 +1014,13 @@ def build_inventory_index(articles):
 
 
 def build_stats(articles, tag_count):
-    counts = {"photos": 0, "videos": 0, "articles": 0}
+    counts = {"photos": 0, "videos": 0, "social": 0, "articles": 0}
     contributors = set()
     for a in articles:
         kind = a["kind"]
         if kind == 'user':
             continue
-        counts[kind if kind in ("photos", "videos") else "articles"] += 1
+        counts["social" if kind in SOCIAL_MEDIA else kind if kind in MEDIA else "articles"] += 1
         for name in a["meta"].get('contributors') or []:
             if isinstance(name, str) and name.strip():
                 contributors.add(name.strip())
@@ -1030,8 +1081,7 @@ def build_discourse_news():
 
     write_json(news, OUT_NEWS)
     write_json(recent, OUT_RECENT_TOPICS)
-    print(green(f"Wrote {len(news)} news topics -> {OUT_NEWS}"))
-    print(green(f"Wrote {len(recent)} recent non-news topics -> {OUT_RECENT_TOPICS}"))
+    print(f"{green('News'.ljust(10))} {tally((len(news), 'news topics'), (len(recent), 'recent topics'))}")
 
 
 def avatar_filename(name):
@@ -1208,7 +1258,6 @@ def grant_badge(username, badge_id):
 
 def award_badges(contributors):
     candidates = [e for e in contributors if e.get('fu') and e.get('count', 0) > 0]
-    print(cyan(f"Checking badges for {len(candidates)} matched contributors..."))
 
     with ThreadPoolExecutor(max_workers=4) as executor:
         owned_all = list(executor.map(lambda e: owned_user_badges(e['fu']), candidates))
@@ -1216,7 +1265,7 @@ def award_badges(contributors):
     granted_total = 0
     removed_total = 0
     all_tier_bids = {bid for _, bid in BADGE_TIERS}
-    for i, (e, owned) in enumerate(zip(candidates, owned_all), 1):
+    for e, owned in zip(candidates, owned_all):
         username, count = e['fu'], e['count']
         owed = [(t, bid) for t, bid in BADGE_TIERS if count >= t]
         owed_bids = {bid for _, bid in owed}
@@ -1229,7 +1278,7 @@ def award_badges(contributors):
             for gid in grant_ids:
                 try:
                     revoke_badge(username, gid)
-                    print(yellow(f"  [{i}/{len(candidates)}] revoked badge {bid} from {username} (count {count} too low)"))
+                    print(f"{yellow('Revoked'.ljust(10))} {bold(username)}  {dim(f'badge {bid}, count {count} too low')}")
                     removed_total += 1
                 except urllib.error.HTTPError as ex:
                     print(red(f"    ! failed to revoke badge {bid} from {username}: HTTP {ex.code} {ex.read()[:200]}"))
@@ -1239,14 +1288,15 @@ def award_badges(contributors):
         for threshold, bid in [(t, b) for t, b in owed if b not in owned]:
             try:
                 grant_badge(username, bid)
-                print(green(f"  [{i}/{len(candidates)}] granted badge {bid} (>= {threshold}) to {username}"))
+                print(f"{green('Granted'.ljust(10))} {bold(username)}  {dim(f'badge {bid} ({threshold}+)')}")
                 granted_total += 1
             except urllib.error.HTTPError as ex:
                 print(red(f"    ! failed to grant badge {bid} to {username}: HTTP {ex.code} {ex.read()[:200]}"))
             except Exception as ex:
                 print(red(f"    ! failed to grant badge {bid} to {username}: {ex}"))
 
-    print(green(f"Granted {granted_total} new badge(s) and removed {removed_total} excess badge(s) total."))
+    if granted_total or removed_total:
+        print(f"{green('Badges'.ljust(10))} {tally((granted_total, 'granted'), (removed_total, 'removed'))}")
 
 def revoke_badge(username, user_badge_id):
     throttle()
@@ -1261,13 +1311,12 @@ def revoke_badge(username, user_badge_id):
 def build_contributors(articles):
     os.makedirs(AVATAR_DIR, exist_ok=True)
 
-    print(cyan("Fetching Discourse users..."))
+    set_label("Discourse users")
     with ThreadPoolExecutor(max_workers=1) as executor:
         directory = executor.submit(fetch_discourse_directory)
         users = fetch_discourse_admin_users()
     if users is None:
         return
-    print(f"  {len(users)} users")
     try:
         post_counts = {u.get('username', '').lower(): u.get('post_count', 0)
                        for u in directory.result() if u.get('username')}
@@ -1279,7 +1328,6 @@ def build_contributors(articles):
         print(red(f"  ! could not enrich admin user list with post counts from directory: {e}"))
 
     contribs = collect_contributors(articles)
-    print(f"  {len(contribs)} contributors")
 
     old_profiles = load_json_file(OUT_USER_PROFILES)
     ttl = PROFILE_TTL_HOURS * 3600
@@ -1302,7 +1350,7 @@ def build_contributors(articles):
         list(ex.map(lambda u: download_avatar(u, u.get('username', '').lower() in changed_avatar), users))
 
     os.makedirs(BACKGROUND_DIR, exist_ok=True)
-    print(cyan(f"Refreshing {len(stale)} of {len(named)} Discourse profiles..."))
+    set_label(f"Refreshing {len(stale)} profiles")
     with ThreadPoolExecutor(max_workers=4) as ex:
         fetched = list(ex.map(lambda u: fetch_user_profile(u, old_profiles.get(u['username'].lower())), stale))
     current = {u['username'].lower() for u in named}
@@ -1311,7 +1359,6 @@ def build_contributors(articles):
         if p:
             profiles[u['username'].lower()] = p
     write_json(profiles, OUT_USER_PROFILES)
-    print(green(f"Wrote {len(profiles)} user profiles -> {OUT_USER_PROFILES}"))
 
     lookup = {}
     for u in users:
@@ -1355,7 +1402,7 @@ def build_contributors(articles):
 
     out.sort(key=lambda x: -x['count'])
     write_json(out, OUT_CONTRIBUTORS)
-    print(green(f"Wrote {len(out)} contributors -> {OUT_CONTRIBUTORS}"))
+    print(f"{green('Discourse'.ljust(10))} {tally((len(out), 'contributors'), (len(stale), 'profiles refreshed'))}")
 
     award_badges(out)
 
@@ -1503,8 +1550,8 @@ def download_thumbnail(vid, dest):
                 continue
             Image.open(io.BytesIO(data)).convert("RGB").save(dest, "AVIF", quality=60)
             return name
-        except (urllib.error.URLError, OSError, ValueError, KeyError) as e:
-            print(yellow(f"  thumbnail '{name}' failed: {e}"), file=sys.stderr)
+        except (urllib.error.URLError, OSError, ValueError, KeyError):
+            pass
     save_failed_thumbnail(vid)
     return None
 
@@ -1527,7 +1574,6 @@ def process_video_articles():
         print(yellow("yt-dlp not found on PATH, skipping video transcripts"), file=sys.stderr)
 
     failed_thumbs = load_failed_thumbnails()
-    videos = with_url = 0
     for folder in sorted(Path(CONTENT_DIR).iterdir()):
         meta_path = folder / "meta.json"
         if not folder.is_dir() or not meta_path.exists():
@@ -1540,40 +1586,37 @@ def process_video_articles():
             continue
         if (meta.get("type") or "").strip().lower() != "videos":
             continue
-        videos += 1
         url = find_video_url(meta)
         if not url:
             continue
-        with_url += 1
 
         md = folder / "content.md"
         if have_ytdlp and not md.exists():
-            print(cyan(f"Fetching transcript: {folder.name}"))
+            set_label(f"Transcript {folder.name}")
             text = fetch_transcript(url)
             if text is None:
-                print(red("  transcript fetch errored, wrote empty content.md"))
+                change("Failed", folder.name, dim("transcript, wrote empty content.md"), red)
                 text = ""
+            elif text:
+                change("Transcript", folder.name, dim(f"{len(text):,} chars"))
+            else:
+                change("Transcript", folder.name, dim("empty"), yellow)
             md.write_text(text, encoding="utf-8")
-            if text:
-                print(green(f"  wrote content.md ({len(text)} chars)"))
-            elif text == "":
-                print(yellow("  wrote empty content.md"))
 
         photo = folder / "photo.avif"
         if not photo.exists():
             vid = youtube_id(url)
             if not vid:
-                print(yellow(f"[warn] {folder.name}: no video ID in {url}"), file=sys.stderr)
+                change("Skipped", folder.name, dim(f"no video ID in {url}"), yellow)
                 continue
-            print(cyan(f"Fetching thumbnail: {folder.name}"))
+            set_label(f"Thumbnail {folder.name}")
             used = download_thumbnail(vid, photo)
             if used:
-                print(green(f"  saved photo.avif ({used})"))
+                change("Thumbnail", folder.name, dim(used))
             else:
-                print(red("  all thumbnail sizes failed"))
+                change("Failed", folder.name, dim("all thumbnail sizes"), red)
                 save_failed_thumbnail(folder.name)
 
-    print(green(f"Video articles: {videos} found, {with_url} with a YouTube URL"))
 
 def read_meta(folder):
     try:
@@ -1637,12 +1680,9 @@ def dedupe_videos():
             continue
         seen.add(tuple(g))
         keep = min(g, key=lambda f: (video_key(read_meta(f).get("title")) is not None, not has_md(f), f.name))
-        print(cyan(f"Duplicate video {k}:"))
-        for f in g:
-            print(dim(f"  {f.name}  {read_meta(f).get('title', '')}"))
-        if ask(f"Keep {keep.name} and merge the other {len(g) - 1}?"):
-            merge_articles(keep, [f for f in g if f != keep])
-            print(green(f"Merged into {keep.name}"))
+        others = [f for f in g if f != keep]
+        merge_articles(keep, others)
+        change("Merged", keep.name, f"{dim('<-')} {', '.join(f.name for f in others)}  {dim(read_meta(keep).get('title', ''))}")
 
 
 def photo_hash(path):
@@ -1691,10 +1731,9 @@ def show_photos(folders):
         print("  ".join(row))
     for f in folders:
         m = read_meta(f)
-        print(dim(f"  {f.name}  {m.get('title', '')}  start={m.get('startDate') or '-'}  md={'y' if has_md(f) else 'n'}  {(f / 'photo.avif').stat().st_size // 1024}KB"))
+        print(f"  {cyan(f.name)}  {m.get('title', '')}  {dim('start')} {m.get('startDate') or '-'}  {dim('md')} {'y' if has_md(f) else 'n'}  {dim(str((f / 'photo.avif').stat().st_size // 1024) + 'KB')}")
 
 
-POST_TYPES = {LINKEDIN_POST_TYPE.lower(), TWITTER_POST_TYPE.lower()}
 POST_IMAGE_FIELDS = ("postImages", "postReshareImages")
 
 
@@ -1707,13 +1746,12 @@ def retarget_post_images(redirects):
             seen.add(t)
             t = redirects[t]
         return t
-    changed = 0
     for folder in Path(CONTENT_DIR).iterdir():
         if not folder.is_dir():
             continue
         path = folder / "meta.json"
         m = read_meta(folder)
-        if (m.get("type") or "").strip().lower() not in POST_TYPES:
+        if (m.get("type") or "").strip().lower() not in SOCIAL_MEDIA:
             continue
         dirty = False
         for field in POST_IMAGE_FIELDS:
@@ -1731,8 +1769,7 @@ def retarget_post_images(redirects):
         if dirty:
             raw = path.read_text(encoding="utf-8-sig")
             path.write_text(json.dumps(m, ensure_ascii=False, indent=2 if "\n" in raw.strip() else None), encoding="utf-8")
-            changed += 1
-    print(green(f"Updated image references in {changed} post(s)"))
+            change("Relinked", folder.name, dim("post images"))
 
 
 def merge_photos(keep, others, redirects):
@@ -1751,13 +1788,13 @@ def dedupe_photos():
         print(red("Pillow is not installed (pip install pillow)"), file=sys.stderr)
         return
     folders = [f for f in sorted(Path(CONTENT_DIR).iterdir()) if f.is_dir() and (f / "photo.avif").exists() and (read_meta(f).get("type") or "").strip().lower().startswith("photo")]
-    print(cyan(f"Hashing {len(folders)} photos..."))
+    set_label(f"Hashing {len(folders)} photos")
     hashes = photo_hashes(folders)
     fs, hs = list(hashes), list(hashes.values())
     pairs = []
     for i, a in enumerate(hs):
         pairs += [(d, fs[i], fs[j]) for j in range(i + 1, len(hs)) if (d := (a ^ hs[j]).bit_count()) <= PHOTO_SIM_BITS]
-    print(cyan(f"Found {len(pairs)} similar photo pair(s)"))
+    print(f"{green('Photos'.ljust(10))} {tally((len(folders), 'checked'), (len(pairs), 'similar pairs'))}")
     redirects = {}
     try:
         for d, a, b in sorted(pairs):
@@ -1770,7 +1807,7 @@ def dedupe_photos():
                 show_photos([a, b])
             if auto or ask(f"Merge into {keep.name} (larger file)?"):
                 merge_photos(keep, [f for f in (a, b) if f != keep], redirects)
-                print(green(f"Auto-merged {b.name if keep == a else a.name} into {keep.name} (identical file size)" if auto else f"Merged into {keep.name}"))
+                change("Merged", keep.name, f"{dim('<-')} {b.name if keep == a else a.name}" + (dim("  identical size") if auto else ""))
     finally:
         retarget_post_images(redirects)
 
@@ -1888,7 +1925,7 @@ def load_site_data():
         if isinstance(title, str) and title:
             titles.add(title)
             dates[title] = (meta.get("startDate") or "", meta.get("endDate") or "")
-            if meta.get("type") in MEDIA_TYPES:
+            if (meta.get("type") or "").strip().lower() in MEDIA:
                 media_titles.add(title)
         sources = [meta.get(THUMB_FIELD), title]
         if (meta.get("type") or "").strip().lower() == "videos":
@@ -1899,19 +1936,19 @@ def load_site_data():
                 if vid:
                     video_ids.add(vid)
     if unreadable:
-        fixed, failed = 0, []
+        failed = []
         for name in unreadable:
             folder = Path(CONTENT_DIR) / name
             meta = repair_meta_file(folder)
             if meta is None:
                 failed.append(name)
                 continue
-            fixed += 1
+            change("Repaired", name, dim("meta.json"))
             title = meta.get("title")
             if isinstance(title, str) and title:
                 titles.add(title)
                 dates[title] = (meta.get("startDate") or "", meta.get("endDate") or "")
-                if meta.get("type") in MEDIA_TYPES:
+                if (meta.get("type") or "").strip().lower() in MEDIA:
                     media_titles.add(title)
             sources = [meta.get(THUMB_FIELD), title]
             if (meta.get("type") or "").strip().lower() == "videos":
@@ -1921,8 +1958,6 @@ def load_site_data():
                     vid = youtube_id(text)
                     if vid:
                         video_ids.add(vid)
-        if fixed:
-            print(green(f"Repaired {fixed} malformed meta.json file(s)"))
         if failed:
             print(red(f"Warning: {len(failed)} meta.json file(s) could not be repaired, so their videos can't be deduped:"))
             for name in failed[:10]:
@@ -1987,6 +2022,7 @@ class TagCompleter(Completer):
 def ask_default_tags(session, completer, tag_lookup):
     tags = []
     while True:
+        clear_bar()
         text = session.prompt(ANSI(yellow(f"default tag {len(tags) + 1}> ")), completer=completer, complete_while_typing=True).strip()
         if not text:
             return tags
@@ -2006,6 +2042,7 @@ def ask_default_tags(session, completer, tag_lookup):
 def ask_tags(session, completer, tag_lookup):
     tags = []
     while True:
+        clear_bar()
         text = session.prompt(ANSI(yellow(f"tag {len(tags) + 1}> ")), completer=completer, complete_while_typing=True).strip()
         if text in ("/reject", "/skip", "/quit"):
             return text[1:], tags
@@ -2026,6 +2063,7 @@ def ask_tags(session, completer, tag_lookup):
                 print(dim(f"  Removed: {tags.pop()}"))
             continue
         if not text:
+            clear_bar()
             if tags or session.prompt(ANSI(yellow("  No tags. Save anyway? [y/N] "))).strip().lower().startswith("y"):
                 return "save", tags
             continue
@@ -2041,15 +2079,15 @@ def ask_tags(session, completer, tag_lookup):
 
 def show_video(index, total, d):
     print(cyan("\n" + "=" * 80))
-    print(green(f"[{index}/{total}] {d['title']}"))
+    print(f"{dim(f'[{index}/{total}]')} {bold(d['title'])}")
     print(cyan(f"https://www.youtube.com/watch?v={d['id']}"))
-    print(dim(f"Uploaded: {d['date']}    Length: {d['duration'] or 'unknown'}"))
+    print(f"{dim('Uploaded')} {d['date']}    {dim('Length')} {d['duration'] or 'unknown'}")
     print(dim("-" * 80))
     print(d["description"].strip() or dim("(no description)"))
     print(dim("-" * 80))
     print(dim("Empty line = save.  /reject  /skip  /undo  /quit  /autoreject <text>  /autoaccept <text>"))
 
-def save_video(d, tags, site_titles):
+def save_video(d, tags, site_titles, handle):
     while True:
         folder = Path(CONTENT_DIR) / "".join(secrets.choice(ID_ALPHABET) for _ in range(16))
         if not folder.exists():
@@ -2068,6 +2106,7 @@ def save_video(d, tags, site_titles):
         "tags": tags,
         "startDate": d["date"],
         "contributors": [CONTRIBUTOR],
+        "videoChannelHandle": handle,
     }
     (folder / "meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
     return folder.name
@@ -2093,7 +2132,7 @@ def add_fandom_videos():
             for h in CHANNELS[n:n + 2]:
                 if h not in listings:
                     listings[h] = listing_pool.submit(list_channel_videos, h)
-            print(cyan(f"Listing {handle}..."))
+            set_label(f"Listing {handle}")
             listing = listings.pop(handle).result()
 
             reject_patterns = []
@@ -2101,10 +2140,9 @@ def add_fandom_videos():
 
             in_wiki = sum(v in existing for v in listing)
             pending = [v for v in listing if v not in existing and v not in rejected]
-            print(green(f"{handle}: {len(listing)} videos, {in_wiki} in wiki, {len(pending)} to review"))
             if not pending:
-                print(dim(f"{handle}: nothing new, skipping"))
                 continue
+            print(f"\n{bold(handle)}  {tally((len(pending), 'to review'), (in_wiki, 'in wiki'))}")
             if OLDEST_FIRST:
                 pending.reverse()
             futures = {v: executor.submit(fetch_details, v) for v in pending}
@@ -2121,12 +2159,12 @@ def add_fandom_videos():
                     rejected.add(vid)
                     save_rejected(rejected)
                     auto_rejected += 1
-                    print(yellow(f"\n[{i}/{total}] Auto-rejected: {details['title']}"))
+                    print(f"{dim(f'[{i}/{total}]')} {yellow('Rejected')}  {details['title']}")
                     continue
                 rule_tags = next((t for p, t in accept_rules if matches_pattern(details["title"], [p])), None)
                 if rule_tags is not None:
-                    print(green(f"\n[{i}/{total}] Auto-accepted: {details['title']}"))
-                    print(green(f"  Saved to {CONTENT_DIR}/{save_video(details, list(rule_tags), site_titles)}"))
+                    print(f"{dim(f'[{i}/{total}]')} {green('Accepted')}  {details['title']}")
+                    change("Saved", save_video(details, list(rule_tags), site_titles, handle))
                     existing.add(vid)
                     saved += 1
                     auto_accepted += 1
@@ -2168,7 +2206,7 @@ def add_fandom_videos():
                     tags = list(default_tags)
                     print(green(f"  Auto-accepting '{pattern}' for {handle} only with tags: {' | '.join(default_tags) or '(none)'}"))
 
-                print(green(f"  Saved to {CONTENT_DIR}/{save_video(details, tags, site_titles)}"))
+                change("Saved", save_video(details, tags, site_titles, handle), dim(details["title"]))
                 existing.add(vid)
                 saved += 1
     except (KeyboardInterrupt, EOFError):
@@ -2176,7 +2214,7 @@ def add_fandom_videos():
     finally:
         executor.shutdown(wait=False, cancel_futures=True)
         listing_pool.shutdown(wait=False, cancel_futures=True)
-        print(green(f"Fandom videos: {saved} created ({auto_accepted} auto-accepted), {auto_rejected} auto-rejected by title"))
+        print(f"{green('Videos'.ljust(10))} {tally((saved, 'created'), (auto_accepted, 'auto-accepted'), (auto_rejected, 'auto-rejected'))}")
 
 LINKEDIN_EXTRACT_JS = r"""
 () => {
@@ -2346,6 +2384,7 @@ def linkedin_needs_login(page):
 def linkedin_ensure_login(page):
     if linkedin_needs_login(page):
         print(yellow("LinkedIn wants a login. Log in in the browser window (your session is saved for next time)."))
+        clear_bar()
         input(yellow("Press Enter here once you can see the page... "))
 
 
@@ -2479,7 +2518,7 @@ def scrape_linkedin_accounts(rejected, save):
                 page.wait_for_timeout(2500)
                 urns = linkedin_collect_urns(page)
                 pending = [(n, k) for n, k in urns.items() if n not in skip]
-                print(green(f"{acct}: {len(urns)} posts seen, {len(urns) - len(pending)} already handled, {len(pending)} to fetch"))
+                print(f"{bold(acct)}  {tally((len(urns), 'seen'), (len(urns) - len(pending), 'already handled'), (len(pending), 'to fetch'))}")
                 slug = linkedin_slug(acct)
                 for n, k in sorted(pending, key=lambda x: -int(x[0])):
                     linkedin_pause()
@@ -2631,7 +2670,7 @@ def linkedin_fold_into(keep, tags=(), citations=(), urns=(), contributors=()):
         have = km.setdefault(field, [])
         have.extend(v for v in values if v and v not in have)
     extra = km.setdefault("linkedinReblogUrns", [])
-    extra.extend(u for u in km.pop("linkedinUrns", []) if u not in extra)   # older key name
+    extra.extend(u for u in km.pop("linkedinUrns", []) if u not in extra)
     extra.extend(u for u in urns if u and u != km.get("linkedinUrn") and u not in extra)
     if extra:
         km["postReblogCount"] = len(extra)
@@ -2642,7 +2681,7 @@ def linkedin_fold_into(keep, tags=(), citations=(), urns=(), contributors=()):
 
 def dedupe_linkedin_posts():
     groups = [g for g in linkedin_post_index().values() if len(g) > 1]
-    print(cyan(f"Found {len(groups)} LinkedIn post(s) with identical text"))
+    print(f"{green('LinkedIn'.ljust(10))} {tally((len(groups), 'posts with identical text'),)}")
     if not groups:
         return
     photo_pages = {}
@@ -2653,11 +2692,11 @@ def dedupe_linkedin_posts():
                 photo_pages[m["title"]] = folder
     for group in groups:
         metas = {f: read_meta(f) for f in group}
-        keep = min(group, key=lambda f: (metas[f].get("postTime") or "9999", f.name))   # earliest = the original
+        keep = min(group, key=lambda f: (metas[f].get("postTime") or "9999", f.name))
         print(cyan("Duplicate LinkedIn post (same text, different URNs = reblogs):"))
         for f in group:
             m = metas[f]
-            print(dim(f"  {f.name}{' (original, keep)' if f == keep else ' (reblog)'}  {m.get('postTime')}  {' | '.join(m.get('tags') or [])}  images={len(m.get('postImages') or [])}"))
+            print(f"  {cyan(f.name)}  {green('original') if f == keep else yellow('reblog  ')}  {m.get('postTime')}  {' | '.join(m.get('tags') or [])}  {dim('images')} {len(m.get('postImages') or [])}")
         if not ask(f"Keep original {keep.name} and fold the other {len(group) - 1} in as reblog(s)?"):
             continue
         for o in group:
@@ -2669,9 +2708,10 @@ def dedupe_linkedin_posts():
                                om.get("contributors") or [])
             for title in list(om.get("postImages") or []) + list(om.get("postReshareImages") or []):
                 if title in photo_pages and photo_pages[title].exists():
+                    change("Removed", photo_pages[title].name, dim("reblog photo page"), yellow)
                     shutil.rmtree(photo_pages[title])
             shutil.rmtree(o)
-        print(green(f"Merged into {keep.name}"))
+            change("Merged", keep.name, f"{dim('<-')} {o.name}")
 
 
 def add_linkedin_posts():
@@ -2692,35 +2732,23 @@ def add_linkedin_posts():
             dup = index[key][0]
             linkedin_fold_into(dup, [tag], [post["publicUrl"]], [post["urn"]])
             totals["merged"] += 1
-            print(yellow(f"  {post['id']} has the same text as {dup.name}, recorded as a reblog of it (tag '{tag}' added), no new article"))
+            change("Reblog", dup.name, dim(f"post {post['id']}, tag '{tag}' added"), yellow)
             return
         name, n_img = save_linkedin_post(post, tag, site_titles)
         if key:
             index.setdefault(key, []).append(Path(CONTENT_DIR) / name)
         totals["posts"] += 1
         totals["photos"] += n_img
-        print(green(f"  Saved {post['id']} -> {CONTENT_DIR}/{name} (+{n_img} photo pages)"))
+        change("Saved", name, dim(f"post {post['id']}, +{n_img} photo pages"))
 
     try:
         scrape_linkedin_accounts(rejected, save)
     except (KeyboardInterrupt, EOFError):
         print(yellow("\nStopped."))
-    print(green(f"LinkedIn posts: {totals['posts']} created, {totals['photos']} photo pages, {totals['merged']} reblogs folded into existing posts"))
+    print(f"{green('LinkedIn'.ljust(10))} {tally((totals['posts'], 'posts'), (totals['photos'], 'photo pages'), (totals['merged'], 'reblogs'))}")
 
 
-# ---------------------------------------------------------------------------
-# Twitter / X
-#
-# Two stages, so we never depend on one fragile scrape:
-#   1. ENUMERATE ids with a logged-in browser using advanced search windows
-#      (from:handle since:A until:B). A profile timeline stops at ~3,200 posts,
-#      search windows don't, which is what lets us reach 2013.
-#   2. FETCH details per id from the public syndication endpoint (no browser,
-#      parallel, fast). Anything that fails falls back to opening the post in
-#      the browser. Dates come straight from the snowflake id.
-# Already-saved posts are recognised by the twitterId in their meta.json.
-# ---------------------------------------------------------------------------
-TWITTER_SPLIT_AT = 200            # a window with this many hits is re-scanned in halves
+TWITTER_SPLIT_AT = 200
 TWITTER_COLLECT_JS = r"""
 (handle) => {
   const out = {};
@@ -2823,6 +2851,7 @@ def twitter_ensure_login(page):
     """Returns True if the user had to log in (the caller should reload its page)."""
     if twitter_needs_login(page):
         print(yellow("X wants a login. Log in in the Chrome window (your session is saved for next time)."))
+        clear_bar()
         input(yellow("Press Enter here once you are logged in... "))
         return True
     return False
@@ -2922,7 +2951,6 @@ def twitter_scan_window(page, handle, since, until):
 def twitter_scan_range(page, handle, a, b, ids):
     found = twitter_scan_window(page, handle, a, b)
     ids.update(found)
-    print(dim(f"  {a} -> {b}: {len(found)} posts"))
     if len(found) >= TWITTER_SPLIT_AT and (b - a).days > 1:
         mid = a + (b - a) // 2
         twitter_scan_range(page, handle, a, mid, ids)
@@ -2944,7 +2972,7 @@ def twitter_enumerate(page, handle, start_iso, on_window=None):
         window_ids = set()
         twitter_scan_range(page, handle, a, b, window_ids)
         ids.update(window_ids)
-        print(cyan(f"[{n}/{len(windows)}] {a} -> {b}: {len(window_ids)} posts found"))
+        print(f"{dim(f'[{n}/{len(windows)}]')} {a} -> {b}  {tally((len(window_ids), 'posts'),)}")
         if on_window:
             on_window(a, b, window_ids)
     return ids
@@ -3176,6 +3204,7 @@ def scrape_twitter_accounts(rejected, save):
             page.wait_for_timeout(2500)
             if twitter_needs_login(page) or "x.com/i/flow" in page.url.lower():
                 print(yellow("Not logged in. Log in to X in the Chrome window that just opened (your session is saved for next time)."))
+                clear_bar()
                 input(yellow("Press Enter here once you are logged in... "))
             for handle, tag, start in TWITTER_ACCOUNTS:
                 print(cyan(f"Listing X @{handle}..."))
@@ -3184,7 +3213,7 @@ def scrape_twitter_accounts(rejected, save):
                 def process_ids(ids, label="", handle=handle, tag=tag):
                     pending = sorted(set(ids) - skip, key=int, reverse=True)
                     stats["seen"] += len(ids)
-                    print(green(f"  {label}{len(ids) - len(pending)} already handled, {len(pending)} to fetch"))
+                    print(f"  {label}{tally((len(ids) - len(pending), 'already handled'), (len(pending), 'to fetch'))}")
                     for i in range(0, len(pending), 200):
                         batch = pending[i:i + 200]
                         with ThreadPoolExecutor(max_workers=TWITTER_DETAIL_WORKERS) as ex:
@@ -3217,11 +3246,11 @@ def scrape_twitter_accounts(rejected, save):
                 print(green(f"@{handle}: {stats['seen']} posts seen"))
         finally:
             try:
-                browser.close()      # over CDP this only disconnects Playwright
+                browser.close()
             except Exception:
                 pass
             if chrome:
-                chrome.terminate()   # only if we started it; the login stays in the profile folder
+                chrome.terminate()
 
 
 def save_twitter_images(urls, label, post, tag, site_titles):
@@ -3302,18 +3331,19 @@ def add_twitter_posts():
         name, n_img = save_twitter_post(post, tag, site_titles)
         totals["posts"] += 1
         totals["photos"] += n_img
-        print(green(f"  Saved {post['id']} -> {CONTENT_DIR}/{name} (+{n_img} photo pages)"))
+        change("Saved", name, dim(f"post {post['id']}, +{n_img} photo pages"))
 
     try:
         scrape_twitter_accounts(rejected, save)
     except (KeyboardInterrupt, EOFError):
         print(yellow("\nStopped."))
-    print(green(f"X posts: {totals['posts']} created, {totals['photos']} photo pages"))
+    print(f"{green('Twitter/X'.ljust(10))} {tally((totals['posts'], 'posts'), (totals['photos'], 'photo pages'))}")
 
 
 def run_solid_build():
     project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-    print(cyan("Running: npm run build:solid"))
+    print(cyan("Building site..."))
+    clear_bar()
     result = subprocess.run(
         ["npm", "run", "build:solid"],
         cwd=project_root,

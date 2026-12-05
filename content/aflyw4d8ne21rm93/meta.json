@@ -17,7 +17,13 @@
       "desc": "Animatronics taken to be used at Rockford for their Chuck E.'s House (Rocker Stage)."
     }
   ],
-  "franchisees": [],
+  "franchisees": [
+    {
+      "n": "Family Pizza Centers, Inc.",
+      "s": "1981-11-15",
+      "e": "1988-10-00"
+    }
+  ],
   "attractions": [],
   "sqft": "",
   "latitudeLongitude": [

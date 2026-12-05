@@ -16,7 +16,13 @@
       "e": "1985-06-30"
     }
   ],
-  "franchisees": [],
+  "franchisees": [
+    {
+      "n": "Family Pizza Centers, Inc.",
+      "s": "1981-12-14",
+      "e": "1985-06-30"
+    }
+  ],
   "attractions": [],
   "sqft": "",
   "latitudeLongitude": [
@@ -24,7 +30,9 @@
     "-89.6851406"
   ],
   "citations": [],
-  "contributors": [],
+  "contributors": [
+    "Getretrofit"
+  ],
   "downloadLinks": [],
   "pageThumbnailFile": "4v8mir9pdnjl8sya.avif",
   "type": "Locations",

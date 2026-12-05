@@ -1,1 +1,1 @@
-alt=Stage Right Houston, TX (Antoine)
+Stage Right Houston, TX (Antoine)

@@ -329,7 +329,7 @@ export async function resolveBracketLinks(md) {
     parts.map(async (part, i) => {
       if (i % 2) return part;
 
-      const re = /(?<![\]\\])\[([^\[\]\n]+)\](?![(\[:])/g;
+      const re = /(?<!\\)\[([^\[\]\n]+)\](?![(:])/g;
       const matches = [...part.matchAll(re)];
 
       const replacements = await Promise.all(

@@ -1,0 +1,1 @@
+Exterior prior to receiving the CEC 2000's Remodel Program.

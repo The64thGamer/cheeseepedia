@@ -29,7 +29,13 @@
       "desc": "Sent to Fairview Heights, IL (10850 Lincoln Trail) to convert into a 1-Stage."
     }
   ],
-  "franchisees": [],
+  "franchisees": [
+    {
+      "n": "Family Pizza Centers, Inc.",
+      "s": "1983-02-00",
+      "e": "1997-01-00"
+    }
+  ],
   "attractions": [],
   "sqft": "",
   "latitudeLongitude": [

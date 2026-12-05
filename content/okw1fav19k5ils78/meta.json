@@ -1,18 +1,18 @@
 {
   "title": "Mentor, OH (7900 Plaza Blvd #170a)",
   "storeNumber": "",
-  "startDate": "1982-06-00",
+  "startDate": "1982-06-02",
   "endDate": "1991-11-00",
   "remodels": [
     {
       "n": "PTT Standard Layout",
-      "s": "1982-06-00"
+      "s": "1982-06-02"
     }
   ],
   "stages": [
     {
       "n": "Balcony Stage",
-      "s": "1982-06-00",
+      "s": "1982-06-02",
       "e": "0000-00-00"
     },
     {
@@ -24,7 +24,7 @@
   "franchisees": [
     {
       "n": "Electronic Theatre Restaurants, Inc.",
-      "s": "1982-06-00",
+      "s": "1982-06-02",
       "e": "0000-00-00"
     }
   ],
@@ -101,7 +101,7 @@
     "ThatRockHistorian76"
   ],
   "downloadLinks": [],
-  "pageThumbnailFile": "e3b43pnsojrjjxru.avif",
+  "pageThumbnailFile": "gav14ic75oman96x",
   "type": "Locations",
   "tags": [
     "Pizza Time Theatre"

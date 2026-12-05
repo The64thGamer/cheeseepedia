@@ -24,7 +24,8 @@
     "-121.2604017"
   ],
   "citations": [
-    "https://records.lodi.gov/WebLink/DocView.aspx?id=7008&dbid=0&repo=CITY-RECORDS"
+    "https://records.lodi.gov/WebLink/DocView.aspx?id=7008&dbid=0&repo=CITY-RECORDS",
+    "https://records.lodi.gov/WebLink/DocView.aspx?id=2707&page=1&dbid=0&cr=1"
   ],
   "contributors": [
     "CECmodesto81"
@@ -33,6 +34,7 @@
   "pageThumbnailFile": "3w1r03p4lo52tev5",
   "type": "Locations",
   "tags": [
-    "Pizza Time Theatre"
+    "Pizza Time Theatre",
+    "Balcony Stage"
   ]
 }

@@ -2838,19 +2838,19 @@ function Z(e, t = null, n) {
 		return t;
 	}
 }
-function ri(e, t) {
+function Q(e, t) {
 	try {
 		return localStorage.setItem(e, typeof t == "string" ? t : JSON.stringify(t)), !0;
 	} catch {
 		return !1;
 	}
 }
-var ii = () => Z("Pins", Ur, Array.isArray);
-function ai(e) {
-	let t = ii(), n = t.includes(e) ? t.filter((t) => t !== e) : [...t, e];
-	return ri("Pins", n), n.includes(e);
+var ri = () => Z("Pins", Ur, Array.isArray);
+function ii(e) {
+	let t = ri(), n = t.includes(e) ? t.filter((t) => t !== e) : [...t, e];
+	return Q("Pins", n), n.includes(e);
 }
-async function oi(e) {
+async function ai(e) {
 	let t = await J(e.title);
 	if (!t) return null;
 	let n = null;
@@ -2879,21 +2879,21 @@ async function oi(e) {
 		}, i), C(() => F(e, "href", Y(t))), e;
 	})();
 }
-var si = (e) => e.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-function ci(e, t) {
+var oi = (e) => e.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+function si(e, t) {
 	let n = (e || "").replace(/[‘’]/g, "'"), r = [...new Set((t || []).filter((e) => e.length > 1))].sort((e, t) => t.length - e.length);
 	if (!r.length || !n) return [{
 		text: n,
 		hit: !1
 	}];
-	let i = RegExp(`(${r.map(si).join("|")})`, "gi");
+	let i = RegExp(`(${r.map(oi).join("|")})`, "gi");
 	return n.split(i).map((e, t) => ({
 		text: e,
 		hit: t % 2 == 1
 	})).filter((e) => e.text);
 }
-function Q(e, t) {
-	return !t || !t.length ? e : ci(e, t).map((e) => e.hit ? (() => {
+function ci(e, t) {
+	return !t || !t.length ? e : si(e, t).map((e) => e.hit ? (() => {
 		var t = zr();
 		return L(t, () => e.text), t;
 	})() : e.text);
@@ -2918,7 +2918,7 @@ async function di(e) {
 	let t = e.split(/(```[\s\S]*?```|`[^`\n]*`)/);
 	return (await Promise.all(t.map(async (e, t) => {
 		if (t % 2) return e;
-		let n = [...e.matchAll(/(?<![\]\\])\[([^\[\]\n]+)\](?![(\[:])/g)], r = await Promise.all(n.map(async (e) => {
+		let n = [...e.matchAll(/(?<!\\)\[([^\[\]\n]+)\](?![(:])/g)], r = await Promise.all(n.map(async (e) => {
 			let t = e[1].trim();
 			if (!t || /^[xX]$/.test(t)) return e[0];
 			if (/^\d+$/.test(t)) return `<sup><a href="#cite-${t}">(${t})</a></sup>`;
@@ -2943,7 +2943,7 @@ async function pi() {
 }
 //#endregion
 //#region src/SearchPage.jsx
-var mi = /*#__PURE__*/ P("<mark>"), hi = /*#__PURE__*/ P("<img alt loading=lazy>", !0, !1, !1), gi = /*#__PURE__*/ P("<button type=button class=\"ResultTag ResultTagMore\">. . ."), _i = /*#__PURE__*/ P("<div class=ResultTags>"), vi = /*#__PURE__*/ P("<a class=ResultTag>"), yi = /*#__PURE__*/ P("<strong>"), bi = /*#__PURE__*/ P("<span class=ResultTime>"), xi = /*#__PURE__*/ P("<div class=ResultSummary>"), Si = /*#__PURE__*/ P("<div class=\"Result ResultList fade-in\"><div class=ResultThumb><a></a></div><div class=ResultBody><div class=ResultTitle><a></a></div><div class=ResultDates>"), Ci = /*#__PURE__*/ P("<div>"), wi = /*#__PURE__*/ P("<button type=button class=PinButton>Prev"), Ti = /*#__PURE__*/ P("<button type=button class=PinButton>Next"), Ei = /*#__PURE__*/ P("<div class=SearchPager>"), Di = /*#__PURE__*/ P("<span>…"), Oi = /*#__PURE__*/ P("<button type=button class=PinButton>"), ki = /*#__PURE__*/ P("<ul class=SearchSuggestions>"), Ai = /*#__PURE__*/ P("<div class=SearchBar><div class=SearchBarField><input class=SearchInput type=text autocomplete=off></div><button type=button class=SearchButton>Search"), ji = /*#__PURE__*/ P("<span class=SearchChip><button type=button class=SearchChipRemove>×"), Mi = /*#__PURE__*/ P("<li class=SearchSuggestion> <span class=SearchCount>"), Ni = /*#__PURE__*/ P("<div class=\"NoContent fade-in\">Nothing found."), Pi = /*#__PURE__*/ P("<div class=SearchLayout><aside class=SearchSidebar><div class=SearchFilterGroup><label>Sort: <select id=sSort></select></label><label>Display: <select id=sResultView></select></label><label>Tags: <select id=sTagMode></select></label></div><div class=\"SearchFilterGroup SearchTypeGroup\"></div></aside><main class=SearchResults><div class=SearchStatus>"), Fi = /*#__PURE__*/ P("<div class=SearchPage>"), Ii = /*#__PURE__*/ P("<div class=SearchStatus>Loading search…"), Li = /*#__PURE__*/ P("<option>"), Ri = /*#__PURE__*/ P("<li>…"), zi = /*#__PURE__*/ P("<ul class=SearchTypePreview>"), Bi = /*#__PURE__*/ P("<div class=SearchTypeFilter><button type=button class=SearchTypeButton> (<!>)"), Vi = /*#__PURE__*/ P("<li>"), Hi = "/viewers/cep-solid/compiled-json/search.sqlite", Ui = "/viewers/cep-solid/compiled-json/sqlite.worker.js", Wi = "/viewers/cep-solid/compiled-json/sql-wasm.wasm", Gi = 1024, Ki = 3e3, qi = 24, Ji = 8, Yi = 5, Xi = 200, Zi = .5, Qi = [
+var mi = /*#__PURE__*/ P("<mark>"), hi = /*#__PURE__*/ P("<img alt loading=lazy>", !0, !1, !1), gi = /*#__PURE__*/ P("<button type=button class=\"ResultTag ResultTagMore\">. . ."), _i = /*#__PURE__*/ P("<div class=ResultTags>"), vi = /*#__PURE__*/ P("<a class=ResultTag>"), yi = /*#__PURE__*/ P("<strong>"), bi = /*#__PURE__*/ P("<span class=ResultTime>"), xi = /*#__PURE__*/ P("<div class=ResultSummary>"), Si = /*#__PURE__*/ P("<div class=\"Result ResultList fade-in\"><div class=ResultThumb><a></a></div><div class=ResultBody><div class=ResultTitle><a></a></div><div class=ResultDates>"), Ci = /*#__PURE__*/ P("<div>"), wi = /*#__PURE__*/ P("<button type=button class=PinButton>Prev"), Ti = /*#__PURE__*/ P("<button type=button class=PinButton>Next"), Ei = /*#__PURE__*/ P("<div class=SearchPager>"), Di = /*#__PURE__*/ P("<span>…"), Oi = /*#__PURE__*/ P("<button type=button class=PinButton>"), ki = /*#__PURE__*/ P("<ul class=SearchSuggestions>"), Ai = /*#__PURE__*/ P("<div class=SearchBar><div class=SearchBarField><input class=SearchInput type=text autocomplete=off></div><button type=button class=SearchButton>Search"), ji = /*#__PURE__*/ P("<span class=SearchChip><button type=button class=SearchChipRemove>×"), Mi = /*#__PURE__*/ P("<li class=SearchSuggestion> <span class=SearchCount>"), Ni = /*#__PURE__*/ P("<div class=\"NoContent fade-in\">Nothing found."), Pi = /*#__PURE__*/ P("<div class=SearchLayout><aside class=SearchSidebar><div class=SearchFilterGroup><label>Sort: <select id=sSort></select></label><label>Display: <select id=sResultView></select></label><label>Tags: <select id=sTagMode></select></label><label>Show: <select id=sPageFilter></select></label></div><div class=\"SearchFilterGroup SearchTypeGroup\"></div></aside><main class=SearchResults><div class=SearchStatus>"), Fi = /*#__PURE__*/ P("<div class=SearchPage>"), Ii = /*#__PURE__*/ P("<div class=SearchStatus>Loading search…"), Li = /*#__PURE__*/ P("<option>"), Ri = /*#__PURE__*/ P("<li>…"), zi = /*#__PURE__*/ P("<ul class=SearchTypePreview>"), Bi = /*#__PURE__*/ P("<div class=SearchTypeFilter><button type=button class=SearchTypeButton> (<!>)"), Vi = /*#__PURE__*/ P("<li>"), Hi = "/viewers/cep-solid/compiled-json/search.sqlite", Ui = "/viewers/cep-solid/compiled-json/sqlite.worker.js", Wi = "/viewers/cep-solid/compiled-json/sql-wasm.wasm", Gi = 1024, Ki = 3e3, qi = 24, Ji = 8, Yi = 5, Xi = 200, Zi = .5, Qi = [
 	["relevancy", "Relevancy"],
 	["oldest", "Oldest → Newest"],
 	["newest", "Newest → Oldest"],
@@ -2951,7 +2951,35 @@ var mi = /*#__PURE__*/ P("<mark>"), hi = /*#__PURE__*/ P("<img alt loading=lazy>
 	["oldest-updated", "Least Recently Updated"],
 	["most-views", "Most Views"],
 	["least-views", "Least Views"]
-], $i = Qi.map(([e]) => e), ea = [["or", "OR Search"], ["and", "AND Search"]], ta = ea.map(([e]) => e), na = "var(--primary)", ra = Object.fromEntries(Object.entries({
+], $i = Qi.map(([e]) => e), ea = [["or", "OR Search"], ["and", "AND Search"]], ta = ea.map(([e]) => e), na = ["photos", "videos"], ra = [
+	"reviews",
+	"meta",
+	"transcriptions"
+], ia = [
+	"linkedin post",
+	"twitter post",
+	"steam comment"
+], aa = [
+	[
+		"all",
+		"All Pages",
+		[]
+	],
+	[
+		"no-social",
+		"No Social Media",
+		ia
+	],
+	[
+		"wiki",
+		"Only Wiki Articles",
+		[
+			...ia,
+			...na,
+			...ra
+		]
+	]
+], oa = aa.map(([e]) => e), sa = Object.fromEntries(aa.map(([e, , t]) => [e, new Set(t)])), ca = "var(--primary)", la = Object.fromEntries(Object.entries({
 	"#4a7bd1": [
 		"animatronic shows",
 		"stage variations",
@@ -3006,21 +3034,18 @@ var mi = /*#__PURE__*/ P("<mark>"), hi = /*#__PURE__*/ P("<img alt loading=lazy>
 		"characters",
 		"news footage"
 	]
-}).flatMap(([e, t]) => t.map((t) => [t, e]))), ia = (e) => ra[(e || "").toLowerCase()] || na, aa = /* @__PURE__ */ new Set([
-	"photos",
-	"videos",
-	"reviews",
+}).flatMap(([e, t]) => t.map((t) => [t, e]))), ua = (e) => la[(e || "").toLowerCase()] || ca, da = /* @__PURE__ */ new Set([
+	...na,
+	...ra,
 	"user",
 	"steam comment",
-	"theories",
-	"meta",
-	"transcriptions"
-]), oa = null, sa = null, ca = null, la = /* @__PURE__ */ new Map();
-async function ua() {
-	return oa ||= await (await fetch("/viewers/cep-solid/compiled-json/tags.json")).json(), oa;
+	"theories"
+]), fa = null, pa = null, ma = null, ha = /* @__PURE__ */ new Map();
+async function ga() {
+	return fa ||= await (await fetch("/viewers/cep-solid/compiled-json/tags.json")).json(), fa;
 }
-var da = (e) => (e || "").toLowerCase().replace(/[‘’]/g, "'"), fa = (e) => e.replace(/\b\w/g, (e) => e.toUpperCase()), pa = (e) => `'${e.replace(/'/g, "''")}'`, $ = (...e) => console.log("[search-debug]", ...e);
-async function ma(e, t, n) {
+var _a = (e) => (e || "").toLowerCase().replace(/[‘’]/g, "'"), va = (e) => e.replace(/\b\w/g, (e) => e.toUpperCase()), ya = (e) => `'${e.replace(/'/g, "''")}'`, $ = (...e) => console.log("[search-debug]", ...e);
+async function ba(e, t, n) {
 	$("db url", e), $("worker url", t.slice(0, 80)), $("wasm url", n.slice(0, 80));
 	try {
 		let t = await fetch(e, { headers: { Range: "bytes=0-99" } });
@@ -3036,8 +3061,8 @@ async function ma(e, t, n) {
 		$("range request FAILED", e?.message || e);
 	}
 }
-async function ha(e, t) {
-	let n = pa(t), r = [
+async function xa(e, t) {
+	let n = ya(t), r = [
 		["sqlite version", "SELECT sqlite_version() AS v"],
 		["chunk row count", "SELECT count(*) AS n FROM chunks"],
 		["match only", `SELECT folder FROM chunks WHERE chunks MATCH ${n} LIMIT 3`],
@@ -3051,29 +3076,29 @@ async function ha(e, t) {
 		$(t, "FAILED", e?.message || e);
 	}
 }
-function ga(e) {
-	return [...(e || "").matchAll(/"([^"]*)"|(\S+)/g)].map((e) => da(e[1] ?? e[2]).trim()).filter(Boolean);
+function Sa(e) {
+	return [...(e || "").matchAll(/"([^"]*)"|(\S+)/g)].map((e) => _a(e[1] ?? e[2]).trim()).filter(Boolean);
 }
-function _a(e, t = "phrase") {
-	let n = (e) => da(e).replace(/"/g, "").replace(/\s+/g, " ").trim();
+function Ca(e, t = "phrase") {
+	let n = (e) => _a(e).replace(/"/g, "").replace(/\s+/g, " ").trim();
 	if (t === "phrase") {
-		if ((e || "").includes("\"")) return ga(e).map(n).filter(Boolean).map((e) => `"${e}" *`).join(" ");
+		if ((e || "").includes("\"")) return Sa(e).map(n).filter(Boolean).map((e) => `"${e}" *`).join(" ");
 		let t = n(e);
 		return t ? `"${t}" *` : "";
 	}
-	return ga(e).flatMap((e) => e.split(/\s+/)).map(n).filter(Boolean).map((e) => `"${e}" *`).join(t === "or" ? " OR " : " ");
+	return Sa(e).flatMap((e) => e.split(/\s+/)).map(n).filter(Boolean).map((e) => `"${e}" *`).join(t === "or" ? " OR " : " ");
 }
-function va(e) {
+function wa(e) {
 	let t = `  ${e}  `, n = /* @__PURE__ */ new Set();
 	for (let e = 0; e < t.length - 2; e++) n.add(t.slice(e, e + 3));
 	return n;
 }
-function ya(e, t) {
+function Ta(e, t) {
 	let [n, r] = e.size <= t.size ? [e, t] : [t, e], i = 0;
 	for (let e of n) r.has(e) && i++;
 	return 2 * i / (e.size + t.size);
 }
-function ba(e) {
+function Ea(e) {
 	return (e || "").split(/(\u0001[^\u0002]*\u0002)/).map((e) => e.startsWith("") ? {
 		text: e.slice(1, -1),
 		hit: !0
@@ -3082,23 +3107,23 @@ function ba(e) {
 		hit: !1
 	}).filter((e) => e.text);
 }
-function xa(e = [], t = "") {
+function Da(e = [], t = "") {
 	let n = new URLSearchParams({
 		v: Kr(),
 		page: "search"
 	});
 	return e.length && n.set("tags", e.join("|")), t && n.set("q", t), `/?${n.toString()}`;
 }
-function Sa() {
+function Oa() {
 	let e = new URLSearchParams(location.search);
 	return {
 		tags: (e.get("tags") || "").split("|").map((e) => e.trim()).filter(Boolean),
 		q: (e.get("q") || "").trim()
 	};
 }
-function Ca() {
-	return sa ||= Promise.all([
-		ua(),
+function ka() {
+	return pa ||= Promise.all([
+		ga(),
 		bt(),
 		Dt(),
 		jt(),
@@ -3124,25 +3149,25 @@ function Ca() {
 			titleLookup: Object.fromEntries(Object.entries(o).map(([e, t]) => [e.toLowerCase(), t])),
 			titleIndex: null
 		};
-	}), sa;
+	}), pa;
 }
-function wa() {
-	if (!ca) {
+function Aa() {
+	if (!ma) {
 		let t = new URL(Hi, location.origin).href, n = new URL(Ui, location.origin).href, r = new URL(Wi, location.origin).href;
-		ma(t, n, r), ca = import("./dist-DRMIypK3.js").then((t) => /* @__PURE__ */ e(t.default, 1)).then(({ createDbWorker: e }) => e([{
+		ba(t, n, r), ma = import("./dist-DRMIypK3.js").then((t) => /* @__PURE__ */ e(t.default, 1)).then(({ createDbWorker: e }) => e([{
 			from: "inline",
 			config: {
 				serverMode: "full",
 				requestChunkSize: Gi,
 				url: t
 			}
-		}], n, r)).then((e) => ($("search.sqlite worker", e ? "opened" : "missing"), e)).catch((e) => (console.error("Search: failed to open search.sqlite", e), $("open failed", e?.name, e?.message, e?.stack), ca = null, null));
+		}], n, r)).then((e) => ($("search.sqlite worker", e ? "opened" : "missing"), e)).catch((e) => (console.error("Search: failed to open search.sqlite", e), $("open failed", e?.name, e?.message, e?.stack), ma = null, null));
 	}
-	return ca;
+	return ma;
 }
-async function Ta(e, t) {
+async function ja(e, t) {
 	try {
-		let n = await e.db.query(`SELECT folder, ts, snippet(chunks, 0, char(1), char(2), '…', ${qi}) AS found FROM chunks WHERE chunks MATCH ${pa(t)} ORDER BY rank LIMIT ${Ki}`), r = /* @__PURE__ */ new Set(), i = [];
+		let n = await e.db.query(`SELECT folder, ts, snippet(chunks, 0, char(1), char(2), '…', ${qi}) AS found FROM chunks WHERE chunks MATCH ${ya(t)} ORDER BY rank LIMIT ${Ki}`), r = /* @__PURE__ */ new Set(), i = [];
 		for (let e of n) r.has(e.folder) || (r.add(e.folder), i.push({
 			id: e.folder,
 			ts: e.ts,
@@ -3153,34 +3178,34 @@ async function Ta(e, t) {
 		return console.error("Search: text query failed", e), [];
 	}
 }
-async function Ea(e) {
-	let t = ga(e);
+async function Ma(e) {
+	let t = Sa(e);
 	if (!t.length) return [];
-	let n = await wa();
+	let n = await Aa();
 	if (!n) return [];
-	await ha(n, _a(e));
-	let r = await Ta(n, _a(e));
+	await xa(n, Ca(e));
+	let r = await ja(n, Ca(e));
 	if (r.length || t.length < 2) return r;
-	let i = await Ta(n, _a(e, "and"));
-	return i.length ? i : Ta(n, _a(e, "or"));
+	let i = await ja(n, Ca(e, "and"));
+	return i.length ? i : ja(n, Ca(e, "or"));
 }
-function Da(e, t) {
-	let n = ga(e);
+function Na(e, t) {
+	let n = Sa(e);
 	if (!n.length) return [];
 	t.titleIndex ||= Object.entries(t.idTitle).map(([e, t]) => {
-		let n = da(t);
+		let n = _a(t);
 		return [
 			e,
 			n,
-			va(n)
+			wa(n)
 		];
 	});
-	let r = n.join(" "), i = va(r), a = [];
+	let r = n.join(" "), i = wa(r), a = [];
 	for (let [e, o, s] of t.titleIndex) {
 		let t = 0;
 		if (n.every((e) => o.includes(e))) t = 2 + +(o === r) + (o.startsWith(r) ? .5 : 0);
 		else {
-			let e = ya(i, s);
+			let e = Ta(i, s);
 			e >= Zi && (t = e);
 		}
 		t && a.push({
@@ -3190,7 +3215,7 @@ function Da(e, t) {
 	}
 	return a;
 }
-async function Oa({ tags: e, q: t }, n, r) {
+async function Pa({ tags: e, q: t }, n, r) {
 	let i = null;
 	if (e.length) {
 		let t = e.map((e) => n.tagMap[n.tagLookup[e.toLowerCase()]] || []);
@@ -3205,7 +3230,7 @@ async function Oa({ tags: e, q: t }, n, r) {
 		score: n.views[e] || 0,
 		found: null
 	})).sort((e, t) => t.score - e.score);
-	let [o, s] = await Promise.all([Ea(a), Da(a, n)]);
+	let [o, s] = await Promise.all([Ma(a), Na(a, n)]);
 	$("text hits", o.length, "title hits", s.length);
 	let c = i ? new Set(i) : null, l = /* @__PURE__ */ new Map();
 	o.forEach((e, t) => {
@@ -3229,17 +3254,17 @@ async function Oa({ tags: e, q: t }, n, r) {
 	}
 	return [...l.values()].sort((e, t) => t.score - e.score);
 }
-function ka(e) {
-	return la.has(e) || la.set(e, Wr(e).catch(() => ({
+function Fa(e) {
+	return ha.has(e) || ha.set(e, Wr(e).catch(() => ({
 		type: "notfound",
 		folderID: e
-	}))), la.get(e);
+	}))), ha.get(e);
 }
-async function Aa(e) {
+async function Ia(e) {
 	let [t, n] = await Promise.all([q(e).catch(() => ""), Gr(e).catch(() => "")]), r = (t || n || "").replace(/\{\d+:\d\d(?::\d\d)?\}/g, " ").replace(/\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[\[\]#*_`>]/g, "").replace(/\s+/g, " ").trim();
 	return r ? r.length <= Xi ? r : `${r.slice(0, r.slice(0, Xi).lastIndexOf(" "))}…` : "";
 }
-function ja(e, t, n) {
+function La(e, t, n) {
 	let r = (e) => {
 		let t = n.indexOf(e.id);
 		return t < 0 ? n.length : t;
@@ -3257,13 +3282,13 @@ function ja(e, t, n) {
 		default: return (e, t) => r(e) - r(t);
 	}
 }
-function Ma(e) {
-	return N(() => Q(e.text, e.words));
+function Ra(e) {
+	return N(() => ci(e.text, e.words));
 }
-function Na(e) {
+function za(e) {
 	return A(j, {
 		get each() {
-			return ba(e.text);
+			return Ea(e.text);
 		},
 		children: (e) => e.hit ? (() => {
 			var t = mi();
@@ -3271,7 +3296,7 @@ function Na(e) {
 		})() : e.text
 	});
 }
-function Pa(e) {
+function Ba(e) {
 	return (() => {
 		var t = hi();
 		return $e((t) => {
@@ -3285,7 +3310,7 @@ function Pa(e) {
 		}, t), t;
 	})();
 }
-function Fa(e) {
+function Va(e) {
 	let [t, n] = S(!1), r = () => t() ? e.tags : e.tags.slice(0, Yi), i = () => new Set((e.active || []).map((e) => e.toLowerCase()));
 	return A(M, {
 		get when() {
@@ -3300,7 +3325,7 @@ function Fa(e) {
 				children: (e) => (() => {
 					var t = vi();
 					return L(t, e), C((n) => {
-						var r = !!i().has(e.toLowerCase()), a = xa([e]);
+						var r = !!i().has(e.toLowerCase()), a = Da([e]);
 						return r !== n.e && t.classList.toggle("active", n.e = r), a !== n.t && F(t, "href", n.t = a), n;
 					}, {
 						e: void 0,
@@ -3319,8 +3344,8 @@ function Fa(e) {
 		}
 	});
 }
-function Ia(e) {
-	let t = e.entry.id, [n] = T(() => ka(t)), [r] = T(() => n(), async (e) => e.pageThumbnailFile ? await J(e.pageThumbnailFile) : t), i = () => (n()?.type || e.data.idType[t] || "").toLowerCase(), a = () => i() === "photos", [o] = T(() => e.entry.found || a() ? !1 : t, Aa), [s] = T(() => a() ? t : !1, (e) => q(e).catch(() => "")), c = () => a() && s()?.trim() || n()?.title || e.data.idTitle[t] || t, l = () => e.data.idTags[t] || [];
+function Ha(e) {
+	let t = e.entry.id, [n] = T(() => Fa(t)), [r] = T(() => n(), async (e) => e.pageThumbnailFile ? await J(e.pageThumbnailFile) : t), i = () => (n()?.type || e.data.idType[t] || "").toLowerCase(), a = () => i() === "photos", [o] = T(() => e.entry.found || a() ? !1 : t, Ia), [s] = T(() => a() ? t : !1, (e) => q(e).catch(() => "")), c = () => a() && s()?.trim() || n()?.title || e.data.idTitle[t] || t, l = () => e.data.idTags[t] || [];
 	return (() => {
 		var s = Si(), u = s.firstChild, d = u.firstChild, f = u.nextSibling, p = f.firstChild, m = p.firstChild, h = p.nextSibling;
 		return L(d, A(M, {
@@ -3328,11 +3353,11 @@ function Ia(e) {
 				return r();
 			},
 			get children() {
-				return A(Pa, { get id() {
+				return A(Ba, { get id() {
 					return r();
 				} });
 			}
-		})), L(m, A(Ma, {
+		})), L(m, A(Ra, {
 			get text() {
 				return c();
 			},
@@ -3348,7 +3373,7 @@ function Ia(e) {
 					(() => {
 						var e = yi();
 						return L(e, (() => {
-							var e = N(() => !!aa.has(i()));
+							var e = N(() => !!da.has(i()));
 							return () => e() ? X(n().startDate) : [
 								N(() => X(n().startDate)),
 								" – ",
@@ -3361,7 +3386,7 @@ function Ia(e) {
 					N(() => e.data.views[t] || 0)
 				];
 			}
-		})), L(f, A(Fa, {
+		})), L(f, A(Va, {
 			get tags() {
 				return l();
 			},
@@ -3399,7 +3424,7 @@ function Ia(e) {
 									return L(t, () => e.entry.found.ts), t;
 								})(), " "];
 							}
-						}), A(Na, { get text() {
+						}), A(za, { get text() {
 							return e.entry.found.text;
 						} })];
 					}
@@ -3414,9 +3439,9 @@ function Ia(e) {
 		}), s;
 	})();
 }
-function La(e) {
+function Ua(e) {
 	return (t) => {
-		let [n] = T(() => ka(t.entry.id)), [r] = T(() => n()?.title ? n() : !1, (n) => e(n, t.words));
+		let [n] = T(() => Fa(t.entry.id)), [r] = T(() => n()?.title ? n() : !1, (n) => e(n, t.words));
 		return A(M, {
 			get when() {
 				return r();
@@ -3427,34 +3452,34 @@ function La(e) {
 		});
 	};
 }
-var Ra = {
+var Wa = {
 	"Detailed List": {
-		item: Ia,
+		item: Ha,
 		wrapper: ""
 	},
 	Cards: {
-		item: (e) => A(Ql, {
+		item: (e) => A(iu, {
 			get id() {
 				return e.entry.id;
 			},
 			get words() {
 				return e.words;
 			},
-			render: Du
+			render: Nu
 		}),
 		wrapper: "ResultCards"
 	},
 	Compact: {
-		item: La(td),
+		item: Ua(cd),
 		wrapper: "ResultCompact"
 	},
 	List: {
-		item: La(nd),
+		item: Ua(ld),
 		wrapper: "ResultPlain"
 	}
-}, za = Object.keys(Ra);
-function Ba(e) {
-	let t = () => Ra[e.shared.view];
+}, Ga = Object.keys(Wa);
+function Ka(e) {
+	let t = () => Wa[e.shared.view];
 	return (() => {
 		var n = Ci();
 		return L(n, A(j, {
@@ -3479,7 +3504,7 @@ function Ba(e) {
 		})), C(() => I(n, t().wrapper)), n;
 	})();
 }
-function Va(e) {
+function qa(e) {
 	let t = () => {
 		let t = [], n = -1;
 		for (let r = 0; r < e.pages; r++) (r === 0 || r === e.pages - 1 || Math.abs(r - e.page) <= 2) && (n >= 0 && r - n > 1 && t.push(-1), t.push(r), n = r);
@@ -3525,7 +3550,7 @@ function Va(e) {
 		}
 	});
 }
-function Ha(e) {
+function Ja(e) {
 	let [t, n] = S(e.value.tags), [r, i] = S(e.value.q), [a, o] = S(-1), [s, c] = S(!1), l;
 	te(() => {
 		let t = e.value;
@@ -3599,91 +3624,97 @@ function Ha(e) {
 		}), null), g.$$click = p, C(() => F(h, "placeholder", t().length ? "Add tags or search text…" : "Search articles, or type to find a tag…")), C(() => h.value = r()), e;
 	})();
 }
-function Ua() {
-	let [e, t] = S(Sa()), [n, r] = S(Z("sSort", "relevancy", (e) => $i.includes(e))), [i, a] = S(Z("sResultView", za[0], (e) => za.includes(e))), [o, s] = S(Z("sTagMode", ta[0], (e) => ta.includes(e))), [c, l] = S(""), [u, d] = S(null), [f, p] = S(0), [m] = T(Ca), [h] = T(() => m() ? {
+function Ya() {
+	let [e, t] = S(Oa()), [n, r] = S(Z("sSort", "relevancy", (e) => $i.includes(e))), [i, a] = S(Z("sResultView", Ga[0], (e) => Ga.includes(e))), [o, s] = S(Z("sTagMode", ta[0], (e) => ta.includes(e))), [c, l] = S(Z("sPageFilter", oa[0], (e) => oa.includes(e))), [u, d] = S(""), [f, p] = S(null), [m, h] = S(0), [g] = T(ka), [_] = T(() => g() ? {
 		...e(),
 		mode: o()
-	} : !1, (e) => Oa(e, m(), e.mode)), g = w(() => m() ? e().tags.map((e) => m().titleLookup[e.toLowerCase()]).filter(Boolean) : []), _ = w(() => m() ? ja(n(), m(), g()) : () => 0), v = w(() => {
+	} : !1, (e) => Pa(e, g(), e.mode)), v = w(() => g() ? e().tags.map((e) => g().titleLookup[e.toLowerCase()]).filter(Boolean) : []), y = w(() => g() ? La(n(), g(), v()) : () => 0), b = w(() => {
 		let e = /* @__PURE__ */ new Map();
-		if (!m() || h.loading) return e;
-		for (let t of h() || []) {
-			let n = m().idType[t.id] || "other";
-			e.has(n) || e.set(n, []), e.get(n).push(t);
+		if (!g() || _.loading) return e;
+		for (let t of _() || []) {
+			let n = g().idType[t.id] || "other";
+			sa[c()].has(n) || (e.has(n) || e.set(n, []), e.get(n).push(t));
 		}
 		return new Map([...e].sort((e, t) => t[1].length - e[1].length || e[0].localeCompare(t[0])));
-	}), y = w(() => [...v()].flatMap(([, e]) => e)), b = w(() => [{
+	}), x = w(() => [...b()].flatMap(([, e]) => e)), ee = w(() => [{
 		key: "",
 		label: "All",
-		list: y()
-	}, ...[...v()].map(([e, t]) => ({
+		list: x()
+	}, ...[...b()].map(([e, t]) => ({
 		key: e,
-		label: fa(e),
+		label: va(e),
 		list: t
-	}))]), x = () => c() === "" || v().has(c()) ? c() : "", ee = w(() => [...x() === "" ? y() : v().get(x()) || []].sort(_())), ne = (e) => [...e].sort(_()).slice(0, 3).map((e) => m().idTitle[e.id] || e.id), ie = w(() => ({
-		data: m(),
-		words: ga(e().q),
+	}))]), ne = () => u() === "" || b().has(u()) ? u() : "", ie = w(() => [...ne() === "" ? x() : b().get(ne()) || []].sort(y())), ae = (e) => [...e].sort(y()).slice(0, 3).map((e) => g().idTitle[e.id] || e.id), oe = w(() => ({
+		data: g(),
+		words: Sa(e().q),
 		tags: e().tags,
 		view: i()
 	}));
-	te(() => ri("sSort", n())), te(() => ri("sResultView", i())), te(() => ri("sTagMode", o()));
-	let ae = () => t(Sa());
-	window.addEventListener("popstate", ae), re(() => window.removeEventListener("popstate", ae));
-	let oe = () => ee().length, se = () => Math.max(1, Math.ceil(oe() / 50)), D = () => ee().slice(f() * 50, (f() + 1) * 50);
+	te(() => Q("sSort", n())), te(() => Q("sResultView", i())), te(() => Q("sTagMode", o())), te(() => Q("sPageFilter", c()));
+	let se = () => t(Oa());
+	window.addEventListener("popstate", se), re(() => window.removeEventListener("popstate", se));
+	let D = () => ie().length, ce = () => Math.max(1, Math.ceil(D() / 50)), le = () => ie().slice(m() * 50, (m() + 1) * 50);
 	te(() => {
-		ee(), E(() => p(0));
+		ie(), E(() => h(0));
 	});
-	function ce(e) {
-		p(e), window.scrollTo({ top: 0 });
+	function ue(e) {
+		h(e), window.scrollTo({ top: 0 });
 	}
-	function le(e) {
-		history.pushState(null, "", xa(e.tags, e.q)), t(e);
+	function O(e) {
+		history.pushState(null, "", Da(e.tags, e.q)), t(e);
 	}
 	return (() => {
 		var t = Fi();
 		return L(t, A(M, {
 			get when() {
-				return m();
+				return g();
 			},
 			get fallback() {
 				return Ii();
 			},
 			get children() {
-				return [A(Ha, {
+				return [A(Ja, {
 					get data() {
-						return m();
+						return g();
 					},
 					get value() {
 						return e();
 					},
-					onSubmit: le
+					onSubmit: O
 				}), (() => {
-					var e = Pi(), t = e.firstChild, c = t.firstChild, p = c.firstChild, m = p.firstChild.nextSibling, g = p.nextSibling, _ = g.firstChild.nextSibling, v = g.nextSibling.firstChild.nextSibling, y = c.nextSibling, S = t.nextSibling, ee = S.firstChild;
-					return m.addEventListener("change", (e) => r(e.target.value)), L(m, A(j, {
+					var e = Pi(), t = e.firstChild, u = t.firstChild, h = u.firstChild, g = h.firstChild.nextSibling, v = h.nextSibling, y = v.firstChild.nextSibling, b = v.nextSibling, x = b.firstChild.nextSibling, S = b.nextSibling.firstChild.nextSibling, te = u.nextSibling, w = t.nextSibling, T = w.firstChild;
+					return g.addEventListener("change", (e) => r(e.target.value)), L(g, A(j, {
 						each: Qi,
 						children: ([e, t]) => (() => {
 							var r = Li();
 							return r.value = e, L(r, t), C(() => r.selected = n() === e), r;
 						})()
-					})), _.addEventListener("change", (e) => a(e.target.value)), L(_, A(j, {
-						each: za,
+					})), y.addEventListener("change", (e) => a(e.target.value)), L(y, A(j, {
+						each: Ga,
 						children: (e) => (() => {
 							var t = Li();
 							return t.value = e, L(t, e), C(() => t.selected = i() === e), t;
 						})()
-					})), v.addEventListener("change", (e) => s(e.target.value)), L(v, A(j, {
+					})), x.addEventListener("change", (e) => s(e.target.value)), L(x, A(j, {
 						each: ea,
 						children: ([e, t]) => (() => {
 							var n = Li();
 							return n.value = e, L(n, t), C(() => n.selected = o() === e), n;
 						})()
-					})), L(y, A(j, {
+					})), S.addEventListener("change", (e) => l(e.target.value)), L(S, A(j, {
+						each: aa,
+						children: ([e, t]) => (() => {
+							var n = Li();
+							return n.value = e, L(n, t), C(() => n.selected = c() === e), n;
+						})()
+					})), L(te, A(j, {
 						get each() {
-							return b();
+							return ee();
 						},
 						children: (e) => (() => {
 							var t = Bi(), n = t.firstChild, r = n.firstChild, i = r.nextSibling;
-							return i.nextSibling, t.addEventListener("mouseleave", () => d(null)), n.$$click = () => {
-								l(e.key), d(e.key), document.activeElement?.blur();
+							return i.nextSibling, t.addEventListener("mouseleave", () => p(null)), n.$$click = () => {
+								d(e.key), p(e.key), document.activeElement?.blur();
 							}, L(n, () => e.label, r), L(n, () => e.list.length, i), L(t, A(M, {
 								get when() {
 									return N(() => e.key !== "")() && e.list.length;
@@ -3692,7 +3723,7 @@ function Ua() {
 									var t = zi();
 									return L(t, A(j, {
 										get each() {
-											return ne(e.list);
+											return ae(e.list);
 										},
 										children: (e) => (() => {
 											var t = Vi();
@@ -3708,7 +3739,7 @@ function Ua() {
 									}), null), t;
 								}
 							}), null), C((r) => {
-								var i = u() === e.key, a = x() === e.key, o = ia(e.key), s = x() === e.key;
+								var i = f() === e.key, a = ne() === e.key, o = ua(e.key), s = ne() === e.key;
 								return i !== r.e && t.classList.toggle("quiet", r.e = i), a !== r.t && n.classList.toggle("active", r.t = a), o !== r.a && Ze(n, "--chip", r.a = o), s !== r.o && F(n, "aria-pressed", r.o = s), r;
 							}, {
 								e: void 0,
@@ -3717,56 +3748,56 @@ function Ua() {
 								o: void 0
 							}), t;
 						})()
-					})), L(ee, A(M, {
+					})), L(T, A(M, {
 						get when() {
-							return !h.loading;
+							return !_.loading;
 						},
 						fallback: "Searching. . . Please be patient, your own PC/Phone is computing this not any server!",
 						get children() {
-							return `${oe()} result${oe() === 1 ? "" : "s"}`;
+							return `${D()} result${D() === 1 ? "" : "s"}`;
 						}
-					})), L(S, A(M, {
+					})), L(w, A(M, {
 						get when() {
-							return !h.loading;
+							return !_.loading;
 						},
 						get children() {
 							return [
 								A(M, {
 									get when() {
-										return f() > 0;
+										return m() > 0;
 									},
 									get children() {
-										return A(Va, {
+										return A(qa, {
 											get page() {
-												return f();
+												return m();
 											},
 											get pages() {
-												return se();
+												return ce();
 											},
-											onPage: ce
+											onPage: ue
 										});
 									}
 								}),
-								A(Ba, {
+								A(Ka, {
 									get items() {
-										return D();
+										return le();
 									},
 									get shared() {
-										return ie();
+										return oe();
 									}
 								}),
-								A(Va, {
+								A(qa, {
 									get page() {
-										return f();
+										return m();
 									},
 									get pages() {
-										return se();
+										return ce();
 									},
-									onPage: ce
+									onPage: ue
 								}),
 								A(M, {
 									get when() {
-										return oe() === 0;
+										return D() === 0;
 									},
 									get children() {
 										return Ni();
@@ -3788,7 +3819,7 @@ Ge([
 ]);
 //#endregion
 //#region src/Renderers.jsx
-var Wa = /*#__PURE__*/ P("<span>"), Ga = /*#__PURE__*/ P("<img class=UserAvatar>"), Ka = /*#__PURE__*/ P("<div class=UserBubble>"), qa = /*#__PURE__*/ P("<div class=UserCard><a class=UserLink><span class=UserLabel><span class=UserName></span><span class=UserCount>(+<!>)"), Ja = /*#__PURE__*/ P("<div>Loading…"), Ya = /*#__PURE__*/ P("<div class=NoContent>No user found with that name."), Xa = /*#__PURE__*/ P("<img class=UserProfileAvatar>"), Za = /*#__PURE__*/ P("<a target=_blank rel=\"noopener noreferrer\">"), Qa = /*#__PURE__*/ P("<div class=UserProfileBio>"), $a = /*#__PURE__*/ P("<div class=UserProfileJoined>Joined "), eo = /*#__PURE__*/ P("<div class=\"UserProfile fade-in\"><div class=UserBanner></div><div class=UserProfileHead><div><h1 class=article-title></h1><div><span class=UserRank> (+<!>)</span></div></div></div><div class=ArticleTabs></div><div class=\"TaggedList fade-in\">"), to = /*#__PURE__*/ P("<button type=button class=PinButton> (<!>)"), no = /*#__PURE__*/ P("<div class=ResultCards>"), ro = /*#__PURE__*/ P("<div class=ResultCompact>"), io = /*#__PURE__*/ P("<div>"), ao = /*#__PURE__*/ P("<img>"), oo = /*#__PURE__*/ P("<a class=CitationTitle target=_blank rel=noopener>. "), so = /*#__PURE__*/ P("<a class=CitationUrl target=_blank rel=noopener>"), co = /*#__PURE__*/ P("<div class=CitationItem><div class=CitationIcon></div><div class=CitationText>"), lo = /*#__PURE__*/ P("<span class=CitationTitle>. "), uo = /*#__PURE__*/ P("<div class=ResultTags>"), fo = /*#__PURE__*/ P("<span class=ChangeAdd>+"), po = /*#__PURE__*/ P("<span class=ChangeDel>-"), mo = /*#__PURE__*/ P("<div class=Citations><h2>Citations"), ho = /*#__PURE__*/ P("<h2>Tags"), go = /*#__PURE__*/ P("<h2>Contributors"), _o = /*#__PURE__*/ P("<div class=UserCards>"), vo = /*#__PURE__*/ P("<button type=button class=PinButton>📌"), yo = /*#__PURE__*/ P("<div class=ArticleTabs><a class=PinButton>Edit Page"), bo = /*#__PURE__*/ P("<a>"), xo = /*#__PURE__*/ P("<th>End"), So = /*#__PURE__*/ P("<div class=InventoryTableWrap><table class=InventoryTable><thead><tr><th></th><th>Start</th></tr></thead><tbody>"), Co = /*#__PURE__*/ P("<th>"), wo = /*#__PURE__*/ P("<td class=InventoryDate>"), To = /*#__PURE__*/ P("<tr><td></td><td class=InventoryDate>"), Eo = /*#__PURE__*/ P("<td>"), Do = /*#__PURE__*/ P("<h2>Locations"), Oo = /*#__PURE__*/ P("<div class=\"InventoryTab fade-in\">"), ko = /*#__PURE__*/ P("<h2>"), Ao = /*#__PURE__*/ P("<h3>"), jo = /*#__PURE__*/ P("<button type=button class=PinButton>Article"), Mo = /*#__PURE__*/ P("<button type=button class=PinButton>Inventory"), No = /*#__PURE__*/ P("<div class=ArticleTabs><select class=PinButton value><option value disabled hidden selected>Edit"), Po = /*#__PURE__*/ P("<div class=\"TaggedList fade-in\">"), Fo = /*#__PURE__*/ P("<option>"), Io = /*#__PURE__*/ P("<h1 class=article-title>Settings"), Lo = /*#__PURE__*/ P("<div class=SettingsNote>Holiday theme active: <!>. Your selected theme returns when the holiday period ends."), Ro = /*#__PURE__*/ P("<div class=SettingsCustomPanel><div class=SettingsColorGrid></div><div class=SettingsFontRow></div><div class=SettingsRow><label class=SettingsLabel>Logo</label><select class=SettingsSelect>"), zo = /*#__PURE__*/ P("<div class=\"SettingsPage fade-in\"><div class=SettingsSection><h2 class=SettingsSectionTitle>Theme</h2><div class=SettingsRow><label class=SettingsLabel>Holiday Theming</label><input type=checkbox class=SettingsToggle></div><div class=SettingsRow><label class=SettingsLabel>Theme</label><select class=SettingsSelect></select></div></div><div class=SettingsSection><h2 class=SettingsSectionTitle>Layout</h2><div class=SettingsRow><label class=SettingsLabel>Wide Pages</label><input type=checkbox class=SettingsToggle>"), Bo = /*#__PURE__*/ P("<div class=SettingsColorCell><label class=SettingsColorLabel></label><input type=color class=SettingsColorPicker>"), Vo = /*#__PURE__*/ P("<div class=SettingsFontCell><label class=SettingsLabel></label><select class=SettingsSelect>"), Ho = /*#__PURE__*/ P("<h1 class=article-title>Nerd Stuff"), Uo = /*#__PURE__*/ P("<div class=StatsPage>"), Wo = /*#__PURE__*/ P("<div>Loading stats…"), Go = /*#__PURE__*/ P("<div class=Citations>"), Ko = /*#__PURE__*/ P("<table class=DownloadsTable><thead><tr><th>Article</th><th>Download</th></tr></thead><tbody>"), qo = /*#__PURE__*/ P("<tr><td><a target=_blank rel=\"noopener noreferrer\">"), Jo = /*#__PURE__*/ P("<br>"), Yo = /*#__PURE__*/ P("<div class=SiteDetails><div><strong>Total Homepage Views:</strong> </div><div><strong>Total Searches:</strong> </div><h3>Homepage Views by Month</h3><ul>"), Xo = /*#__PURE__*/ P("<li>: "), Zo = /*#__PURE__*/ P("<div class=\"Card fade-in\"><div class=CardImage></div><div class=CardTextArea><div class=CardLink><span><a></a></span></div><div class=CardText><strong></strong> 👁"), Qo = /*#__PURE__*/ P("<a><img loading=lazy>", !0, !1, !1), $o = /*#__PURE__*/ P("<a class=CardImageExcerpt>"), es = /*#__PURE__*/ P("<span class=ReviewEmoji>"), ts = /*#__PURE__*/ P("<div class=\"ReviewCard fade-in\"><div class=ReviewTitle><a></a></div><div class=ReviewMeta></div><div class=ReviewBody>"), ns = /*#__PURE__*/ P("<span class=PostTime>"), rs = /*#__PURE__*/ P("<span class=PostDeleted>[Deleted]"), is = /*#__PURE__*/ P("<h3 class=PostTitle>"), as = /*#__PURE__*/ P("<div class=PostSubject>"), os = /*#__PURE__*/ P("<div class=SteamPostBox><div class=SteamAvatar></div><div class=SteamPostContent><div class=PostHeaderMeta><span class=PostAuthor>"), ss = /*#__PURE__*/ P("<span class=CommentTime>"), cs = /*#__PURE__*/ P("<blockquote class=CommentQuote>"), ls = /*#__PURE__*/ P("<div class=CommentSubject>"), us = /*#__PURE__*/ P("<div class=SteamPostBox><div class=SteamAvatar style=\"background-image:url('/viewers/cep-js/assets/Social Posts/Scott.jpg')\"></div><div class=SteamPostContent><div class=CommentHeaderMeta><span class=PostAuthor><span style=color:#aedd08>Scott</span> <span style=color:#e9d528>[developer]"), ds = /*#__PURE__*/ P("<div class=\"SteamCommentBody fade-in\"><div class=SteamCommentHeader><a></a></div><div class=SteamCommentPreview>"), fs = /*#__PURE__*/ P("<div class=LIText>"), ps = /*#__PURE__*/ P("<span class=LIHashtag>"), ms = /*#__PURE__*/ P("<span class=LIPhotoMore>+"), hs = /*#__PURE__*/ P("<a class=LIPhoto><img loading=lazy>", !0, !1, !1), gs = /*#__PURE__*/ P("<div class=LILinks>"), _s = /*#__PURE__*/ P("<a target=_blank rel=\"noopener noreferrer\">Watch on LinkedIn"), vs = /*#__PURE__*/ P("<div class=LINotice><span>▶ This post includes a video."), ys = /*#__PURE__*/ P("<div class=LINotice>📄 This post includes a document."), bs = /*#__PURE__*/ P("<div class=LINotice>📊 This post includes a poll."), xs = /*#__PURE__*/ P("<a class=LILink target=_blank rel=\"noopener noreferrer\"><span class=LILinkDomain></span><span class=LILinkUrl>"), Ss = /*#__PURE__*/ P("<div class=LIHeader><div class=LIAvatar></div><div class=LIHeaderText><div class=LIName></div><div class=LIMeta><svg class=LIGlobe viewBox=\"0 0 16 16\"width=14 height=14 aria-label=Public fill=none stroke=currentColor stroke-width=1.2><circle cx=8 cy=8 r=6.5></circle><ellipse cx=8 cy=8 rx=2.8 ry=6.5></ellipse><line x1=1.5 y1=8 x2=14.5 y2=8>"), Cs = /*#__PURE__*/ P("<a class=LIQuoteAuthor target=_blank rel=\"noopener noreferrer\">"), ws = /*#__PURE__*/ P("<div class=LIQuoteFoot><a target=_blank rel=\"noopener noreferrer\">View original post"), Ts = /*#__PURE__*/ P("<div class=LIQuote><div class=LIQuoteHead>"), Es = /*#__PURE__*/ P("<div class=LIFooter><a target=_blank rel=\"noopener noreferrer\">View on LinkedIn"), Ds = /*#__PURE__*/ P("<div class=LILoading>Loading…"), Os = /*#__PURE__*/ P("<span class=LIQuoteAuthor>Quoted post"), ks = /*#__PURE__*/ P("<span class=LIQuoteAuthor>"), As = /*#__PURE__*/ P("<div class=\"LinkedInCardWrap fade-in\"><div class=\"SteamCommentHeader LICardHeader\"><a></a></div><div class=LinkedInCard>"), js = /*#__PURE__*/ P("<h1 class=article-title>"), Ms = /*#__PURE__*/ P("<div class=\"ArticleBody type-linkedin-post\"><div class=\"LinkedInCard LinkedInArticle fade-in\">"), Ns = /*#__PURE__*/ P("<div class=TWText>"), Ps = /*#__PURE__*/ P("<span class=TWEntity>"), Fs = /*#__PURE__*/ P("<a class=TWPhoto><img loading=lazy>", !0, !1, !1), Is = /*#__PURE__*/ P("<div class=TWLinks>"), Ls = /*#__PURE__*/ P("<a target=_blank rel=\"noopener noreferrer\">Watch video"), Rs = /*#__PURE__*/ P("<div class=TWNotice><span>▶ This post includes a video."), zs = /*#__PURE__*/ P("<a class=TWLink target=_blank rel=\"noopener noreferrer\"><span class=TWLinkDomain></span><span class=TWLinkUrl>"), Bs = /*#__PURE__*/ P("<div class=TWHandle>@"), Vs = /*#__PURE__*/ P("<div class=TWHeader><div class=TWAvatar></div><div class=TWHeaderText><div class=TWName></div></div><svg class=TWLogo viewBox=\"0 0 24 24\"width=20 height=20 aria-label=X fill=currentColor><path d=\"M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z\">"), Hs = /*#__PURE__*/ P("<div class=TWReplyTo>Replying to "), Us = /*#__PURE__*/ P("<div class=TWQuote>"), Ws = /*#__PURE__*/ P("<div class=TWFooter>"), Gs = /*#__PURE__*/ P("<div class=TWLoading>Loading…"), Ks = /*#__PURE__*/ P("<div class=\"TwitterCardWrap fade-in\"><div class=\"SteamCommentHeader TWCardHeader\"><a></a></div><div class=TwitterCard>"), qs = /*#__PURE__*/ P("<div class=\"ArticleBody type-twitter-post\"><div class=\"TwitterCard TwitterArticle fade-in\">"), Js = /*#__PURE__*/ P("<div><div></div><div><div><span><a></a></span></div><div><strong></strong> 👁"), Ys = /*#__PURE__*/ P("<div><div></div><div><div><a></a></div><div><strong></strong> 👁"), Xs = /*#__PURE__*/ P("<div><a></a><span class=ListMeta><strong></strong> 👁"), Zs = /*#__PURE__*/ P("<div class=404>You've found an article that doesn't exist yet! Click the logo to head back home."), Qs = /*#__PURE__*/ P("<div class=RecentChangeThumb>"), $s = /*#__PURE__*/ P("<div class=RecentChangeRow><div class=RecentChangeBody><div class=RecentChangeMetaLine><span>"), ec = /*#__PURE__*/ P("<div class=Homepage><center>Welcome to Cheese-E-Pedia! This unofficial wiki is the archive for all things animatronics!<br>Use the search above to explore our site! Something not listed here? Help contribute or <a href=\"/?v=cep-editor\">create a new page!</a><br><br><strong>11/17/26: Welcome to the new CEP remodel! <a href=\"/?v=cep-js\">click here if you need to return</a> to the old viewer. Since this layout is new, leave feedback on the <a href=https://forum.cheeseepedia.org/t/cep-solid-wiki-overhaul/485/43>forum thread</a>, as the old renderer will be phased out later on.</strong></center><h2>News</h2><h2>Wiki</h2><h2>Community"), tc = /*#__PURE__*/ P("<div class=Carousel>"), nc = /*#__PURE__*/ P("<nav class=Nav>"), rc = /*#__PURE__*/ P("<details><summary></summary><div>"), ic = /*#__PURE__*/ P("<div class=NoContent>No pinned pages yet. Use the 📌 button on any page to pin it."), ac = /*#__PURE__*/ P("<h3>Started on This Day"), oc = /*#__PURE__*/ P("<h3>Ended on This Day"), sc = /*#__PURE__*/ P("<div class=NoContent>No pages started or ended on this day."), cc = /*#__PURE__*/ P("<div class=RecentChanges>"), lc = /*#__PURE__*/ P("<ul>"), uc = /*#__PURE__*/ P("<div class=RecentChangesItem><div class=ListMeta>"), dc = /*#__PURE__*/ P("<li>"), fc = /*#__PURE__*/ P("<div class=Footer>Last Updated: <!>. Content is available under CC BY-SA 4.0. and rehostable. Cheese-E-Pedia is not associated with any person, company, or entity in its articles. <a href=https://youtu.be/Vce1hFNVI1o>All</a> rights <a href=https://vyletpony.bandcamp.com/track/falling-in-love-with-a-corporate-illustration>reserved</a> for <a href=https://youtu.be/y8LVM3rVSM4>our</a> lovely <a href=https://vyletpony.bandcamp.com/track/webpunk-ft-nekosnicker>trans</a> queers <a href=https://youtu.be/hdus_rz7O3o>forever</a>! <a href=https://www.tumblr.com/ytpforyouandme/728755424298401793>Corporations</a> should rot in <a href=https://stomachbook.bandcamp.com/track/my-diorama>hell</a>, keep things <a href=https://youtu.be/tkUgOT22F5s>independent</a> and <a href=https://crimethinc.com/>community</a> focused, and no <a href=https://consumerrights.wiki/w/Main_Page>gatekeepers!</a><br><br><a href=\"/?v=cep-solid&amp;=75z6oyfn7xf7t4ol\">About</a> • <a href=\"/?v=cep-solid&amp;=434ngf34ngjktegrgt\">Privacy Policy</a> • <a href=\"/?v=cep-solid&amp;=o2eldeduwff18fw2\">Rules</a> • <a href=\"/?v=cep-solid&amp;=v144sposbsi3z29v\">FAQ</a> • <a href=\"/?v=cep-solid&amp;page=stats\">Nerd Stuff</a> • <a href=\"/?v=cep-solid&amp;=434ngf34ngjktegrfh\">Manual</a> • <a href=\"/?v=cep-solid&amp;page=settings\">Settings"), pc = /*#__PURE__*/ P("<div class=SplashText>"), mc = /*#__PURE__*/ P("<div class=Header><a href=\"/?v=cep-solid\"class=Logo><img alt=Cheesepedia></a><div class=FlavorText>Now at<div class=roller-container><div class=roller-track><span><strong></strong> articles</span><span><strong></strong> photos</span><span><strong></strong> videos</span><span><strong></strong> tags</span><span><strong></strong> articles</span></div></div>contributed by <strong><a href=https://forum.cheeseepedia.org/> users!</a></strong><br>"), hc = /*#__PURE__*/ P("<button class=FakeSearchBar>Search..."), gc = /*#__PURE__*/ P("<button type=button class=PinButton>"), _c = /*#__PURE__*/ P("<div class=TabPanel>"), vc = /*#__PURE__*/ P("<h2>Cheese-E-Shuffle"), yc = /*#__PURE__*/ P("<div>Nothing found."), bc = /*#__PURE__*/ P("<div id=RandomCards class=Carousel>"), xc = /*#__PURE__*/ P("<div class=infobox-list><strong>:</strong><ul>"), Sc = /*#__PURE__*/ P("<iframe title=Video loading=lazy allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen\"allowfullscreen referrerpolicy=strict-origin-when-cross-origin>", !0, !1, !1), Cc = /*#__PURE__*/ P("<video controls preload=metadata>"), wc = /*#__PURE__*/ P("<a class=VideoLink target=_blank rel=\"noopener noreferrer\">"), Tc = /*#__PURE__*/ P("<div class=\"VideoEmbed fade-in\">"), Ec = /*#__PURE__*/ P("<div class=OldWarning>The following article content is unsourced, in an old formatting, and needs to be rewritten. Any new text added to the page will hide this previous content."), Dc = /*#__PURE__*/ P("<div class=fade-in>"), Oc = /*#__PURE__*/ P("<div class=\"ArticleBody type-video\"><div class=\"content fade-in type-video\"><h2>Video Transcription"), kc = /*#__PURE__*/ P("<div class=\"NoContent fade-in\">No transcription provided by source."), Ac = /*#__PURE__*/ P("<div class=\"PhotoCompact fade-in\"><a class=PhotoCompactImage><img loading=lazy></a><div class=PhotoCompactDate><strong></strong> 👁 ", !0, !1, !1), jc = /*#__PURE__*/ P("<div class=\"PhotoListItem fade-in\"><a><img loading=lazy class=PhotoListImg>", !0, !1, !1), Mc = /*#__PURE__*/ P("<div class=\"ArticleBody type-photo\"><div class=\"ArticlePhoto fade-in type-photo\"></div><div class=\"content fade-in type-photo\"><h2>Image Description"), Nc = /*#__PURE__*/ P("<div class=\"NoContent fade-in\">No description provided. Help write one for accessibility."), Pc = /*#__PURE__*/ P("<tr><td><strong>Floorspace</strong></td><td>ft<sup>2</sup><div class=emoji>📐"), Fc = /*#__PURE__*/ P("<div class=infobox-list><strong>Credits:</strong><ul>"), Ic = /*#__PURE__*/ P("<div class=\"infobox fade-in\"><div class=infobox-thumbnail></div><table><tbody><tr><td><strong>Operated</strong></td><td><div class=emoji>🚧</div><br><div class=emoji>☠️"), Lc = /*#__PURE__*/ P("<div class=ArticleBody><div class=\"content fade-in\">"), Rc = /*#__PURE__*/ P("<li><strong></strong> (<!>)"), zc = /*#__PURE__*/ P("<div class=infobox-desc>"), Bc = /*#__PURE__*/ P("<li><strong></strong> (<!> – <!>)"), Vc = /*#__PURE__*/ P("<li><a target=_blank rel=\"noopener noreferrer\">"), Hc = /*#__PURE__*/ P("<li><strong>:</strong> "), Uc = /*#__PURE__*/ P("<div class=\"NoContent fade-in\">No article content. Come write some!"), Wc = "/viewers/cep-solid/compiled-json/avatars", Gc = "/viewers/cep-solid/compiled-json/backgrounds", Kc = [
+var Xa = /*#__PURE__*/ P("<span>"), Za = /*#__PURE__*/ P("<img class=UserAvatar>"), Qa = /*#__PURE__*/ P("<div class=UserBubble>"), $a = /*#__PURE__*/ P("<div class=UserCard><a class=UserLink><span class=UserLabel><span class=UserName></span><span class=UserCount>(+<!>)"), eo = /*#__PURE__*/ P("<div>Loading…"), to = /*#__PURE__*/ P("<div class=NoContent>No user found with that name."), no = /*#__PURE__*/ P("<img class=UserProfileAvatar>"), ro = /*#__PURE__*/ P("<a target=_blank rel=\"noopener noreferrer\">"), io = /*#__PURE__*/ P("<div class=UserProfileBio>"), ao = /*#__PURE__*/ P("<div class=UserProfileJoined>Joined "), oo = /*#__PURE__*/ P("<div class=\"UserProfile fade-in\"><div class=UserBanner></div><div class=UserProfileHead><div><h1 class=article-title></h1><div><span class=UserRank> (+<!>)</span></div></div></div><div class=ArticleTabs></div><div class=\"TaggedList fade-in\">"), so = /*#__PURE__*/ P("<button type=button class=PinButton> (<!>)"), co = /*#__PURE__*/ P("<div class=ResultCards>"), lo = /*#__PURE__*/ P("<div class=ResultCompact>"), uo = /*#__PURE__*/ P("<div>"), fo = /*#__PURE__*/ P("<img>"), po = /*#__PURE__*/ P("<a class=CitationTitle target=_blank rel=noopener>. "), mo = /*#__PURE__*/ P("<a class=CitationUrl target=_blank rel=noopener>"), ho = /*#__PURE__*/ P("<div class=CitationItem><div class=CitationIcon></div><div class=CitationText>"), go = /*#__PURE__*/ P("<span class=CitationTitle>. "), _o = /*#__PURE__*/ P("<div class=ResultTags>"), vo = /*#__PURE__*/ P("<span class=ChangeAdd>+"), yo = /*#__PURE__*/ P("<span class=ChangeDel>-"), bo = /*#__PURE__*/ P("<div class=Citations><h2>Citations"), xo = /*#__PURE__*/ P("<h2>Tags"), So = /*#__PURE__*/ P("<h2>Contributors"), Co = /*#__PURE__*/ P("<div class=UserCards>"), wo = /*#__PURE__*/ P("<button type=button class=PinButton>📌"), To = /*#__PURE__*/ P("<div class=ArticleTabs><a class=PinButton>Edit Page"), Eo = /*#__PURE__*/ P("<a>"), Do = /*#__PURE__*/ P("<th>End"), Oo = /*#__PURE__*/ P("<div class=InventoryTableWrap><table class=InventoryTable><thead><tr><th></th><th>Start</th></tr></thead><tbody>"), ko = /*#__PURE__*/ P("<th>"), Ao = /*#__PURE__*/ P("<td class=InventoryDate>"), jo = /*#__PURE__*/ P("<tr><td></td><td class=InventoryDate>"), Mo = /*#__PURE__*/ P("<td>"), No = /*#__PURE__*/ P("<h2>Locations"), Po = /*#__PURE__*/ P("<div class=\"InventoryTab fade-in\">"), Fo = /*#__PURE__*/ P("<h2>"), Io = /*#__PURE__*/ P("<h3>"), Lo = /*#__PURE__*/ P("<button type=button class=PinButton>Article"), Ro = /*#__PURE__*/ P("<button type=button class=PinButton>Inventory"), zo = /*#__PURE__*/ P("<div class=ArticleTabs><select class=PinButton value><option value disabled hidden selected>Edit"), Bo = /*#__PURE__*/ P("<div class=\"TaggedList fade-in\">"), Vo = /*#__PURE__*/ P("<option>"), Ho = /*#__PURE__*/ P("<h1 class=article-title>Settings"), Uo = /*#__PURE__*/ P("<div class=SettingsNote>Holiday theme active: <!>. Your selected theme returns when the holiday period ends."), Wo = /*#__PURE__*/ P("<div class=SettingsCustomPanel><div class=SettingsColorGrid></div><div class=SettingsFontRow></div><div class=SettingsRow><label class=SettingsLabel>Logo</label><select class=SettingsSelect>"), Go = /*#__PURE__*/ P("<div class=\"SettingsPage fade-in\"><div class=SettingsSection><h2 class=SettingsSectionTitle>Theme</h2><div class=SettingsRow><label class=SettingsLabel>Holiday Theming</label><input type=checkbox class=SettingsToggle></div><div class=SettingsRow><label class=SettingsLabel>Theme</label><select class=SettingsSelect></select></div></div><div class=SettingsSection><h2 class=SettingsSectionTitle>Layout</h2><div class=SettingsRow><label class=SettingsLabel>Wide Pages</label><input type=checkbox class=SettingsToggle>"), Ko = /*#__PURE__*/ P("<div class=SettingsColorCell><label class=SettingsColorLabel></label><input type=color class=SettingsColorPicker>"), qo = /*#__PURE__*/ P("<div class=SettingsFontCell><label class=SettingsLabel></label><select class=SettingsSelect>"), Jo = /*#__PURE__*/ P("<h1 class=article-title>Nerd Stuff"), Yo = /*#__PURE__*/ P("<div class=StatsPage>"), Xo = /*#__PURE__*/ P("<div>Loading stats…"), Zo = /*#__PURE__*/ P("<br>"), Qo = /*#__PURE__*/ P("<div class=SiteDetails><div><strong>Total Homepage Views:</strong> </div><div><strong>Total Searches:</strong> </div><h3>Homepage Views by Month</h3><ul>"), $o = /*#__PURE__*/ P("<li>: "), es = /*#__PURE__*/ P("<div class=Citations>"), ts = /*#__PURE__*/ P("<table class=DownloadsTable><thead><tr><th>Article</th><th>Download</th></tr></thead><tbody>"), ns = /*#__PURE__*/ P("<tr><td><a target=_blank rel=\"noopener noreferrer\">"), rs = /*#__PURE__*/ P("<div class=\"Card fade-in\"><div class=CardImage></div><div class=CardTextArea><div class=CardLink><span><a></a></span></div><div class=CardText><strong></strong> 👁"), is = /*#__PURE__*/ P("<a><img loading=lazy>", !0, !1, !1), as = /*#__PURE__*/ P("<a class=CardImageExcerpt>"), os = /*#__PURE__*/ P("<span class=ReviewEmoji>"), ss = /*#__PURE__*/ P("<div class=\"ReviewCard fade-in\"><div class=ReviewTitle><a></a></div><div class=ReviewMeta></div><div class=ReviewBody>"), cs = /*#__PURE__*/ P("<span class=PostTime>"), ls = /*#__PURE__*/ P("<span class=PostDeleted>[Deleted]"), us = /*#__PURE__*/ P("<h3 class=PostTitle>"), ds = /*#__PURE__*/ P("<div class=PostSubject>"), fs = /*#__PURE__*/ P("<div class=SteamPostBox><div class=SteamAvatar></div><div class=SteamPostContent><div class=PostHeaderMeta><span class=PostAuthor>"), ps = /*#__PURE__*/ P("<span class=CommentTime>"), ms = /*#__PURE__*/ P("<blockquote class=CommentQuote>"), hs = /*#__PURE__*/ P("<div class=CommentSubject>"), gs = /*#__PURE__*/ P("<div class=SteamPostBox><div class=SteamAvatar style=\"background-image:url('/viewers/cep-js/assets/Social Posts/Scott.jpg')\"></div><div class=SteamPostContent><div class=CommentHeaderMeta><span class=PostAuthor><span style=color:#aedd08>Scott</span> <span style=color:#e9d528>[developer]"), _s = /*#__PURE__*/ P("<div class=\"SteamCommentBody fade-in\"><div class=SteamCommentHeader><a></a></div><div class=SteamCommentPreview>"), vs = /*#__PURE__*/ P("<div class=LIText>"), ys = /*#__PURE__*/ P("<span class=LIHashtag>"), bs = /*#__PURE__*/ P("<span class=LIPhotoMore>+"), xs = /*#__PURE__*/ P("<a class=LIPhoto><img loading=lazy>", !0, !1, !1), Ss = /*#__PURE__*/ P("<div class=LILinks>"), Cs = /*#__PURE__*/ P("<a target=_blank rel=\"noopener noreferrer\">Watch on LinkedIn"), ws = /*#__PURE__*/ P("<div class=LINotice><span>▶ This post includes a video."), Ts = /*#__PURE__*/ P("<div class=LINotice>📄 This post includes a document."), Es = /*#__PURE__*/ P("<div class=LINotice>📊 This post includes a poll."), Ds = /*#__PURE__*/ P("<a class=LILink target=_blank rel=\"noopener noreferrer\"><span class=LILinkDomain></span><span class=LILinkUrl>"), Os = /*#__PURE__*/ P("<div class=LIHeader><div class=LIAvatar></div><div class=LIHeaderText><div class=LIName></div><div class=LIMeta><svg class=LIGlobe viewBox=\"0 0 16 16\"width=14 height=14 aria-label=Public fill=none stroke=currentColor stroke-width=1.2><circle cx=8 cy=8 r=6.5></circle><ellipse cx=8 cy=8 rx=2.8 ry=6.5></ellipse><line x1=1.5 y1=8 x2=14.5 y2=8>"), ks = /*#__PURE__*/ P("<a class=LIQuoteAuthor target=_blank rel=\"noopener noreferrer\">"), As = /*#__PURE__*/ P("<div class=LIQuoteFoot><a target=_blank rel=\"noopener noreferrer\">View original post"), js = /*#__PURE__*/ P("<div class=LIQuote><div class=LIQuoteHead>"), Ms = /*#__PURE__*/ P("<div class=LIFooter><a target=_blank rel=\"noopener noreferrer\">View on LinkedIn"), Ns = /*#__PURE__*/ P("<div class=LILoading>Loading…"), Ps = /*#__PURE__*/ P("<span class=LIQuoteAuthor>Quoted post"), Fs = /*#__PURE__*/ P("<span class=LIQuoteAuthor>"), Is = /*#__PURE__*/ P("<div class=\"LinkedInCardWrap fade-in\"><div class=\"SteamCommentHeader LICardHeader\"><a></a></div><div class=LinkedInCard>"), Ls = /*#__PURE__*/ P("<h1 class=article-title>"), Rs = /*#__PURE__*/ P("<div class=\"ArticleBody type-linkedin-post\"><div class=\"LinkedInCard LinkedInArticle fade-in\">"), zs = /*#__PURE__*/ P("<div class=TWText>"), Bs = /*#__PURE__*/ P("<span class=TWEntity>"), Vs = /*#__PURE__*/ P("<a class=TWPhoto><img loading=lazy>", !0, !1, !1), Hs = /*#__PURE__*/ P("<div class=TWLinks>"), Us = /*#__PURE__*/ P("<a target=_blank rel=\"noopener noreferrer\">Watch video"), Ws = /*#__PURE__*/ P("<div class=TWNotice><span>▶ This post includes a video."), Gs = /*#__PURE__*/ P("<a class=TWLink target=_blank rel=\"noopener noreferrer\"><span class=TWLinkDomain></span><span class=TWLinkUrl>"), Ks = /*#__PURE__*/ P("<div class=TWHandle>@"), qs = /*#__PURE__*/ P("<div class=TWHeader><div class=TWAvatar></div><div class=TWHeaderText><div class=TWName></div></div><svg class=TWLogo viewBox=\"0 0 24 24\"width=20 height=20 aria-label=X fill=currentColor><path d=\"M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z\">"), Js = /*#__PURE__*/ P("<div class=TWReplyTo>Replying to "), Ys = /*#__PURE__*/ P("<div class=TWQuote>"), Xs = /*#__PURE__*/ P("<div class=TWFooter>"), Zs = /*#__PURE__*/ P("<div class=TWLoading>Loading…"), Qs = /*#__PURE__*/ P("<div class=\"TwitterCardWrap fade-in\"><div class=\"SteamCommentHeader TWCardHeader\"><a></a></div><div class=TwitterCard>"), $s = /*#__PURE__*/ P("<div class=\"ArticleBody type-twitter-post\"><div class=\"TwitterCard TwitterArticle fade-in\">"), ec = /*#__PURE__*/ P("<div><div></div><div><div><span><a></a></span></div><div><strong></strong> 👁"), tc = /*#__PURE__*/ P("<div><div></div><div><div><a></a></div><div><strong></strong> 👁"), nc = /*#__PURE__*/ P("<div><a></a><span class=ListMeta><strong></strong> 👁"), rc = /*#__PURE__*/ P("<div class=404>You've found an article that doesn't exist yet! Click the logo to head back home."), ic = /*#__PURE__*/ P("<div class=RecentChangeThumb>"), ac = /*#__PURE__*/ P("<div class=RecentChangeRow><div class=RecentChangeBody><div class=RecentChangeMetaLine><span>"), oc = /*#__PURE__*/ P("<div class=Homepage><center>Welcome to Cheese-E-Pedia! This unofficial wiki is the archive for all things animatronics!<br>Use the search above to explore our site! Something not listed here? Help contribute or <a href=\"/?v=cep-editor\">create a new page!</a><br><br><strong>11/17/26: Welcome to the new CEP remodel! <a href=\"/?v=cep-js\">click here if you need to return</a> to the old viewer. Since this layout is new, leave feedback on the <a href=https://forum.cheeseepedia.org/t/cep-solid-wiki-overhaul/485/43>forum thread</a>, as the old renderer will be phased out later on.</strong></center><h2>News</h2><h2>Wiki</h2><h2>Community"), sc = /*#__PURE__*/ P("<div class=Carousel>"), cc = /*#__PURE__*/ P("<nav class=Nav>"), lc = /*#__PURE__*/ P("<details><summary></summary><div>"), uc = /*#__PURE__*/ P("<div class=NoContent>No pinned pages yet. Use the 📌 button on any page to pin it."), dc = /*#__PURE__*/ P("<h3>Started on This Day"), fc = /*#__PURE__*/ P("<h3>Ended on This Day"), pc = /*#__PURE__*/ P("<div class=NoContent>No pages started or ended on this day."), mc = /*#__PURE__*/ P("<div class=RecentChanges>"), hc = /*#__PURE__*/ P("<ul>"), gc = /*#__PURE__*/ P("<div class=RecentChangesItem><div class=ListMeta>"), _c = /*#__PURE__*/ P("<li>"), vc = /*#__PURE__*/ P("<div class=Footer>Last Updated: <!>. Content is available under CC BY-SA 4.0. and rehostable. Cheese-E-Pedia is not associated with any person, company, or entity in its articles. <a href=https://youtu.be/Vce1hFNVI1o>All</a> rights <a href=https://vyletpony.bandcamp.com/track/falling-in-love-with-a-corporate-illustration>reserved</a> for <a href=https://youtu.be/y8LVM3rVSM4>our</a> lovely <a href=https://vyletpony.bandcamp.com/track/webpunk-ft-nekosnicker>trans</a> queers <a href=https://youtu.be/hdus_rz7O3o>forever</a>! <a href=https://www.tumblr.com/ytpforyouandme/728755424298401793>Corporations</a> should rot in <a href=https://stomachbook.bandcamp.com/track/my-diorama>hell</a>, keep things <a href=https://youtu.be/tkUgOT22F5s>independent</a> and <a href=https://crimethinc.com/>community</a> focused, and no <a href=https://consumerrights.wiki/w/Main_Page>gatekeepers!</a><br><br><a href=\"/?v=cep-solid&amp;=75z6oyfn7xf7t4ol\">About</a> • <a href=\"/?v=cep-solid&amp;=434ngf34ngjktegrgt\">Privacy Policy</a> • <a href=\"/?v=cep-solid&amp;=o2eldeduwff18fw2\">Rules</a> • <a href=\"/?v=cep-solid&amp;=v144sposbsi3z29v\">FAQ</a> • <a href=\"/?v=cep-solid&amp;page=stats\">Nerd Stuff</a> • <a href=\"/?v=cep-solid&amp;=434ngf34ngjktegrfh\">Manual</a> • <a href=\"/?v=cep-solid&amp;page=settings\">Settings"), yc = /*#__PURE__*/ P("<div class=SplashText>"), bc = /*#__PURE__*/ P("<div class=Header><a href=\"/?v=cep-solid\"class=Logo><img alt=Cheesepedia></a><div class=FlavorText>Now at<div class=roller-container><div class=roller-track><span><strong></strong> articles</span><span><strong></strong> photos</span><span><strong></strong> videos</span><span><strong></strong> posts</span><span><strong></strong> tags</span><span><strong></strong> articles</span></div></div>contributed by <strong><a href=https://forum.cheeseepedia.org/> users!</a></strong><br>"), xc = /*#__PURE__*/ P("<button class=FakeSearchBar>Search..."), Sc = /*#__PURE__*/ P("<button type=button class=PinButton>"), Cc = /*#__PURE__*/ P("<div class=TabPanel>"), wc = /*#__PURE__*/ P("<h2>Cheese-E-Shuffle"), Tc = /*#__PURE__*/ P("<div>Nothing found."), Ec = /*#__PURE__*/ P("<div id=RandomCards class=Carousel>"), Dc = /*#__PURE__*/ P("<div class=infobox-list><strong>:</strong><ul>"), Oc = /*#__PURE__*/ P("<iframe title=Video loading=lazy allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen\"allowfullscreen referrerpolicy=strict-origin-when-cross-origin>", !0, !1, !1), kc = /*#__PURE__*/ P("<video controls preload=metadata>"), Ac = /*#__PURE__*/ P("<a class=VideoLink target=_blank rel=\"noopener noreferrer\">"), jc = /*#__PURE__*/ P("<div class=\"VideoEmbed fade-in\">"), Mc = /*#__PURE__*/ P("<div class=OldWarning>The following article content is unsourced, in an old formatting, and needs to be rewritten. Any new text added to the page will hide this previous content."), Nc = /*#__PURE__*/ P("<div class=fade-in>"), Pc = /*#__PURE__*/ P("<div class=\"ArticleBody type-video\"><div class=\"content fade-in type-video\"><h2>Video Transcription"), Fc = /*#__PURE__*/ P("<div class=\"NoContent fade-in\">No transcription provided by source."), Ic = /*#__PURE__*/ P("<div class=\"PhotoCompact fade-in\"><a class=PhotoCompactImage><img loading=lazy></a><div class=PhotoCompactDate><strong></strong> 👁 ", !0, !1, !1), Lc = /*#__PURE__*/ P("<div class=\"PhotoListItem fade-in\"><a><img loading=lazy class=PhotoListImg>", !0, !1, !1), Rc = /*#__PURE__*/ P("<div class=\"ArticleBody type-photo\"><div class=\"ArticlePhoto fade-in type-photo\"></div><div class=\"content fade-in type-photo\"><h2>Image Description"), zc = /*#__PURE__*/ P("<div class=\"NoContent fade-in\">No description provided. Help write one for accessibility."), Bc = /*#__PURE__*/ P("<tr><td><strong>Floorspace</strong></td><td>ft<sup>2</sup><div class=emoji>📐"), Vc = /*#__PURE__*/ P("<div class=infobox-list><strong>Credits:</strong><ul>"), Hc = /*#__PURE__*/ P("<div class=\"infobox fade-in\"><div class=infobox-thumbnail></div><table><tbody><tr><td><strong>Operated</strong></td><td><div class=emoji>🚧</div><br><div class=emoji>☠️"), Uc = /*#__PURE__*/ P("<div class=ArticleBody><div class=\"content fade-in\">"), Wc = /*#__PURE__*/ P("<li><strong></strong> (<!>)"), Gc = /*#__PURE__*/ P("<div class=infobox-desc>"), Kc = /*#__PURE__*/ P("<li><strong></strong> (<!> – <!>)"), qc = /*#__PURE__*/ P("<li><a target=_blank rel=\"noopener noreferrer\">"), Jc = /*#__PURE__*/ P("<li><strong>:</strong> "), Yc = /*#__PURE__*/ P("<div class=\"NoContent fade-in\">No article content. Come write some!"), Xc = "/viewers/cep-solid/compiled-json/avatars", Zc = "/viewers/cep-solid/compiled-json/backgrounds", Qc = [
 	{
 		min: 0,
 		max: 1,
@@ -3880,7 +3911,7 @@ var Wa = /*#__PURE__*/ P("<span>"), Ga = /*#__PURE__*/ P("<img class=UserAvatar>
 		end: "#ce6923",
 		rank: "The Giant Rat That Makes All of the Rules"
 	}
-], qc = (e) => Kc.find((t) => e >= t.min && e <= t.max) || Kc[0], Jc = (e) => e.start === e.end ? e.start : `linear-gradient(0deg, ${e.start}, ${e.end})`, Yc = [
+], $c = (e) => Qc.find((t) => e >= t.min && e <= t.max) || Qc[0], el = (e) => e.start === e.end ? e.start : `linear-gradient(0deg, ${e.start}, ${e.end})`, tl = [
 	{
 		key: "animatronics",
 		title: "Animatronics"
@@ -3897,7 +3928,7 @@ var Wa = /*#__PURE__*/ P("<span>"), Ga = /*#__PURE__*/ P("<img class=UserAvatar>
 		key: "walkarounds",
 		title: "Walkarounds"
 	}
-], Xc = [
+], nl = [
 	{
 		key: "stages",
 		title: "Stages"
@@ -3922,7 +3953,7 @@ var Wa = /*#__PURE__*/ P("<span>"), Ga = /*#__PURE__*/ P("<img class=UserAvatar>
 		key: "walkarounds",
 		title: "Walkarounds"
 	}
-], Zc = [
+], rl = [
 	{
 		key: "st",
 		label: "Serial"
@@ -3936,7 +3967,7 @@ var Wa = /*#__PURE__*/ P("<span>"), Ga = /*#__PURE__*/ P("<img class=UserAvatar>
 		label: "Notes"
 	}
 ];
-function Qc(e) {
+function il(e) {
 	let [t] = T(() => e.user ?? e.username, async (e) => typeof e == "object" ? e : (await Yr()).get(String(e).trim().toLowerCase()) || null);
 	return A(M, {
 		get when() {
@@ -3944,22 +3975,22 @@ function Qc(e) {
 		},
 		get fallback() {
 			return (() => {
-				var t = Wa();
+				var t = Xa();
 				return L(t, () => e.username ?? e.user?.name), t;
 			})();
 		},
 		children: (e) => {
-			let [t, n] = S(!1), r = () => qc(e().count || 0), i = () => e().fn || e().name || e().fu || "?", a = () => e().bio || null;
+			let [t, n] = S(!1), r = () => $c(e().count || 0), i = () => e().fn || e().name || e().fu || "?", a = () => e().bio || null;
 			return (() => {
-				var o = qa(), s = o.firstChild, c = s.firstChild.firstChild, l = c.nextSibling, u = l.firstChild.nextSibling;
+				var o = $a(), s = o.firstChild, c = s.firstChild.firstChild, l = c.nextSibling, u = l.firstChild.nextSibling;
 				return u.nextSibling, o.addEventListener("mouseleave", () => n(!1)), o.addEventListener("mouseenter", () => n(!0)), L(o, A(M, {
 					get when() {
 						return e().av;
 					},
 					get children() {
-						var t = Ga();
+						var t = Za();
 						return t.addEventListener("error", (e) => e.currentTarget.style.display = "none"), C((n) => {
-							var r = `${Wc}/${e().av}`, a = i();
+							var r = `${Xc}/${e().av}`, a = i();
 							return r !== n.e && F(t, "src", n.e = r), a !== n.t && F(t, "alt", n.t = a), n;
 						}, {
 							e: void 0,
@@ -3971,11 +4002,11 @@ function Qc(e) {
 						return a();
 					},
 					get children() {
-						var e = Ka();
+						var e = Qa();
 						return L(e, a), C(() => e.classList.toggle("UserBubbleVisible", !!t())), e;
 					}
 				}), null), C((t) => {
-					var n = Jc(r()), i = `Rank: ${r().rank}`, a = qr(e().fu || e().name);
+					var n = el(r()), i = `Rank: ${r().rank}`, a = qr(e().fu || e().name);
 					return n !== t.e && Ze(o, "background", t.e = n), i !== t.t && F(o, "title", t.t = i), a !== t.a && F(s, "href", t.a = a), t;
 				}, {
 					e: void 0,
@@ -3986,15 +4017,15 @@ function Qc(e) {
 		}
 	});
 }
-function $c(e) {
-	return A(Qc, { username: e });
+function al(e) {
+	return A(il, { username: e });
 }
-function el(e) {
+function ol(e) {
 	let [t, n] = S("Articles"), [r, i] = S(0), [a] = T(async () => {
 		let [t, n, r] = await Promise.all([
 			Yr(),
 			At(),
-			Ca()
+			ka()
 		]), i = t.get(String(e.username || "").trim().toLowerCase()) || null;
 		if (!i) return { user: null };
 		let a = (e) => r.sortKeys?.[e] || [0, 0], o = [...i.articles || []].sort((e, t) => a(t)[0] - a(e)[0] || a(t)[1] - a(e)[1]);
@@ -4017,7 +4048,7 @@ function el(e) {
 			return !a.loading;
 		},
 		get fallback() {
-			return Ja();
+			return eo();
 		},
 		get children() {
 			return A(M, {
@@ -4025,13 +4056,13 @@ function el(e) {
 					return a()?.user;
 				},
 				get fallback() {
-					return Ya();
+					return to();
 				},
 				get children() {
 					return (() => {
-						let { user: e, profile: n, data: i } = a(), o = qc(e.count || 0), d = e.fu || e.name;
+						let { user: e, profile: n, data: i } = a(), o = $c(e.count || 0), d = e.fu || e.name;
 						return (() => {
-							var f = eo(), p = f.firstChild, m = p.nextSibling, h = m.firstChild, g = h.firstChild, _ = g.nextSibling.firstChild, v = _.firstChild, y = v.nextSibling;
+							var f = oo(), p = f.firstChild, m = p.nextSibling, h = m.firstChild, g = h.firstChild, _ = g.nextSibling.firstChild, v = _.firstChild, y = v.nextSibling;
 							y.nextSibling;
 							var b = m.nextSibling, x = b.nextSibling;
 							return L(m, A(M, {
@@ -4039,8 +4070,8 @@ function el(e) {
 									return e.av;
 								},
 								get children() {
-									var t = Xa();
-									return F(t, "alt", d), C(() => F(t, "src", `${Wc}/${e.av}`)), t;
+									var t = no();
+									return F(t, "alt", d), C(() => F(t, "src", `${Xc}/${e.av}`)), t;
 								}
 							}), h), L(g, A(M, {
 								get when() {
@@ -4048,7 +4079,7 @@ function el(e) {
 								},
 								fallback: d,
 								get children() {
-									var t = Za();
+									var t = ro();
 									return L(t, d), C(() => F(t, "href", e.url)), t;
 								}
 							})), L(_, () => o.rank, v), L(_, () => e.count || 0, y), L(h, A(M, {
@@ -4056,7 +4087,7 @@ function el(e) {
 									return n?.bio;
 								},
 								get children() {
-									var e = Qa();
+									var e = io();
 									return L(e, () => n.bio), e;
 								}
 							}), null), L(h, A(M, {
@@ -4064,7 +4095,7 @@ function el(e) {
 									return n?.joined;
 								},
 								get children() {
-									var e = $a();
+									var e = ao();
 									return e.firstChild, L(e, () => X(n.joined.slice(0, 10)), null), e;
 								}
 							}), null), L(b, A(j, {
@@ -4072,7 +4103,7 @@ function el(e) {
 									return Object.keys(a().lists);
 								},
 								children: (e) => (() => {
-									var n = to(), r = n.firstChild, i = r.nextSibling;
+									var n = so(), r = n.firstChild, i = r.nextSibling;
 									return i.nextSibling, n.$$click = () => l(e), L(n, e, r), L(n, () => a().lists[e].length, i), C((r) => {
 										var i = t() === e, a = t() === e;
 										return i !== r.e && n.classList.toggle("active", r.e = i), a !== r.t && F(n, "aria-pressed", r.t = a), r;
@@ -4086,7 +4117,7 @@ function el(e) {
 									return r() > 0;
 								},
 								get children() {
-									return A(Va, {
+									return A(qa, {
 										get page() {
 											return r();
 										},
@@ -4096,7 +4127,7 @@ function el(e) {
 										onPage: u
 									});
 								}
-							}), null), L(x, () => cl(t() === "Reviews" ? "reviews" : "compact", c(), i), null), L(x, A(Va, {
+							}), null), L(x, () => ml(t() === "Reviews" ? "reviews" : "compact", c(), i), null), L(x, A(qa, {
 								get page() {
 									return r();
 								},
@@ -4105,7 +4136,7 @@ function el(e) {
 								},
 								onPage: u
 							}), null), C((e) => {
-								var t = n?.bg ? { "background-image": `url('${Gc}/${n.bg}')` } : {}, r = Jc(o);
+								var t = n?.bg ? { "background-image": `url('${Zc}/${n.bg}')` } : {}, r = el(o);
 								return e.e = Xe(p, t, e.e), r !== e.t && Ze(_, "background", e.t = r), e;
 							}, {
 								e: void 0,
@@ -4118,10 +4149,10 @@ function el(e) {
 		}
 	});
 }
-function tl(e) {
-	return A(el, { username: e });
+function sl(e) {
+	return A(ol, { username: e });
 }
-var nl = /* @__PURE__ */ new Set([
+var cl = /* @__PURE__ */ new Set([
 	"photos",
 	"videos",
 	"reviews",
@@ -4132,11 +4163,11 @@ var nl = /* @__PURE__ */ new Set([
 	"theories",
 	"meta",
 	"transcriptions"
-]), rl = {
-	Articles: (e) => !nl.has(e),
+]), ll = {
+	Articles: (e) => !cl.has(e),
 	Photos: (e) => e === "photos",
 	Videos: (e) => e === "videos"
-}, il = [
+}, ul = [
 	{
 		name: "Chuck E. Cheese FEC's",
 		tags: [
@@ -4207,7 +4238,7 @@ var nl = /* @__PURE__ */ new Set([
 			"KX International"
 		]
 	}
-], al = 15, ol = {
+], dl = 15, fl = {
 	standard: "CEPLogo.avif",
 	dark: "LogoDark.avif",
 	light: "LogoLight.avif",
@@ -4220,26 +4251,26 @@ var nl = /* @__PURE__ */ new Set([
 	halloween: "LogoHalloween.avif",
 	pride: "LogoPride.avif",
 	anniversary: "LogoAnniversary.avif"
-}, sl = "https://cheeseepedia.org/?v=cep-editor";
-function cl(e, t, n) {
+}, pl = "https://cheeseepedia.org/?v=cep-editor";
+function ml(e, t, n) {
 	switch (e.toLowerCase()) {
 		case "photos": return (() => {
-			var e = no();
+			var e = co();
 			return L(e, A(j, {
 				each: t,
-				children: (e) => A(Ql, {
+				children: (e) => A(iu, {
 					id: e,
-					render: Du
+					render: Nu
 				})
 			})), e;
 		})();
 		case "compact": return (() => {
-			var e = ro();
+			var e = lo();
 			return L(e, A(j, {
 				each: t,
-				children: (e) => A(Ql, {
+				children: (e) => A(iu, {
 					id: e,
-					render: td
+					render: cd
 				})
 			})), e;
 		})();
@@ -4247,18 +4278,18 @@ function cl(e, t, n) {
 		case "steam comment":
 		case "linkedin post":
 		case "twitter post": return (() => {
-			var e = io();
+			var e = uo();
 			return L(e, A(j, {
 				each: t,
-				children: (e) => A(Ql, {
+				children: (e) => A(iu, {
 					id: e,
-					render: Du
+					render: Nu
 				})
 			})), e;
 		})();
 		default: return A(j, {
 			each: t,
-			children: (e) => A(Ia, {
+			children: (e) => A(Ha, {
 				entry: {
 					id: e,
 					found: null
@@ -4270,31 +4301,31 @@ function cl(e, t, n) {
 		});
 	}
 }
-var ll = "/viewers/cep-js/compiled-json/favicons", ul = (e, t) => `${e} ${t}${e === 1 ? "" : "s"} ago`, dl = (e) => e.accepted === !0 ? "Accepted" : e.accepted === !1 ? "Rejected" : "Pending", fl = (e) => e.replace(/^https?:\/\/(www\.)?/, ""), pl = (e) => fl(e).replace(/[^\w\-.]/g, "_") + ".png", ml = (e) => /^https?:\/\//i.test(e), hl = (e) => {
+var hl = "/viewers/cep-js/compiled-json/favicons", gl = (e, t) => `${e} ${t}${e === 1 ? "" : "s"} ago`, _l = (e) => e.accepted === !0 ? "Accepted" : e.accepted === !1 ? "Rejected" : "Pending", vl = (e) => e.replace(/^https?:\/\/(www\.)?/, ""), yl = (e) => vl(e).replace(/[^\w\-.]/g, "_") + ".png", bl = (e) => /^https?:\/\//i.test(e), xl = (e) => {
 	try {
 		return new URL(e).hostname.replace(/^www\./, "");
 	} catch {
 		return null;
 	}
-}, gl = (e) => {
+}, Sl = (e) => {
 	try {
-		return fl(new URL(e).origin);
+		return vl(new URL(e).origin);
 	} catch {
 		return null;
 	}
 };
-function _l(e) {
-	let t = () => e.index + 1, n = () => ml(e.cite), r = () => n() ? hl(e.cite) : null;
+function Cl(e) {
+	let t = () => e.index + 1, n = () => bl(e.cite), r = () => n() ? xl(e.cite) : null;
 	return (() => {
-		var i = co(), a = i.firstChild, o = a.nextSibling;
+		var i = ho(), a = i.firstChild, o = a.nextSibling;
 		return L(a, A(M, {
 			get when() {
 				return r();
 			},
 			get children() {
-				var e = ao();
+				var e = fo();
 				return e.addEventListener("error", (e) => e.currentTarget.style.display = "none"), C((t) => {
-					var n = r(), i = `${ll}/${pl(r())}`;
+					var n = r(), i = `${hl}/${yl(r())}`;
 					return n !== t.e && F(e, "alt", t.e = n), i !== t.t && F(e, "src", t.t = i), t;
 				}, {
 					e: void 0,
@@ -4307,35 +4338,35 @@ function _l(e) {
 			},
 			get fallback() {
 				return (() => {
-					var n = lo(), r = n.firstChild;
+					var n = go(), r = n.firstChild;
 					return L(n, t, r), L(n, () => e.cite, null), n;
 				})();
 			},
 			get children() {
 				return [(() => {
-					var n = oo(), i = n.firstChild;
-					return L(n, t, i), L(n, () => gl(e.cite) || r() || e.cite, null), C(() => F(n, "href", e.cite)), n;
+					var n = po(), i = n.firstChild;
+					return L(n, t, i), L(n, () => Sl(e.cite) || r() || e.cite, null), C(() => F(n, "href", e.cite)), n;
 				})(), (() => {
-					var t = so();
-					return L(t, () => fl(e.cite)), C(() => F(t, "href", e.cite)), t;
+					var t = mo();
+					return L(t, () => vl(e.cite)), C(() => F(t, "href", e.cite)), t;
 				})()];
 			}
 		})), C(() => F(i, "id", `cite-${t()}`)), i;
 	})();
 }
-function vl(e) {
+function wl(e) {
 	return A(M, {
 		get when() {
 			return e.files?.length;
 		},
 		get children() {
-			var t = uo();
+			var t = _o();
 			return L(t, A(j, {
 				get each() {
 					return e.files;
 				},
 				children: (e) => (() => {
-					var t = Wa();
+					var t = Xa();
 					return L(t, () => e.name, null), L(t, A(M, {
 						get when() {
 							return e.add || e.del;
@@ -4348,7 +4379,7 @@ function vl(e) {
 										return e.add;
 									},
 									get children() {
-										var t = fo();
+										var t = vo();
 										return t.firstChild, L(t, () => e.add, null), t;
 									}
 								}),
@@ -4363,7 +4394,7 @@ function vl(e) {
 										return e.del;
 									},
 									get children() {
-										var t = po();
+										var t = yo();
 										return t.firstChild, L(t, () => e.del, null), t;
 									}
 								}),
@@ -4376,18 +4407,18 @@ function vl(e) {
 		}
 	});
 }
-function yl(e) {
+function Tl(e) {
 	return A(M, {
 		get when() {
 			return e.citations?.length;
 		},
 		get children() {
-			var t = mo();
+			var t = bo();
 			return t.firstChild, L(t, A(j, {
 				get each() {
 					return e.citations;
 				},
-				children: (e, t) => A(_l, {
+				children: (e, t) => A(Cl, {
 					cite: e,
 					get index() {
 						return t();
@@ -4397,43 +4428,43 @@ function yl(e) {
 		}
 	});
 }
-function bl(e) {
+function El(e) {
 	let [t] = T(bt);
 	return A(M, {
 		get when() {
 			return t()?.[e.folderID]?.length;
 		},
 		get children() {
-			return [ho(), A(Fa, { get tags() {
+			return [xo(), A(Va, { get tags() {
 				return t()[e.folderID];
 			} })];
 		}
 	});
 }
-function xl(e) {
+function Dl(e) {
 	let [t] = T(async () => (await Zr()).get(e.folderID) || []);
 	return A(M, {
 		get when() {
 			return t()?.length;
 		},
 		get children() {
-			return [go(), (() => {
-				var e = _o();
+			return [So(), (() => {
+				var e = Co();
 				return L(e, A(j, {
 					get each() {
 						return t();
 					},
-					children: (e) => A(Qc, { user: e })
+					children: (e) => A(il, { user: e })
 				})), e;
 			})()];
 		}
 	});
 }
-function Sl(e) {
-	let [t, n] = S(ii().includes(e.folderID));
+function Ol(e) {
+	let [t, n] = S(ri().includes(e.folderID));
 	return (() => {
-		var r = vo();
-		return r.$$click = () => n(ai(e.folderID)), C((e) => {
+		var r = wo();
+		return r.$$click = () => n(ii(e.folderID)), C((e) => {
 			var n = t() ? "Unpin page" : "Pin page", i = t(), a = t() ? "var(--primary)" : "var(--background)";
 			return n !== e.e && F(r, "title", e.e = n), i !== e.t && F(r, "aria-pressed", e.t = i), a !== e.a && Ze(r, "background", e.a = a), e;
 		}, {
@@ -4443,27 +4474,27 @@ function Sl(e) {
 		}), r;
 	})();
 }
-function Cl(e) {
+function kl(e) {
 	return (() => {
-		var t = yo(), n = t.firstChild;
-		return L(t, A(Sl, { get folderID() {
+		var t = To(), n = t.firstChild;
+		return L(t, A(Ol, { get folderID() {
 			return e.folderID;
-		} }), null), C(() => F(n, "href", `${sl}&=${e.folderID}`)), t;
+		} }), null), C(() => F(n, "href", `${pl}&=${e.folderID}`)), t;
 	})();
 }
-function wl(e) {
-	return (e?.type || "").toLowerCase() === "locations" ? Yc.map((t) => ({
+function Al(e) {
+	return (e?.type || "").toLowerCase() === "locations" ? tl.map((t) => ({
 		...t,
 		rows: (Array.isArray(e[t.key]) ? e[t.key] : []).filter((e) => e && typeof e == "object")
 	})).filter((e) => e.rows.length) : [];
 }
-function Tl(e) {
-	return Xc.map((t) => ({
+function jl(e) {
+	return nl.map((t) => ({
 		...t,
 		rows: (e || []).filter((e) => e.field === t.key)
 	})).filter((e) => e.rows.length);
 }
-function El(e) {
+function Ml(e) {
 	let [t] = T(() => (e.title || "").trim() || null, J);
 	return A(M, {
 		get when() {
@@ -4473,15 +4504,15 @@ function El(e) {
 			return e.title || "";
 		},
 		get children() {
-			var n = bo();
+			var n = Eo();
 			return L(n, () => e.title), C(() => F(n, "href", Y(t()))), n;
 		}
 	});
 }
-function Dl(e) {
-	let t = () => Zc.filter((t) => e.rows.some((e) => e[t.key])), n = () => e.showEnd !== !1;
+function Nl(e) {
+	let t = () => rl.filter((t) => e.rows.some((e) => e[t.key])), n = () => e.showEnd !== !1;
 	return (() => {
-		var r = So(), i = r.firstChild.firstChild, a = i.firstChild, o = a.firstChild;
+		var r = Oo(), i = r.firstChild.firstChild, a = i.firstChild, o = a.firstChild;
 		o.nextSibling;
 		var s = i.nextSibling;
 		return L(o, () => e.nameLabel), L(a, A(M, {
@@ -4489,14 +4520,14 @@ function Dl(e) {
 				return n();
 			},
 			get children() {
-				return xo();
+				return Do();
 			}
 		}), null), L(a, A(j, {
 			get each() {
 				return t();
 			},
 			children: (e) => (() => {
-				var t = Co();
+				var t = ko();
 				return L(t, () => e.label), t;
 			})()
 		}), null), L(s, A(j, {
@@ -4504,13 +4535,13 @@ function Dl(e) {
 				return e.rows;
 			},
 			children: (r) => (() => {
-				var i = To(), a = i.firstChild, o = a.nextSibling;
+				var i = jo(), a = i.firstChild, o = a.nextSibling;
 				return L(a, () => e.renderName(r)), L(o, () => X(r.s)), L(i, A(M, {
 					get when() {
 						return n();
 					},
 					get children() {
-						var e = wo();
+						var e = Ao();
 						return L(e, () => $r(r.e)), e;
 					}
 				}), null), L(i, A(j, {
@@ -4518,7 +4549,7 @@ function Dl(e) {
 						return t();
 					},
 					children: (e) => (() => {
-						var t = Eo();
+						var t = Mo();
 						return L(t, () => r[e.key] ?? ""), t;
 					})()
 				}), null), i;
@@ -4526,17 +4557,17 @@ function Dl(e) {
 		})), r;
 	})();
 }
-function Ol(e) {
+function Pl(e) {
 	return (() => {
-		var t = Oo();
+		var t = Po();
 		return L(t, A(j, {
 			get each() {
 				return e.own;
 			},
 			children: (e) => [(() => {
-				var t = ko();
+				var t = Fo();
 				return L(t, () => e.title), t;
-			})(), A(Dl, {
+			})(), A(Nl, {
 				get rows() {
 					return e.rows;
 				},
@@ -4544,7 +4575,7 @@ function Ol(e) {
 				get showEnd() {
 					return e.end;
 				},
-				renderName: (e) => A(El, { get title() {
+				renderName: (e) => A(Ml, { get title() {
 					return e.n;
 				} })
 			})]
@@ -4553,7 +4584,7 @@ function Ol(e) {
 				return e.usedIn.length;
 			},
 			get children() {
-				return [Do(), A(j, {
+				return [No(), A(j, {
 					get each() {
 						return e.usedIn;
 					},
@@ -4562,10 +4593,10 @@ function Ol(e) {
 							return e.usedIn.length > 1;
 						},
 						get children() {
-							var e = Ao();
+							var e = Io();
 							return L(e, () => t.title), e;
 						}
-					}), A(Dl, {
+					}), A(Nl, {
 						get rows() {
 							return t.rows;
 						},
@@ -4574,7 +4605,7 @@ function Ol(e) {
 							return t.end;
 						},
 						renderName: (e) => (() => {
-							var t = bo();
+							var t = Eo();
 							return L(t, () => e.title), C(() => F(t, "href", Y(e.p))), t;
 						})()
 					})]
@@ -4583,12 +4614,12 @@ function Ol(e) {
 		}), null), t;
 	})();
 }
-function kl(e) {
+function Fl(e) {
 	let t = () => e.meta.folderID, [n, r] = S("Article"), [i, a] = S(0), o = (e) => {
 		r(e), a(0);
 	}, s = () => Math.max(1, Math.ceil((h().get(n())?.length || 0) / 50)), c = () => (h().get(n()) || []).slice(i() * 50, (i() + 1) * 50), l = (e) => {
 		a(e), window.scrollTo({ top: 0 });
-	}, [u] = T(() => Promise.all([xt(), Ca()])), [d] = T(() => yt().catch(() => ({}))), f = w(() => Tl((d() || {})[(e.meta.title || "").trim()])), p = wl(e.meta), m = () => p.length > 0 || f().length > 0, h = w(() => {
+	}, [u] = T(() => Promise.all([xt(), ka()])), [d] = T(() => yt().catch(() => ({}))), f = w(() => jl((d() || {})[(e.meta.title || "").trim()])), p = Al(e.meta), m = () => p.length > 0 || f().length > 0, h = w(() => {
 		let e = /* @__PURE__ */ new Map();
 		if (!u()) return e;
 		let [n, r] = u();
@@ -4605,24 +4636,24 @@ function kl(e) {
 	}), g = (e) => e.replace(/\b\w/g, (e) => e.toUpperCase()), _ = () => [
 		{
 			name: "Edit Page",
-			href: `${sl}&=${t()}`
+			href: `${pl}&=${t()}`
 		},
 		{
 			name: "Add Review",
-			href: `${sl}&type=Review&tag=${t()}`
+			href: `${pl}&type=Review&tag=${t()}`
 		},
 		{
 			name: "Add Images",
-			href: `${sl}&type=Photos&tag=${t()}`
+			href: `${pl}&type=Photos&tag=${t()}`
 		},
 		{
 			name: "Add Video",
-			href: `${sl}&type=Videos&tag=${t()}`
+			href: `${pl}&type=Videos&tag=${t()}`
 		}
 	];
 	return [
 		(() => {
-			var e = No(), r = e.firstChild;
+			var e = zo(), r = e.firstChild;
 			return r.firstChild, r.addEventListener("change", (e) => {
 				let t = e.target.value;
 				e.target.value = "", t && (location.href = t);
@@ -4631,10 +4662,10 @@ function kl(e) {
 					return _();
 				},
 				children: (e) => (() => {
-					var t = Fo();
+					var t = Vo();
 					return L(t, () => e.name), C(() => t.value = e.href), t;
 				})()
-			}), null), L(e, A(Sl, { get folderID() {
+			}), null), L(e, A(Ol, { get folderID() {
 				return t();
 			} }), null), L(e, A(M, {
 				get when() {
@@ -4643,7 +4674,7 @@ function kl(e) {
 				get children() {
 					return [
 						(() => {
-							var e = jo();
+							var e = Lo();
 							return e.$$click = () => o("Article"), C((t) => {
 								var r = n() === "Article", i = n() === "Article";
 								return r !== t.e && e.classList.toggle("active", t.e = r), i !== t.t && F(e, "aria-pressed", t.t = i), t;
@@ -4657,7 +4688,7 @@ function kl(e) {
 								return m();
 							},
 							get children() {
-								var e = Mo();
+								var e = Ro();
 								return e.$$click = () => o("Inventory"), C((t) => {
 									var r = n() === "Inventory", i = n() === "Inventory";
 									return r !== t.e && e.classList.toggle("active", t.e = r), i !== t.t && F(e, "aria-pressed", t.t = i), t;
@@ -4672,7 +4703,7 @@ function kl(e) {
 								return [...h()];
 							},
 							children: ([e, t]) => (() => {
-								var r = to(), i = r.firstChild, a = i.nextSibling;
+								var r = so(), i = r.firstChild, a = i.nextSibling;
 								return a.nextSibling, r.$$click = () => o(e), L(r, () => g(e), i), L(r, () => t.length, a), C((t) => {
 									var i = n() === e, a = n() === e;
 									return i !== t.e && r.classList.toggle("active", t.e = i), a !== t.t && F(r, "aria-pressed", t.t = a), t;
@@ -4687,7 +4718,7 @@ function kl(e) {
 			}), null), e;
 		})(),
 		(() => {
-			var t = io();
+			var t = uo();
 			return L(t, () => e.children), C((e) => Ze(t, "display", n() === "Article" ? "" : "none")), t;
 		})(),
 		A(M, {
@@ -4695,7 +4726,7 @@ function kl(e) {
 				return n() === "Inventory";
 			},
 			get children() {
-				return A(Ol, {
+				return A(Pl, {
 					own: p,
 					get usedIn() {
 						return f();
@@ -4708,13 +4739,13 @@ function kl(e) {
 				return N(() => !!(n() !== "Article" && u()))() && h().get(n());
 			},
 			get children() {
-				var e = Po();
+				var e = Bo();
 				return L(e, A(M, {
 					get when() {
 						return i() > 0;
 					},
 					get children() {
-						return A(Va, {
+						return A(qa, {
 							get page() {
 								return i();
 							},
@@ -4724,7 +4755,7 @@ function kl(e) {
 							onPage: l
 						});
 					}
-				}), null), L(e, () => cl(n(), c(), u()[1]), null), L(e, A(Va, {
+				}), null), L(e, () => ml(n(), c(), u()[1]), null), L(e, A(qa, {
 					get page() {
 						return i();
 					},
@@ -4737,9 +4768,9 @@ function kl(e) {
 		})
 	];
 }
-function Al(e) {
-	if (e.type === "home") return Ru();
-	if (e.type === "notfound") return Mu(e.folderID);
+function Il(e) {
+	if (e.type === "home") return Wu();
+	if (e.type === "notfound") return Ru(e.folderID);
 	switch (e.type) {
 		case "Animatronics":
 		case "Animatronic Shows":
@@ -4784,15 +4815,15 @@ function Al(e) {
 		case "Meta":
 		case "Store Fixtures":
 		case "Reviews":
-		case "Steam Comment": return id(e);
-		case "LinkedIn Post": return mu(e);
-		case "Twitter Post": return Eu(e);
-		case "Videos": return Qu(e);
-		case "Photos": return rd(e);
-		default: return id(e);
+		case "Steam Comment": return dd(e);
+		case "LinkedIn Post": return bu(e);
+		case "Twitter Post": return Mu(e);
+		case "Videos": return ad(e);
+		case "Photos": return ud(e);
+		default: return dd(e);
 	}
 }
-var jl = "cep-theme", Ml = "cep-theme-custom", Nl = "cep-wide", Pl = "cep-holiday", Fl = "/viewers/cep-js/assets/Logos/", Il = [
+var Ll = "cep-theme", Rl = "cep-theme-custom", zl = "cep-wide", Bl = "cep-holiday", Vl = "/viewers/cep-js/assets/Logos/", Hl = [
 	"standard",
 	"dark",
 	"light",
@@ -4805,7 +4836,7 @@ var jl = "cep-theme", Ml = "cep-theme-custom", Nl = "cep-wide", Pl = "cep-holida
 	"halloween",
 	"pride",
 	"anniversary"
-], Ll = [
+], Ul = [
 	{
 		key: "--background",
 		label: "Background"
@@ -4842,13 +4873,13 @@ var jl = "cep-theme", Ml = "cep-theme-custom", Nl = "cep-wide", Pl = "cep-holida
 		key: "--dark",
 		label: "Dark"
 	}
-], Rl = [{
+], Wl = [{
 	key: "--font-body",
 	label: "Body Font"
 }, {
 	key: "--font-display",
 	label: "Display Font"
-}], zl = [
+}], Gl = [
 	"Aleo",
 	"RockoFLF",
 	"Stalker",
@@ -4859,7 +4890,7 @@ var jl = "cep-theme", Ml = "cep-theme-custom", Nl = "cep-wide", Pl = "cep-holida
 	"serif",
 	"monospace",
 	"RBYGSC"
-], Bl = [
+], Kl = [
 	"CEPLogo.avif",
 	"LogoDark.avif",
 	"LogoLight.avif",
@@ -4873,7 +4904,7 @@ var jl = "cep-theme", Ml = "cep-theme-custom", Nl = "cep-wide", Pl = "cep-holida
 	"LogoHalloween.avif",
 	"LogoPride.avif",
 	"LogoAnniversary.avif"
-], Vl = {
+], ql = {
 	"--background": "#233355",
 	"--edit-background": "#234555",
 	"--text": "#dbd1b1",
@@ -4886,65 +4917,65 @@ var jl = "cep-theme", Ml = "cep-theme-custom", Nl = "cep-wide", Pl = "cep-holida
 	"--font-body": "Aleo",
 	"--font-display": "RockoFLF",
 	"--logo": "CEPLogo.avif"
-}, Hl = (e) => {
+}, Jl = (e) => {
 	let t = (e || "").replace(/['"]/g, "").trim();
 	return /^#[0-9a-f]{6}$/i.test(t) ? t : /^#[0-9a-f]{8}$/i.test(t) ? t.slice(0, 7) : "#000000";
-}, Ul = (e) => {
+}, Yl = (e) => {
 	let t = document.querySelector(".Logo img");
-	t && (t.src = Fl + e);
+	t && (t.src = Vl + e);
 };
-function Wl(e, t = null) {
+function Xl(e, t = null) {
 	let n = document.documentElement;
-	[...Ll, ...Rl].forEach(({ key: e }) => n.style.removeProperty(e)), e === "custom" && t ? (n.removeAttribute("data-theme"), Object.entries(t).forEach(([e, t]) => n.style.setProperty(e, t))) : e === "standard" ? n.removeAttribute("data-theme") : n.setAttribute("data-theme", e);
+	[...Ul, ...Wl].forEach(({ key: e }) => n.style.removeProperty(e)), e === "custom" && t ? (n.removeAttribute("data-theme"), Object.entries(t).forEach(([e, t]) => n.style.setProperty(e, t))) : e === "standard" ? n.removeAttribute("data-theme") : n.setAttribute("data-theme", e);
 }
-function Gl(e) {
+function Zl(e) {
 	document.documentElement.toggleAttribute("data-wide", !!e);
 }
-function Kl(e = /* @__PURE__ */ new Date()) {
+function Ql(e = /* @__PURE__ */ new Date()) {
 	let t = e.getMonth() + 1, n = e.getDate();
 	return t === 12 || t === 1 ? "winter" : t === 10 && n >= 25 ? "halloween" : t === 6 ? "pride" : t === 5 && n === 17 ? "anniversary" : t === 8 && n === 8 ? "fnaf" : t === 3 && n === 2 ? "showbiz" : t === 7 && n === 14 ? "classic" : null;
 }
-function ql() {
-	return (Z(Pl, "1") === "1" ? Kl() : null) || Z(jl, "standard");
+function $l() {
+	return (Z(Bl, "1") === "1" ? Ql() : null) || Z(Ll, "standard");
 }
-function Jl() {
-	Wl(ql(), Z(Ml, null)), Gl(Z(Nl, "0") === "1");
+function eu() {
+	Xl($l(), Z(Rl, null)), Zl(Z(zl, "0") === "1");
 }
-function Yl() {
-	let [e, t] = S(Z(jl, "standard")), [n, r] = S(Z(Nl, "0") === "1"), [i, a] = S(Z(Pl, "1") === "1"), o = Z(Ml, null) || {}, [s, c] = S(Object.fromEntries(Object.entries(Vl).map(([e, t]) => {
+function tu() {
+	let [e, t] = S(Z(Ll, "standard")), [n, r] = S(Z(zl, "0") === "1"), [i, a] = S(Z(Bl, "1") === "1"), o = Z(Rl, null) || {}, [s, c] = S(Object.fromEntries(Object.entries(ql).map(([e, t]) => {
 		let n = o[e] || t;
-		return [e, e.startsWith("--font") || e === "--logo" ? n : Hl(n)];
+		return [e, e.startsWith("--font") || e === "--logo" ? n : Jl(n)];
 	}))), l = () => {
-		let e = ql();
-		Wl(e, s()), Ul(e === "custom" ? s()["--logo"] : ol[e] || ol.standard);
+		let e = $l();
+		Xl(e, s()), Yl(e === "custom" ? s()["--logo"] : fl[e] || fl.standard);
 	}, u = (e) => {
-		t(e), ri(jl, e), l();
+		t(e), Q(Ll, e), l();
 	}, d = (e) => {
-		a(e), ri(Pl, e ? "1" : "0"), l();
+		a(e), Q(Bl, e ? "1" : "0"), l();
 	}, f = (e, t) => {
 		c((n) => ({
 			...n,
 			[e]: t
-		})), ri(Ml, s()), ql() === "custom" && l();
+		})), Q(Rl, s()), $l() === "custom" && l();
 	}, p = (e) => {
-		r(e), ri(Nl, e ? "1" : "0"), Gl(e);
+		r(e), Q(zl, e ? "1" : "0"), Zl(e);
 	}, m = (e) => e.charAt(0).toUpperCase() + e.slice(1);
-	return [Io(), (() => {
-		var t = zo(), r = t.firstChild, a = r.firstChild.nextSibling, o = a.firstChild.nextSibling, c = a.nextSibling, l = c.firstChild.nextSibling, h = r.nextSibling.firstChild.nextSibling.firstChild.nextSibling;
+	return [Ho(), (() => {
+		var t = Go(), r = t.firstChild, a = r.firstChild.nextSibling, o = a.firstChild.nextSibling, c = a.nextSibling, l = c.firstChild.nextSibling, h = r.nextSibling.firstChild.nextSibling.firstChild.nextSibling;
 		return o.addEventListener("change", (e) => d(e.target.checked)), L(r, A(M, {
 			get when() {
-				return N(() => !!i())() && Kl();
+				return N(() => !!i())() && Ql();
 			},
 			get children() {
-				var e = Lo(), t = e.firstChild.nextSibling;
-				return t.nextSibling, L(e, () => m(Kl()), t), e;
+				var e = Uo(), t = e.firstChild.nextSibling;
+				return t.nextSibling, L(e, () => m(Ql()), t), e;
 			}
 		}), c), l.addEventListener("change", (e) => u(e.target.value)), L(l, A(j, {
 			get each() {
-				return [...Il, "custom"];
+				return [...Hl, "custom"];
 			},
 			children: (t) => (() => {
-				var n = Fo();
+				var n = Vo();
 				return n.value = t, L(n, () => m(t)), C(() => n.selected = t === e()), n;
 			})()
 		})), L(r, A(M, {
@@ -4952,29 +4983,29 @@ function Yl() {
 				return e() === "custom";
 			},
 			get children() {
-				var e = Ro(), t = e.firstChild, n = t.nextSibling, r = n.nextSibling.firstChild.nextSibling;
+				var e = Wo(), t = e.firstChild, n = t.nextSibling, r = n.nextSibling.firstChild.nextSibling;
 				return L(t, A(j, {
-					each: Ll,
+					each: Ul,
 					children: ({ key: e, label: t }) => (() => {
-						var n = Bo(), r = n.firstChild, i = r.nextSibling;
+						var n = Ko(), r = n.firstChild, i = r.nextSibling;
 						return L(r, t), i.$$input = (t) => f(e, t.target.value), C(() => i.value = s()[e]), n;
 					})()
 				})), L(n, A(j, {
-					each: Rl,
+					each: Wl,
 					children: ({ key: e, label: t }) => (() => {
-						var n = Vo(), r = n.firstChild, i = r.nextSibling;
+						var n = qo(), r = n.firstChild, i = r.nextSibling;
 						return L(r, t), i.addEventListener("change", (t) => f(e, t.target.value)), L(i, A(j, {
-							each: zl,
+							each: Gl,
 							children: (t) => (() => {
-								var n = Fo();
+								var n = Vo();
 								return n.value = t, L(n, t), C(() => n.selected = t === s()[e]), n;
 							})()
 						})), n;
 					})()
 				})), r.addEventListener("change", (e) => f("--logo", e.target.value)), L(r, A(j, {
-					each: Bl,
+					each: Kl,
 					children: (e) => (() => {
-						var t = Fo();
+						var t = Vo();
 						return t.value = e, L(t, () => e.replace(".avif", "").replace("Logo", "")), C(() => t.selected = e === s()["--logo"]), t;
 					})()
 				})), e;
@@ -4982,7 +5013,7 @@ function Yl() {
 		}), null), h.addEventListener("change", (e) => p(e.target.checked)), C(() => o.checked = i()), C(() => h.checked = n()), t;
 	})()];
 }
-function Xl() {
+function nu() {
 	let e = async (e) => {
 		let t = await fetch(`/viewers/cep-js/compiled-json/${e}.json`);
 		return t.ok ? t.json() : [];
@@ -5015,27 +5046,50 @@ function Xl() {
 		month: "long",
 		year: "numeric"
 	}), [r] = T(Ot);
-	return [Ho(), (() => {
-		var e = Uo();
+	return [Jo(), (() => {
+		var e = Yo();
 		return L(e, A(M, {
 			get when() {
 				return t();
 			},
 			get fallback() {
-				return Wo();
+				return Xo();
 			},
 			get children() {
-				return A(Ku, { get tabs() {
+				return A(Qu, { get tabs() {
 					return [
+						{
+							name: "Site Details",
+							content: () => [
+								Zo(),
+								"Additional info of the site idk where else to put.",
+								(() => {
+									var e = Qo(), r = e.firstChild;
+									r.firstChild.nextSibling;
+									var i = r.nextSibling;
+									i.firstChild.nextSibling;
+									var a = i.nextSibling.nextSibling;
+									return L(r, () => t().homeTotal.toLocaleString(), null), L(i, () => t().searchTotal.toLocaleString(), null), L(a, A(j, {
+										get each() {
+											return t().homeMonths;
+										},
+										children: (e) => (() => {
+											var t = $o(), r = t.firstChild;
+											return L(t, () => n(e), r), L(t, () => e.count.toLocaleString(), null), t;
+										})()
+									})), e;
+								})()
+							]
+						},
 						{
 							name: `Citations (${t().links.length.toLocaleString()})`,
 							content: () => ["Every single citation on the site! We reccomend scraping this information and crawling all the sites for archival, you'll never know when this stuff will become lost!", (() => {
-								var e = Go();
+								var e = es();
 								return L(e, A(j, {
 									get each() {
 										return t().links;
 									},
-									children: (e, t) => A(_l, {
+									children: (e, t) => A(Cl, {
 										get cite() {
 											return typeof e == "string" ? e : e.url;
 										},
@@ -5049,13 +5103,13 @@ function Xl() {
 						{
 							name: `Downloads (${t().downloads.length.toLocaleString()})`,
 							content: () => ["All downloads found across the site's articles.", (() => {
-								var e = Ko(), n = e.firstChild.nextSibling;
+								var e = ts(), n = e.firstChild.nextSibling;
 								return L(n, A(j, {
 									get each() {
 										return t().downloads;
 									},
 									children: (e) => (() => {
-										var t = qo(), n = t.firstChild, r = n.firstChild;
+										var t = ns(), n = t.firstChild, r = n.firstChild;
 										return L(t, A(M, {
 											get when() {
 												return e.pageID;
@@ -5064,7 +5118,7 @@ function Xl() {
 												return e.pageTitle;
 											},
 											get children() {
-												var t = bo();
+												var t = Eo();
 												return L(t, () => e.pageTitle), C(() => F(t, "href", Y(e.pageID))), t;
 											}
 										}), n), L(r, () => e.label || e.url), C(() => F(r, "href", e.url)), t;
@@ -5075,37 +5129,14 @@ function Xl() {
 						{
 							name: `Contributors (${t().contributors.length.toLocaleString()})`,
 							content: () => ["Every single contributor on the site!", (() => {
-								var e = _o();
+								var e = Co();
 								return L(e, A(j, {
 									get each() {
 										return t().contributors;
 									},
-									children: (e) => $c(e.name)
+									children: (e) => al(e.name)
 								})), e;
 							})()]
-						},
-						{
-							name: "Site Details",
-							content: () => [
-								Jo(),
-								"Additional info of the site idk where else to put.",
-								(() => {
-									var e = Yo(), r = e.firstChild;
-									r.firstChild.nextSibling;
-									var i = r.nextSibling;
-									i.firstChild.nextSibling;
-									var a = i.nextSibling.nextSibling;
-									return L(r, () => t().homeTotal.toLocaleString(), null), L(i, () => t().searchTotal.toLocaleString(), null), L(a, A(j, {
-										get each() {
-											return t().homeMonths;
-										},
-										children: (e) => (() => {
-											var t = Xo(), r = t.firstChild;
-											return L(t, () => n(e), r), L(t, () => e.count.toLocaleString(), null), t;
-										})()
-									})), e;
-								})()
-							]
 						}
 					];
 				} });
@@ -5113,19 +5144,19 @@ function Xl() {
 		})), e;
 	})()];
 }
-function Zl({ link: e, thumbnailSrc: t, title: n, dateText: r, views: i, excerpt: a = n }) {
+function ru({ link: e, thumbnailSrc: t, title: n, dateText: r, views: i, excerpt: a = n }) {
 	return (() => {
-		var o = Zo(), s = o.firstChild, c = s.nextSibling.firstChild, l = c.firstChild.firstChild, u = c.nextSibling, d = u.firstChild;
+		var o = rs(), s = o.firstChild, c = s.nextSibling.firstChild, l = c.firstChild.firstChild, u = c.nextSibling, d = u.firstChild;
 		return d.nextSibling, L(s, t ? (() => {
-			var r = Qo(), i = r.firstChild;
+			var r = is(), i = r.firstChild;
 			return F(r, "href", e), F(i, "src", t), F(i, "alt", n), r;
 		})() : (() => {
-			var t = $o();
+			var t = as();
 			return F(t, "href", e), L(t, a), t;
 		})()), F(l, "href", e), L(l, n), L(d, r), L(u, i, null), o;
 	})();
 }
-function Ql(e) {
+function iu(e) {
 	let [t] = T(async () => e.render(await Wr(e.id), e.words || []));
 	return A(M, {
 		get when() {
@@ -5136,7 +5167,7 @@ function Ql(e) {
 		}
 	});
 }
-async function $l(e) {
+async function au(e) {
 	let t = e.folderID ?? await J(e.title), [n, r, i] = await Promise.all([
 		q(t).catch(() => ""),
 		Gr(t).catch(() => ""),
@@ -5147,11 +5178,11 @@ async function $l(e) {
 		`👁 ${i[t] || 0}`
 	].filter(Boolean).join(" · ");
 	return (() => {
-		var n = ts(), r = n.firstChild, i = r.firstChild, c = r.nextSibling, l = c.nextSibling;
+		var n = ss(), r = n.firstChild, i = r.firstChild, c = r.nextSibling, l = c.nextSibling;
 		return L(r, A(M, {
 			when: o,
 			get children() {
-				var e = es();
+				var e = os();
 				return L(e, o), e;
 			}
 		}), i), L(i, () => e.title), L(c, s), C((e) => {
@@ -5163,20 +5194,20 @@ async function $l(e) {
 		}), n;
 	})();
 }
-function eu(e) {
+function ou(e) {
 	let t = () => e.meta, n = () => t().postTitle || t().postAuthor || t().postSubject || t().postTime || t().deleted === !0, r = () => t().commentQuote || t().commentSubject || t().commentTime || t().commentQuoteAuthor;
 	return [A(M, {
 		get when() {
 			return n();
 		},
 		get children() {
-			var e = os(), n = e.firstChild.nextSibling, r = n.firstChild, i = r.firstChild;
+			var e = fs(), n = e.firstChild.nextSibling, r = n.firstChild, i = r.firstChild;
 			return L(i, () => t().postAuthor || "Unknown User"), L(r, A(M, {
 				get when() {
 					return t().postTime;
 				},
 				get children() {
-					var e = ns();
+					var e = cs();
 					return L(e, () => t().postTime), e;
 				}
 			}), null), L(r, A(M, {
@@ -5184,14 +5215,14 @@ function eu(e) {
 					return t().deleted === !0;
 				},
 				get children() {
-					return rs();
+					return ls();
 				}
 			}), null), L(n, A(M, {
 				get when() {
 					return t().postTitle;
 				},
 				get children() {
-					var e = is();
+					var e = us();
 					return L(e, () => t().postTitle), e;
 				}
 			}), null), L(n, A(M, {
@@ -5199,7 +5230,7 @@ function eu(e) {
 					return t().postSubject;
 				},
 				get children() {
-					var e = as();
+					var e = ds();
 					return L(e, () => t().postSubject), e;
 				}
 			}), null), e;
@@ -5209,13 +5240,13 @@ function eu(e) {
 			return r();
 		},
 		get children() {
-			var e = us(), n = e.firstChild.nextSibling, r = n.firstChild;
+			var e = gs(), n = e.firstChild.nextSibling, r = n.firstChild;
 			return r.firstChild.firstChild.nextSibling.nextSibling, L(r, A(M, {
 				get when() {
 					return t().commentTime;
 				},
 				get children() {
-					var e = ss();
+					var e = ps();
 					return L(e, () => t().commentTime), e;
 				}
 			}), null), L(n, A(M, {
@@ -5223,7 +5254,7 @@ function eu(e) {
 					return t().commentQuote;
 				},
 				get children() {
-					var e = cs();
+					var e = ms();
 					return L(e, () => t().commentQuote), e;
 				}
 			}), null), L(n, A(M, {
@@ -5231,40 +5262,40 @@ function eu(e) {
 					return t().commentSubject;
 				},
 				get children() {
-					var e = ls();
+					var e = hs();
 					return L(e, () => t().commentSubject), e;
 				}
 			}), null), e;
 		}
 	})];
 }
-async function tu(e, t = []) {
+async function su(e, t = []) {
 	let n = e.folderID ?? await J(e.title);
 	return (() => {
-		var r = ds(), i = r.firstChild, a = i.firstChild, o = i.nextSibling;
-		return L(a, () => Q(e.title || n, t)), L(o, A(eu, { meta: e })), C(() => F(a, "href", Y(n))), r;
+		var r = _s(), i = r.firstChild, a = i.firstChild, o = i.nextSibling;
+		return L(a, () => ci(e.title || n, t)), L(o, A(ou, { meta: e })), C(() => F(a, "href", Y(n))), r;
 	})();
 }
-var nu = "/viewers/cep-js/assets/Social Posts", ru = {
+var cu = "/viewers/cep-js/assets/Social Posts", lu = {
 	"Chuck E. Cheese LinkedIn Account": {
 		name: "Chuck E. Cheese",
-		avatar: `${nu}/LinkedInChuckECheese.jpg`
+		avatar: `${cu}/LinkedInChuckECheese.jpg`
 	},
 	"Chuck E. Cheese Chile LinkedIn Account": {
 		name: "Chuck E. Cheese Chile",
-		avatar: `${nu}/LinkedInChuckECheeseChile.jpg`
+		avatar: `${cu}/LinkedInChuckECheeseChile.jpg`
 	}
-}, iu = /(https?:\/\/[^\s]+|#[\p{L}\p{N}_]+)/gu, au = /^(.*?)([.,;:!?)\]]*)$/s, ou = (e) => {
-	let t = (e.tags || []).map((e) => String(e).split("|")[0].trim()), n = t.find((e) => ru[e]) || t[0] || "";
-	return ru[n] || {
+}, uu = /(https?:\/\/[^\s]+|#[\p{L}\p{N}_]+)/gu, du = /^(.*?)([.,;:!?)\]]*)$/s, fu = (e) => {
+	let t = (e.tags || []).map((e) => String(e).split("|")[0].trim()), n = t.find((e) => lu[e]) || t[0] || "";
+	return lu[n] || {
 		name: n.replace(/\s*LinkedIn Account$/i, "") || "LinkedIn",
 		avatar: null
 	};
-}, su = (e) => {
+}, pu = (e) => {
 	let t = /(^|\n\n)>/.exec(e);
 	return t ? e.slice(0, t.index).trim() : e.trim();
 };
-async function cu(e) {
+async function mu(e) {
 	return (await Promise.all((e || []).map(async (e) => {
 		try {
 			let t = await J(e);
@@ -5277,50 +5308,50 @@ async function cu(e) {
 		}
 	}))).filter(Boolean);
 }
-function lu(e) {
-	let t = () => String(e.text || "").split(iu);
+function hu(e) {
+	let t = () => String(e.text || "").split(uu);
 	return (() => {
-		var n = fs();
+		var n = vs();
 		return L(n, A(j, {
 			get each() {
 				return t();
 			},
 			children: (t) => {
 				if (/^https?:\/\//.test(t)) {
-					let [, e, n] = au.exec(t);
+					let [, e, n] = du.exec(t);
 					return [(() => {
-						var t = Za();
+						var t = ro();
 						return F(t, "href", e), L(t, e), t;
 					})(), n];
 				}
 				return /^#/.test(t) ? (() => {
-					var e = ps();
+					var e = ys();
 					return L(e, t), e;
-				})() : N(() => Q(t, e.words || []));
+				})() : N(() => ci(t, e.words || []));
 			}
 		})), n;
 	})();
 }
-function uu(e) {
+function gu(e) {
 	let t = () => e.photos || [];
 	return A(M, {
 		get when() {
 			return t().length;
 		},
 		get children() {
-			var e = io();
+			var e = uo();
 			return L(e, A(j, {
 				get each() {
 					return t().slice(0, 4);
 				},
 				children: (e, n) => (() => {
-					var r = hs(), i = r.firstChild;
+					var r = xs(), i = r.firstChild;
 					return L(r, A(M, {
 						get when() {
 							return N(() => t().length > 4)() && n() === 3;
 						},
 						get children() {
-							var e = ms();
+							var e = bs();
 							return e.firstChild, L(e, () => t().length - 4, null), e;
 						}
 					}), null), C((t) => {
@@ -5336,22 +5367,22 @@ function uu(e) {
 		}
 	});
 }
-function du(e) {
-	let t = () => (e.links || []).filter(ml);
+function _u(e) {
+	let t = () => (e.links || []).filter(bl);
 	return [
 		A(M, {
 			get when() {
 				return t().length;
 			},
 			get children() {
-				var e = gs();
+				var e = Ss();
 				return L(e, A(j, {
 					get each() {
 						return t();
 					},
 					children: (e) => (() => {
-						var t = xs(), n = t.firstChild, r = n.nextSibling;
-						return F(t, "href", e), L(n, () => hl(e) || e), L(r, e), t;
+						var t = Ds(), n = t.firstChild, r = n.nextSibling;
+						return F(t, "href", e), L(n, () => xl(e) || e), L(r, e), t;
 					})()
 				})), e;
 			}
@@ -5361,14 +5392,14 @@ function du(e) {
 				return e.hasVideo;
 			},
 			get children() {
-				var t = vs();
+				var t = ws();
 				return t.firstChild, L(t, A(M, {
 					get when() {
-						return ml(e.videoUrl || "");
+						return bl(e.videoUrl || "");
 					},
 					get children() {
 						return [" ", (() => {
-							var t = _s();
+							var t = Cs();
 							return C(() => F(t, "href", e.videoUrl)), t;
 						})()];
 					}
@@ -5380,7 +5411,7 @@ function du(e) {
 				return e.hasDocument;
 			},
 			get children() {
-				return ys();
+				return Ts();
 			}
 		}),
 		A(M, {
@@ -5388,22 +5419,22 @@ function du(e) {
 				return e.hasPoll;
 			},
 			get children() {
-				return bs();
+				return Es();
 			}
 		})
 	];
 }
-function fu(e) {
-	let t = () => e.meta, n = () => ou(t()), r = () => t().postReshareAuthor !== void 0 || !!t().postReshareText, i = () => (t().citations || []).find((e) => /^https?:\/\/(www\.)?linkedin\.com\//i.test(e)), [a] = T(async () => {
-		let n = await q(e.link ?? t().folderID ?? await J(t().title)).catch(() => ""), [i, a] = await Promise.all([cu(t().postImages), cu(t().postReshareImages)]);
+function vu(e) {
+	let t = () => e.meta, n = () => fu(t()), r = () => t().postReshareAuthor !== void 0 || !!t().postReshareText, i = () => (t().citations || []).find((e) => /^https?:\/\/(www\.)?linkedin\.com\//i.test(e)), [a] = T(async () => {
+		let n = await q(e.link ?? t().folderID ?? await J(t().title)).catch(() => ""), [i, a] = await Promise.all([mu(t().postImages), mu(t().postReshareImages)]);
 		return {
-			text: r() ? su(n || "") : (n || "").trim(),
+			text: r() ? pu(n || "") : (n || "").trim(),
 			photos: i,
 			quotedPhotos: a
 		};
 	});
 	return [(() => {
-		var r = Ss(), i = r.firstChild, a = i.nextSibling.firstChild, o = a.nextSibling, s = o.firstChild;
+		var r = Os(), i = r.firstChild, a = i.nextSibling.firstChild, o = a.nextSibling, s = o.firstChild;
 		return L(i, A(M, {
 			get when() {
 				return !n().avatar;
@@ -5417,12 +5448,12 @@ function fu(e) {
 			},
 			get fallback() {
 				return (() => {
-					var e = Wa();
+					var e = Xa();
 					return L(e, () => X(t().startDate)), e;
 				})();
 			},
 			get children() {
-				var n = bo();
+				var n = Eo();
 				return L(n, () => X(t().startDate)), C(() => F(n, "href", Y(e.link))), n;
 			}
 		}), s), C((e) => Xe(i, n().avatar ? { "background-image": `url('${n().avatar}')` } : {}, e)), r;
@@ -5431,7 +5462,7 @@ function fu(e) {
 			return !a.loading;
 		},
 		get fallback() {
-			return Ds();
+			return Ns();
 		},
 		get children() {
 			return [
@@ -5440,7 +5471,7 @@ function fu(e) {
 						return a()?.text;
 					},
 					get children() {
-						return A(lu, {
+						return A(hu, {
 							get text() {
 								return a().text;
 							},
@@ -5450,10 +5481,10 @@ function fu(e) {
 						});
 					}
 				}),
-				A(uu, { get photos() {
+				A(gu, { get photos() {
 					return a()?.photos;
 				} }),
-				A(du, {
+				A(_u, {
 					get links() {
 						return t().postLinks;
 					},
@@ -5475,27 +5506,27 @@ function fu(e) {
 						return r();
 					},
 					get children() {
-						var n = Ts(), r = n.firstChild;
+						var n = js(), r = n.firstChild;
 						return L(r, A(M, {
 							get when() {
 								return t().postReshareAuthor;
 							},
 							get fallback() {
-								return Os();
+								return Ps();
 							},
 							get children() {
 								return A(M, {
 									get when() {
-										return ml(t().postReshareAuthorUrl || "");
+										return bl(t().postReshareAuthorUrl || "");
 									},
 									get fallback() {
 										return (() => {
-											var e = ks();
+											var e = Fs();
 											return L(e, () => t().postReshareAuthor), e;
 										})();
 									},
 									get children() {
-										var e = Cs();
+										var e = ks();
 										return L(e, () => t().postReshareAuthor), C(() => F(e, "href", t().postReshareAuthorUrl)), e;
 									}
 								});
@@ -5505,7 +5536,7 @@ function fu(e) {
 								return t().postReshareText;
 							},
 							get children() {
-								return A(lu, {
+								return A(hu, {
 									get text() {
 										return t().postReshareText;
 									},
@@ -5514,9 +5545,9 @@ function fu(e) {
 									}
 								});
 							}
-						}), null), L(n, A(uu, { get photos() {
+						}), null), L(n, A(gu, { get photos() {
 							return a()?.quotedPhotos;
-						} }), null), L(n, A(du, {
+						} }), null), L(n, A(_u, {
 							get links() {
 								return t().postReshareLinks;
 							},
@@ -5531,10 +5562,10 @@ function fu(e) {
 							}
 						}), null), L(n, A(M, {
 							get when() {
-								return ml(t().postReshareUrl || "");
+								return bl(t().postReshareUrl || "");
 							},
 							get children() {
-								var e = ws(), n = e.firstChild;
+								var e = As(), n = e.firstChild;
 								return C(() => F(n, "href", t().postReshareUrl)), e;
 							}
 						}), null), n;
@@ -5545,7 +5576,7 @@ function fu(e) {
 						return i();
 					},
 					get children() {
-						var e = Es(), t = e.firstChild;
+						var e = Ms(), t = e.firstChild;
 						return C(() => F(t, "href", i())), e;
 					}
 				})
@@ -5553,53 +5584,53 @@ function fu(e) {
 		}
 	})];
 }
-async function pu(e, t = []) {
-	let n = e.folderID ?? await J(e.title), r = ou(e);
+async function yu(e, t = []) {
+	let n = e.folderID ?? await J(e.title), r = fu(e);
 	return (() => {
-		var i = As(), a = i.firstChild, o = a.firstChild, s = a.nextSibling;
-		return L(o, () => Q(`${r.name} – ${X(e.startDate)}`, t)), L(s, A(fu, {
+		var i = Is(), a = i.firstChild, o = a.firstChild, s = a.nextSibling;
+		return L(o, () => ci(`${r.name} – ${X(e.startDate)}`, t)), L(s, A(vu, {
 			meta: e,
 			link: n,
 			words: t
 		})), C(() => F(o, "href", Y(n))), i;
 	})();
 }
-function mu(e) {
-	let t = ou(e);
+function bu(e) {
+	let t = fu(e);
 	return [
 		(() => {
-			var n = js();
+			var n = Ls();
 			return L(n, () => `${t.name} – ${X(e.startDate)}`), n;
 		})(),
-		A(Cl, { get folderID() {
+		A(kl, { get folderID() {
 			return e.folderID;
 		} }),
 		(() => {
-			var t = Ms(), n = t.firstChild;
-			return L(n, A(fu, { meta: e })), L(t, A(yl, { get citations() {
+			var t = Rs(), n = t.firstChild;
+			return L(n, A(vu, { meta: e })), L(t, A(Tl, { get citations() {
 				return e.citations;
-			} }), null), L(t, A(bl, { get folderID() {
+			} }), null), L(t, A(El, { get folderID() {
 				return e.folderID;
-			} }), null), L(t, A(xl, { get folderID() {
+			} }), null), L(t, A(Dl, { get folderID() {
 				return e.folderID;
 			} }), null), t;
 		})()
 	];
 }
-var hu = { "Chuck E. Cheese Twitter Account": {
+var xu = { "Chuck E. Cheese Twitter Account": {
 	name: "Chuck E. Cheese",
 	handle: "ChuckECheese",
-	avatar: `${nu}/TwitterChuckECheese.jpg`
-} }, gu = /(https?:\/\/[^\s]+|#[\p{L}\p{N}_]+|@[A-Za-z0-9_]+)/gu, _u = /^https?:\/\/(www\.)?(x|twitter)\.com\/([^/]+)\/status\//i, vu = (e) => (e.citations || []).find((e) => _u.test(e)), yu = (e) => {
-	let t = (e.tags || []).map((e) => String(e).split("|")[0].trim()), n = t.find((e) => hu[e]) || t[0] || "", r = hu[n];
+	avatar: `${cu}/TwitterChuckECheese.jpg`
+} }, Su = /(https?:\/\/[^\s]+|#[\p{L}\p{N}_]+|@[A-Za-z0-9_]+)/gu, Cu = /^https?:\/\/(www\.)?(x|twitter)\.com\/([^/]+)\/status\//i, wu = (e) => (e.citations || []).find((e) => Cu.test(e)), Tu = (e) => {
+	let t = (e.tags || []).map((e) => String(e).split("|")[0].trim()), n = t.find((e) => xu[e]) || t[0] || "", r = xu[n];
 	if (r) return r;
-	let i = vu(e), a = i ? _u.exec(i)[3] : "";
+	let i = wu(e), a = i ? Cu.exec(i)[3] : "";
 	return {
 		name: n.replace(/\s*Twitter Account$/i, "") || a || "Twitter",
 		handle: a,
 		avatar: null
 	};
-}, bu = (e) => {
+}, Eu = (e) => {
 	let t = new Date(String(e.postTime || "").replace(" UTC", "Z").replace(" ", "T"));
 	return isNaN(t) ? X(e.startDate) : `${t.toLocaleTimeString("en-US", {
 		hour: "numeric",
@@ -5612,44 +5643,44 @@ var hu = { "Chuck E. Cheese Twitter Account": {
 		timeZone: "UTC"
 	})} · UTC`;
 };
-function xu(e) {
-	let t = () => String(e.text || "").split(gu);
+function Du(e) {
+	let t = () => String(e.text || "").split(Su);
 	return (() => {
-		var n = Ns();
+		var n = zs();
 		return L(n, A(j, {
 			get each() {
 				return t();
 			},
 			children: (t) => {
 				if (/^https?:\/\//.test(t)) {
-					let [, e, n] = au.exec(t);
+					let [, e, n] = du.exec(t);
 					return [(() => {
-						var t = Za();
+						var t = ro();
 						return F(t, "href", e), L(t, e), t;
 					})(), n];
 				}
 				return /^[#@]/.test(t) ? (() => {
-					var e = Ps();
+					var e = Bs();
 					return L(e, t), e;
-				})() : N(() => Q(t, e.words || []));
+				})() : N(() => ci(t, e.words || []));
 			}
 		})), n;
 	})();
 }
-function Su(e) {
+function Ou(e) {
 	let t = () => e.photos || [];
 	return A(M, {
 		get when() {
 			return t().length;
 		},
 		get children() {
-			var e = io();
+			var e = uo();
 			return L(e, A(j, {
 				get each() {
 					return t().slice(0, 4);
 				},
 				children: (e) => (() => {
-					var t = Fs(), n = t.firstChild;
+					var t = Vs(), n = t.firstChild;
 					return C((r) => {
 						var i = Y(e.id), a = e.title, o = `/content/${e.id}/photo.avif`;
 						return i !== r.e && F(t, "href", r.e = i), a !== r.t && F(n, "alt", r.t = a), o !== r.a && F(n, "src", r.a = o), r;
@@ -5663,21 +5694,21 @@ function Su(e) {
 		}
 	});
 }
-function Cu(e) {
-	let t = () => (e.links || []).filter(ml);
+function ku(e) {
+	let t = () => (e.links || []).filter(bl);
 	return [A(M, {
 		get when() {
 			return t().length;
 		},
 		get children() {
-			var e = Is();
+			var e = Hs();
 			return L(e, A(j, {
 				get each() {
 					return t();
 				},
 				children: (e) => (() => {
-					var t = zs(), n = t.firstChild, r = n.nextSibling;
-					return F(t, "href", e), L(n, () => hl(e) || e), L(r, e), t;
+					var t = Gs(), n = t.firstChild, r = n.nextSibling;
+					return F(t, "href", e), L(n, () => xl(e) || e), L(r, e), t;
 				})()
 			})), e;
 		}
@@ -5686,14 +5717,14 @@ function Cu(e) {
 			return e.hasVideo;
 		},
 		get children() {
-			var t = Rs();
+			var t = Ws();
 			return t.firstChild, L(t, A(M, {
 				get when() {
-					return ml(e.videoUrl || "");
+					return bl(e.videoUrl || "");
 				},
 				get children() {
 					return [" ", (() => {
-						var t = Ls();
+						var t = Us();
 						return C(() => F(t, "href", e.videoUrl)), t;
 					})()];
 				}
@@ -5701,9 +5732,9 @@ function Cu(e) {
 		}
 	})];
 }
-function wu(e) {
-	let t = () => e.meta, n = () => yu(t()), r = () => vu(t()), [i] = T(async () => {
-		let n = await q(e.link ?? t().folderID ?? await J(t().title)).catch(() => ""), r = await cu(t().postImages);
+function Au(e) {
+	let t = () => e.meta, n = () => Tu(t()), r = () => wu(t()), [i] = T(async () => {
+		let n = await q(e.link ?? t().folderID ?? await J(t().title)).catch(() => ""), r = await mu(t().postImages);
 		return {
 			text: (n || "").trim(),
 			photos: r
@@ -5711,7 +5742,7 @@ function wu(e) {
 	});
 	return [
 		(() => {
-			var e = Vs(), t = e.firstChild, r = t.nextSibling, i = r.firstChild;
+			var e = qs(), t = e.firstChild, r = t.nextSibling, i = r.firstChild;
 			return L(t, A(M, {
 				get when() {
 					return !n().avatar;
@@ -5724,7 +5755,7 @@ function wu(e) {
 					return n().handle;
 				},
 				get children() {
-					var e = Bs();
+					var e = Ks();
 					return e.firstChild, L(e, () => n().handle, null), e;
 				}
 			}), null), C((e) => Xe(t, n().avatar ? { "background-image": `url('${n().avatar}')` } : {}, e)), e;
@@ -5734,19 +5765,19 @@ function wu(e) {
 				return t().postReplyTo;
 			},
 			get children() {
-				var e = Hs();
+				var e = Js();
 				return e.firstChild, L(e, A(M, {
 					get when() {
-						return ml(t().postReplyTo);
+						return bl(t().postReplyTo);
 					},
 					get fallback() {
 						return (() => {
-							var e = Ps();
+							var e = Bs();
 							return L(e, () => t().postReplyTo), e;
 						})();
 					},
 					get children() {
-						var e = Za();
+						var e = ro();
 						return L(e, () => t().postReplyTo), C(() => F(e, "href", t().postReplyTo)), e;
 					}
 				}), null), e;
@@ -5757,7 +5788,7 @@ function wu(e) {
 				return !i.loading;
 			},
 			get fallback() {
-				return Gs();
+				return Zs();
 			},
 			get children() {
 				return [
@@ -5766,7 +5797,7 @@ function wu(e) {
 							return i()?.text;
 						},
 						get children() {
-							return A(xu, {
+							return A(Du, {
 								get text() {
 									return i().text;
 								},
@@ -5776,10 +5807,10 @@ function wu(e) {
 							});
 						}
 					}),
-					A(Su, { get photos() {
+					A(Ou, { get photos() {
 						return i()?.photos;
 					} }),
-					A(Cu, {
+					A(ku, {
 						get links() {
 							return t().postLinks;
 						},
@@ -5795,8 +5826,8 @@ function wu(e) {
 							return t().postReshareText;
 						},
 						get children() {
-							var n = Us();
-							return L(n, A(xu, {
+							var n = Ys();
+							return L(n, A(Du, {
 								get text() {
 									return t().postReshareText;
 								},
@@ -5807,20 +5838,20 @@ function wu(e) {
 						}
 					}),
 					(() => {
-						var e = Ws();
+						var e = Xs();
 						return L(e, A(M, {
 							get when() {
 								return r();
 							},
 							get fallback() {
 								return (() => {
-									var e = Wa();
-									return L(e, () => bu(t())), e;
+									var e = Xa();
+									return L(e, () => Eu(t())), e;
 								})();
 							},
 							get children() {
-								var e = Za();
-								return L(e, () => bu(t())), C(() => F(e, "href", r())), e;
+								var e = ro();
+								return L(e, () => Eu(t())), C(() => F(e, "href", r())), e;
 							}
 						})), e;
 					})()
@@ -5829,50 +5860,50 @@ function wu(e) {
 		})
 	];
 }
-async function Tu(e, t = []) {
-	let n = e.folderID ?? await J(e.title), r = yu(e);
+async function ju(e, t = []) {
+	let n = e.folderID ?? await J(e.title), r = Tu(e);
 	return (() => {
-		var i = Ks(), a = i.firstChild, o = a.firstChild, s = a.nextSibling;
-		return L(o, () => Q(`${r.name} – ${X(e.startDate)}`, t)), L(s, A(wu, {
+		var i = Qs(), a = i.firstChild, o = a.firstChild, s = a.nextSibling;
+		return L(o, () => ci(`${r.name} – ${X(e.startDate)}`, t)), L(s, A(Au, {
 			meta: e,
 			link: n,
 			words: t
 		})), C(() => F(o, "href", Y(n))), i;
 	})();
 }
-function Eu(e) {
-	let t = yu(e);
+function Mu(e) {
+	let t = Tu(e);
 	return [
 		(() => {
-			var n = js();
+			var n = Ls();
 			return L(n, () => `${t.name} – ${X(e.startDate)}`), n;
 		})(),
-		A(Cl, { get folderID() {
+		A(kl, { get folderID() {
 			return e.folderID;
 		} }),
 		(() => {
-			var t = qs(), n = t.firstChild;
-			return L(n, A(wu, { meta: e })), L(t, A(yl, { get citations() {
+			var t = $s(), n = t.firstChild;
+			return L(n, A(Au, { meta: e })), L(t, A(Tl, { get citations() {
 				return e.citations;
-			} }), null), L(t, A(bl, { get folderID() {
+			} }), null), L(t, A(El, { get folderID() {
 				return e.folderID;
-			} }), null), L(t, A(xl, { get folderID() {
+			} }), null), L(t, A(Dl, { get folderID() {
 				return e.folderID;
 			} }), null), t;
 		})()
 	];
 }
-function Du(e, t = []) {
+function Nu(e, t = []) {
 	switch ((e.type || "").toLowerCase()) {
-		case "reviews": return $l(e, t);
-		case "steam comment": return tu(e, t);
-		case "linkedin post": return pu(e, t);
-		case "twitter post": return Tu(e, t);
-		default: return Ou(e, t);
+		case "reviews": return au(e, t);
+		case "steam comment": return su(e, t);
+		case "linkedin post": return yu(e, t);
+		case "twitter post": return ju(e, t);
+		default: return Pu(e, t);
 	}
 }
-async function Ou(e, t = []) {
-	let n = await J(e.title), r = (e.type || "").toLowerCase(), i = r.replace(/s$/, "").replace(/[^a-z0-9]+/g, "-"), a = await oi(e);
+async function Pu(e, t = []) {
+	let n = await J(e.title), r = (e.type || "").toLowerCase(), i = r.replace(/s$/, "").replace(/[^a-z0-9]+/g, "-"), a = await ai(e);
 	a ||= await ni(e);
 	let o = await jt(), s = e.title;
 	if (r === "photos") try {
@@ -5884,9 +5915,9 @@ async function Ou(e, t = []) {
 	} catch {}
 	let c = i ? ` type-${i}` : "";
 	return (() => {
-		var i = Js(), l = i.firstChild, u = l.nextSibling, d = u.firstChild, f = d.firstChild.firstChild, p = d.nextSibling, m = p.firstChild;
-		return m.nextSibling, I(i, `Card fade-in${c}`), I(l, `CardImage${c}`), L(l, a), I(u, `CardTextArea${c}`), I(d, `CardLink${c}`), L(f, () => Q(s, t)), I(p, `CardText${c}`), L(m, (() => {
-			var t = N(() => !!nl.has(r));
+		var i = ec(), l = i.firstChild, u = l.nextSibling, d = u.firstChild, f = d.firstChild.firstChild, p = d.nextSibling, m = p.firstChild;
+		return m.nextSibling, I(i, `Card fade-in${c}`), I(l, `CardImage${c}`), L(l, a), I(u, `CardTextArea${c}`), I(d, `CardLink${c}`), L(f, () => ci(s, t)), I(p, `CardText${c}`), L(m, (() => {
+			var t = N(() => !!cl.has(r));
 			return () => t() ? X(e.startDate) : [
 				N(() => X(e.startDate)),
 				" – ",
@@ -5895,7 +5926,7 @@ async function Ou(e, t = []) {
 		})()), L(p, () => o[n], null), C(() => F(f, "href", Y(n))), i;
 	})();
 }
-async function ku(e) {
+async function Fu(e) {
 	let t = await J(e.title), n = (e.type || "").toLowerCase(), r = n.replace(/s$/, "").replace(/[^a-z0-9]+/g, "-"), i = await jt(), a = e.title;
 	if (n === "photos") try {
 		let e = await fetch(`/content/${t}/content.md`), n = (e.headers.get("content-type") || "").includes("text/html");
@@ -5904,7 +5935,7 @@ async function ku(e) {
 			t && (a = t);
 		}
 	} catch {}
-	let o = nl.has(n) ? X(e.startDate) : `${X(e.startDate)} \u2013 ${$r(e.endDate)}`;
+	let o = cl.has(n) ? X(e.startDate) : `${X(e.startDate)} \u2013 ${$r(e.endDate)}`;
 	return {
 		link: t,
 		label: a,
@@ -5913,40 +5944,40 @@ async function ku(e) {
 		t: r ? ` type-${r}` : ""
 	};
 }
-async function Au(e, t = []) {
-	let { link: n, label: r, dates: i, views: a, t: o } = await ku(e), s = await oi(e);
+async function Iu(e, t = []) {
+	let { link: n, label: r, dates: i, views: a, t: o } = await Fu(e), s = await ai(e);
 	return (() => {
-		var e = Ys(), c = e.firstChild, l = c.nextSibling, u = l.firstChild, d = u.firstChild, f = u.nextSibling, p = f.firstChild;
-		return p.nextSibling, I(e, `Compact fade-in${o}`), I(c, `CompactImage${o}`), L(c, s), I(l, `CompactText${o}`), I(u, `CompactTitle${o}`), L(d, () => Q(r, t)), I(f, `CompactMeta${o}`), L(p, i), L(f, a, null), C(() => F(d, "href", Y(n))), e;
+		var e = tc(), c = e.firstChild, l = c.nextSibling, u = l.firstChild, d = u.firstChild, f = u.nextSibling, p = f.firstChild;
+		return p.nextSibling, I(e, `Compact fade-in${o}`), I(c, `CompactImage${o}`), L(c, s), I(l, `CompactText${o}`), I(u, `CompactTitle${o}`), L(d, () => ci(r, t)), I(f, `CompactMeta${o}`), L(p, i), L(f, a, null), C(() => F(d, "href", Y(n))), e;
 	})();
 }
-async function ju(e, t = []) {
-	let { link: n, label: r, dates: i, views: a, t: o } = await ku(e);
+async function Lu(e, t = []) {
+	let { link: n, label: r, dates: i, views: a, t: o } = await Fu(e);
 	return (() => {
-		var e = Xs(), s = e.firstChild, c = s.nextSibling, l = c.firstChild;
-		return l.nextSibling, I(e, `ListRow fade-in${o}`), L(s, () => Q(r, t)), L(l, i), L(c, a, null), C(() => F(s, "href", Y(n))), e;
+		var e = nc(), s = e.firstChild, c = s.nextSibling, l = c.firstChild;
+		return l.nextSibling, I(e, `ListRow fade-in${o}`), L(s, () => ci(r, t)), L(l, i), L(c, a, null), C(() => F(s, "href", Y(n))), e;
 	})();
 }
-function Mu() {
-	return Zs();
+function Ru() {
+	return rc();
 }
-async function Nu(e) {
+async function zu(e) {
 	let t = await e(), n = await Promise.all(t.map((e) => Wr(e).catch(() => null)));
-	return Promise.all(n.filter(Boolean).map((e) => Ou(e)));
+	return Promise.all(n.filter(Boolean).map((e) => Pu(e)));
 }
-function Pu(e) {
+function Bu(e) {
 	let t = e.replace(/(\.\d{3})\d+/, "$1"), n = /(Z|[+-]\d\d:\d\d)$/.test(t) ? t : `${t}Z`, r = Math.max(0, Math.floor((Date.now() - new Date(n).getTime()) / 6e4));
 	if (r < 1) return "Just now";
-	if (r < 60) return ul(r, "min");
+	if (r < 60) return gl(r, "min");
 	let i = Math.floor(r / 60);
-	if (i < 24) return ul(i, "hour");
+	if (i < 24) return gl(i, "hour");
 	let a = Math.floor(i / 24);
-	return a < 7 ? ul(a, "day") : ul(Math.floor(a / 7), "week");
+	return a < 7 ? gl(a, "day") : gl(Math.floor(a / 7), "week");
 }
-function Fu(e) {
+function Vu(e) {
 	let t = [], n = /* @__PURE__ */ new Map();
 	for (let r of e) {
-		let e = Pu(r.submittedAt), i = `${r.username}|${e}`, a = n.get(i);
+		let e = Bu(r.submittedAt), i = `${r.username}|${e}`, a = n.get(i);
 		a || (a = {
 			username: r.username,
 			label: e,
@@ -5955,16 +5986,16 @@ function Fu(e) {
 	}
 	return t;
 }
-function Iu(e) {
-	let [t] = T(() => e.s.pageID, async (e) => oi(await Wr(e)));
+function Hu(e) {
+	let [t] = T(() => e.s.pageID, async (e) => ai(await Wr(e)));
 	return (() => {
-		var n = $s(), r = n.firstChild, i = r.firstChild, a = i.firstChild;
+		var n = ac(), r = n.firstChild, i = r.firstChild, a = i.firstChild;
 		return L(n, A(M, {
 			get when() {
 				return t();
 			},
 			get children() {
-				var e = Qs();
+				var e = ic();
 				return L(e, t), e;
 			}
 		}), r), L(r, A(M, {
@@ -5975,43 +6006,43 @@ function Iu(e) {
 				return e.s.title?.trim() || "New Article";
 			},
 			get children() {
-				var t = bo();
+				var t = Eo();
 				return L(t, () => e.s.title.trim()), C(() => F(t, "href", Y(e.s.pageID))), t;
 			}
-		}), i), L(a, () => dl(e.s)), L(i, A(vl, { get files() {
+		}), i), L(a, () => _l(e.s)), L(i, A(wl, { get files() {
 			return e.s.files;
-		} }), null), C(() => I(a, `RecentChangesStatus ${dl(e.s).toLowerCase()}`)), n;
+		} }), null), C(() => I(a, `RecentChangesStatus ${_l(e.s).toLowerCase()}`)), n;
 	})();
 }
-function Lu() {
+function Uu() {
 	let e = /* @__PURE__ */ new Date();
 	return `${String(e.getMonth() + 1).padStart(2, "0")}-${String(e.getDate()).padStart(2, "0")}`;
 }
-function Ru() {
+function Wu() {
 	let [e] = T(async () => {
-		let e = (await Mt())[Lu()] || {}, [t, n] = await Promise.all([Nu(() => e.s || []), Nu(() => e.e || [])]);
+		let e = (await Mt())[Uu()] || {}, [t, n] = await Promise.all([zu(() => e.s || []), zu(() => e.e || [])]);
 		return {
 			started: t,
 			ended: n
 		};
-	}), [t] = T(() => Nu(ii)), [n] = T(Nt), [r] = T(Pt), [i] = T(pi), [a] = T(() => Nu(wt)), [o] = T(() => Nu(Ct)), [s] = T(async () => {
+	}), [t] = T(() => zu(ri)), [n] = T(Nt), [r] = T(Pt), [i] = T(pi), [a] = T(() => zu(wt)), [o] = T(() => zu(Ct)), [s] = T(async () => {
 		let e = [...await Ft()].sort((e, t) => new Date(t.submittedAt) - new Date(e.submittedAt));
 		return Promise.all(e.map(async (e) => ({
 			...e,
 			pageID: e.title?.trim() ? await J(e.title.trim()) : null
 		})));
 	});
-	return [Jo(), (() => {
-		var c = ec(), l = c.firstChild.nextSibling.nextSibling, u = l.nextSibling;
-		return L(c, A(Ku, { tabs: [{
+	return [Zo(), (() => {
+		var c = oc(), l = c.firstChild.nextSibling.nextSibling, u = l.nextSibling;
+		return L(c, A(Qu, { tabs: [{
 			name: "The News",
 			content: () => (() => {
-				var e = tc();
+				var e = sc();
 				return L(e, A(j, {
 					get each() {
 						return n() || [];
 					},
-					children: (e) => Zl({
+					children: (e) => ru({
 						link: e.url,
 						thumbnailSrc: e.image_url,
 						title: e.title,
@@ -6023,7 +6054,7 @@ function Ru() {
 		}, {
 			name: "Social Media",
 			content: () => (() => {
-				var e = tc();
+				var e = sc();
 				return L(e, A(j, {
 					get each() {
 						return a() || [];
@@ -6031,22 +6062,22 @@ function Ru() {
 					children: (e) => e
 				})), e;
 			})()
-		}] }), l), L(c, A(Ku, { tabs: [
+		}] }), l), L(c, A(Qu, { tabs: [
 			{
 				name: "Navigation",
 				content: () => (() => {
-					var e = nc();
+					var e = cc();
 					return L(e, A(j, {
-						each: il,
+						each: ul,
 						children: (e) => (() => {
-							var t = rc(), n = t.firstChild, r = n.nextSibling;
+							var t = lc(), n = t.firstChild, r = n.nextSibling;
 							return L(n, () => e.name), L(r, A(j, {
 								get each() {
 									return e.tags;
 								},
 								children: (e) => (() => {
-									var t = bo();
-									return L(t, e), C(() => F(t, "href", xa([e]))), t;
+									var t = Eo();
+									return L(t, e), C(() => F(t, "href", Da([e]))), t;
 								})()
 							})), t;
 						})()
@@ -6060,7 +6091,7 @@ function Ru() {
 						return t();
 					},
 					get fallback() {
-						return Ja();
+						return eo();
 					},
 					get children() {
 						return A(M, {
@@ -6068,11 +6099,11 @@ function Ru() {
 								return t().length;
 							},
 							get fallback() {
-								return ic();
+								return uc();
 							},
 							get children() {
-								return [Jo(), (() => {
-									var e = no();
+								return [Zo(), (() => {
+									var e = co();
 									return L(e, A(j, {
 										get each() {
 											return t();
@@ -6103,7 +6134,7 @@ function Ru() {
 						return e();
 					},
 					get fallback() {
-						return Ja();
+						return eo();
 					},
 					get children() {
 						return A(M, {
@@ -6111,7 +6142,7 @@ function Ru() {
 								return e().started.length || e().ended.length;
 							},
 							get fallback() {
-								return sc();
+								return pc();
 							},
 							get children() {
 								return [A(M, {
@@ -6119,8 +6150,8 @@ function Ru() {
 										return e().started.length;
 									},
 									get children() {
-										return [ac(), (() => {
-											var t = tc();
+										return [dc(), (() => {
+											var t = sc();
 											return L(t, A(j, {
 												get each() {
 													return e().started;
@@ -6134,8 +6165,8 @@ function Ru() {
 										return e().ended.length;
 									},
 									get children() {
-										return [oc(), (() => {
-											var t = tc();
+										return [fc(), (() => {
+											var t = sc();
 											return L(t, A(j, {
 												get each() {
 													return e().ended;
@@ -6153,31 +6184,31 @@ function Ru() {
 			{
 				name: "Recent Changes",
 				content: () => (() => {
-					var e = cc();
+					var e = mc();
 					return L(e, A(j, {
 						get each() {
-							return Fu(s() || []);
+							return Vu(s() || []);
 						},
 						children: (e) => (() => {
-							var t = uc(), n = t.firstChild;
-							return L(t, () => $c(e.username), n), L(n, () => e.label), L(t, A(M, {
+							var t = gc(), n = t.firstChild;
+							return L(t, () => al(e.username), n), L(n, () => e.label), L(t, A(M, {
 								get when() {
 									return e.items.length > 1;
 								},
 								get fallback() {
-									return A(Iu, { get s() {
+									return A(Hu, { get s() {
 										return e.items[0];
 									} });
 								},
 								get children() {
-									var t = lc();
+									var t = hc();
 									return L(t, A(j, {
 										get each() {
 											return e.items;
 										},
 										children: (e) => (() => {
-											var t = dc();
-											return L(t, A(Iu, { s: e })), t;
+											var t = _c();
+											return L(t, A(Hu, { s: e })), t;
 										})()
 									})), t;
 								}
@@ -6186,10 +6217,10 @@ function Ru() {
 					})), e;
 				})()
 			}
-		] }), u), L(c, A(Ku, { tabs: [{
+		] }), u), L(c, A(Qu, { tabs: [{
 			name: "Fan Videos",
 			content: () => (() => {
-				var e = tc();
+				var e = sc();
 				return L(e, A(j, {
 					get each() {
 						return o() || [];
@@ -6200,12 +6231,12 @@ function Ru() {
 		}, {
 			name: "New Posts",
 			content: () => (() => {
-				var e = tc();
+				var e = sc();
 				return L(e, A(j, {
 					get each() {
 						return r() || [];
 					},
-					children: (e) => Zl({
+					children: (e) => ru({
 						link: e.url,
 						thumbnailSrc: e.image_url,
 						title: e.title,
@@ -6217,14 +6248,14 @@ function Ru() {
 		}] }), null), c;
 	})()];
 }
-function zu() {
+function Gu() {
 	let [e] = T(Ot);
 	return (() => {
-		var t = fc(), n = t.firstChild.nextSibling;
+		var t = vc(), n = t.firstChild.nextSibling;
 		return n.nextSibling, L(t, () => Qr(e()?.generated), n), t;
 	})();
 }
-var Bu = [
+var Ku = [
 	"CEC Master is watching",
 	"Set for a remodel soon!",
 	"Set to be demolished soon!",
@@ -6382,7 +6413,7 @@ var Bu = [
 	"We were here before Adventure World became the new 2.0",
 	"RIP /cep-js/",
 	"Its more like 40 years of fun + 10 years of hell."
-], Vu = {
+], qu = {
 	"01-01": "Enjoy A New Year!",
 	"01-04": "Happy Rock-afire Replay deletion Day!",
 	"01-06": "RIP Kansas City State Line, you died 3 times.",
@@ -6418,53 +6449,53 @@ var Bu = [
 	"12-25": "Merry Christmas from Cheese-E-Pedia!",
 	"12-31": "Happy New Year from Cheese-E-Pedia!"
 };
-function Hu() {
+function Ju() {
 	let e = /* @__PURE__ */ new Date();
-	return `"${Vu[`${String(e.getMonth() + 1).padStart(2, "0")}-${String(e.getDate()).padStart(2, "0")}`] ?? Bu[Math.floor(Math.random() * Bu.length)]}"`;
+	return `"${qu[`${String(e.getMonth() + 1).padStart(2, "0")}-${String(e.getDate()).padStart(2, "0")}`] ?? Ku[Math.floor(Math.random() * Ku.length)]}"`;
 }
-function Uu(e) {
+function Yu(e) {
 	e.style.fontSize = "";
 	let t = parseFloat(getComputedStyle(e).fontSize);
 	for (; e.scrollWidth > e.clientWidth && t > 8;) --t, e.style.fontSize = `${t}px`;
 }
-function Wu() {
-	let e = Hu();
+function Xu() {
+	let e = Ju();
 	return (() => {
-		var t = pc();
+		var t = yc();
 		return $e((e) => {
 			let t = () => {
 				if (!e.isConnected) return requestAnimationFrame(t);
-				Uu(e), new ResizeObserver(() => Uu(e)).observe(e);
+				Yu(e), new ResizeObserver(() => Yu(e)).observe(e);
 			};
 			requestAnimationFrame(t);
 		}, t), L(t, e), t;
 	})();
 }
-function Gu() {
-	let [e] = T(Ot), t = (t) => e()?.[t]?.toLocaleString() ?? "????", n = ol.standard;
+function Zu() {
+	let [e] = T(Ot), t = (t) => e()?.[t]?.toLocaleString() ?? "????", n = fl.standard;
 	try {
-		let e = ql(), t = JSON.parse(localStorage.getItem("cep-theme-custom") || "null");
-		n = e === "custom" && t?.["--logo"] ? t["--logo"] : ol[e] || ol.standard;
+		let e = $l(), t = JSON.parse(localStorage.getItem("cep-theme-custom") || "null");
+		n = e === "custom" && t?.["--logo"] ? t["--logo"] : fl[e] || fl.standard;
 	} catch {}
 	let r = new URLSearchParams(window.location.search).get("page") === "search";
 	return (() => {
-		var e = mc(), i = e.firstChild, a = i.firstChild, o = i.nextSibling, s = o.firstChild.nextSibling, c = s.firstChild.firstChild, l = c.firstChild, u = c.nextSibling, d = u.firstChild, f = u.nextSibling, p = f.firstChild, m = f.nextSibling, h = m.firstChild, g = m.nextSibling.firstChild, _ = s.nextSibling.nextSibling, v = _.firstChild, y = v.firstChild;
-		return _.nextSibling, L(e, Wu, i), F(a, "src", "/viewers/cep-js/assets/Logos/" + n), L(l, () => t("articles")), L(d, () => t("photos")), L(p, () => t("videos")), L(h, () => t("tags")), L(g, () => t("articles")), L(v, () => t("contributors"), y), L(o, !r && (() => {
-			var e = hc();
+		var e = bc(), i = e.firstChild, a = i.firstChild, o = i.nextSibling, s = o.firstChild.nextSibling, c = s.firstChild.firstChild, l = c.firstChild, u = c.nextSibling, d = u.firstChild, f = u.nextSibling, p = f.firstChild, m = f.nextSibling, h = m.firstChild, g = m.nextSibling, _ = g.firstChild, v = g.nextSibling.firstChild, y = s.nextSibling.nextSibling, b = y.firstChild, x = b.firstChild;
+		return y.nextSibling, L(e, Xu, i), F(a, "src", "/viewers/cep-js/assets/Logos/" + n), L(l, () => t("articles")), L(d, () => t("photos")), L(p, () => t("videos")), L(h, () => t("social")), L(_, () => t("tags")), L(v, () => t("articles")), L(b, () => t("contributors"), x), L(o, !r && (() => {
+			var e = xc();
 			return e.$$click = () => window.location.href = "/?v=cep-solid&page=search", e;
 		})(), null), e;
 	})();
 }
-function Ku(e) {
+function Qu(e) {
 	let [t, n] = S(e.tabs[0].name);
 	return [(() => {
-		var r = io();
+		var r = uo();
 		return L(r, A(j, {
 			get each() {
 				return e.tabs;
 			},
 			children: (e) => (() => {
-				var r = gc();
+				var r = Sc();
 				return r.$$click = () => n(e.name), L(r, () => e.name), C((n) => {
 					var i = t() === e.name, a = t() === e.name;
 					return i !== n.e && r.classList.toggle("active", n.e = i), a !== n.t && F(r, "aria-pressed", n.t = a), n;
@@ -6479,21 +6510,21 @@ function Ku(e) {
 			return e.tabs;
 		},
 		children: (e) => (() => {
-			var n = _c();
+			var n = Cc();
 			return L(n, () => e.content()), C((r) => Ze(n, "display", t() === e.name ? "" : "none")), n;
 		})()
 	})];
 }
-function qu(e) {
+function $u(e) {
 	for (let t = e.length - 1; t > 0; t--) {
 		let n = Math.floor(Math.random() * (t + 1));
 		[e[t], e[n]] = [e[n], e[t]];
 	}
 	return e;
 }
-function Ju() {
-	let [e, t] = S(Z("sRandomTab", "Articles", (e) => Object.hasOwn(rl, e))), n = {};
-	for (let e of Object.keys(rl)) {
+function ed() {
+	let [e, t] = S(Z("sRandomTab", "Articles", (e) => Object.hasOwn(ll, e))), n = {};
+	for (let e of Object.keys(ll)) {
 		let [t, r] = S([]), [i, a] = S(!1);
 		n[e] = {
 			entries: t,
@@ -6508,15 +6539,15 @@ function Ju() {
 		let t = n[e];
 		if (t.started) return;
 		t.started = !0;
-		let r = rl[e], [i, o] = await a(), s = qu(Object.entries(i).filter(([e]) => r(e)).flatMap(([, e]) => e)), c = 0;
-		for (let e = 0; e < s.length && c < al; e += 20) {
+		let r = ll[e], [i, o] = await a(), s = $u(Object.entries(i).filter(([e]) => r(e)).flatMap(([, e]) => e)), c = 0;
+		for (let e = 0; e < s.length && c < dl; e += 20) {
 			let n = await Promise.all(s.slice(e, e + 20).map((e) => Wr(e).catch(() => null))), r = [];
-			for (let t = 0; t < n.length && c < al; t++) n[t] && (r.push({
+			for (let t = 0; t < n.length && c < dl; t++) n[t] && (r.push({
 				id: s[e + t],
 				meta: n[t]
 			}), c++);
 			await Promise.all(r.map(async ({ id: e, meta: n }) => {
-				let r = await Ou(n), i = o[e];
+				let r = await Pu(n), i = o[e];
 				t.setEntries((e) => {
 					let t = [...e, {
 						views: i,
@@ -6530,17 +6561,17 @@ function Ju() {
 	}
 	return te(() => {
 		let t = e();
-		ri("sRandomTab", t), E(() => o(t));
+		Q("sRandomTab", t), E(() => o(t));
 	}), [
-		vc(),
+		wc(),
 		(() => {
-			var n = io();
+			var n = uo();
 			return L(n, A(j, {
 				get each() {
-					return Object.keys(rl);
+					return Object.keys(ll);
 				},
 				children: (n) => (() => {
-					var r = gc();
+					var r = Sc();
 					return r.$$click = () => t(n), L(r, n), C((t) => {
 						var i = e() === n, a = e() === n;
 						return i !== t.e && r.classList.toggle("active", t.e = i), a !== t.t && F(r, "aria-pressed", t.t = a), t;
@@ -6552,7 +6583,7 @@ function Ju() {
 			})), n;
 		})(),
 		(() => {
-			var e = bc();
+			var e = Ec();
 			return L(e, A(j, {
 				get each() {
 					return r().entries();
@@ -6563,38 +6594,40 @@ function Ju() {
 					return N(() => !r().loaded())() && r().entries().length === 0;
 				},
 				get children() {
-					return Ja();
+					return eo();
 				}
 			}), null), L(e, A(M, {
 				get when() {
 					return N(() => !!r().loaded())() && r().entries().length === 0;
 				},
 				get children() {
-					return yc();
+					return Tc();
 				}
 			}), null), e;
 		})()
 	];
 }
-function Yu(e) {
+var td = (e) => e?.s && !String(e.s).startsWith("0000") ? String(e.s) : "9999";
+function nd(e) {
+	let t = () => [...e.items || []].sort((e, t) => td(e).localeCompare(td(t)));
 	return A(M, {
 		get when() {
 			return e.items?.length;
 		},
 		get children() {
-			var t = xc(), n = t.firstChild, r = n.firstChild, i = n.nextSibling;
-			return L(n, () => e.title, r), L(i, A(j, {
+			var n = Dc(), r = n.firstChild, i = r.firstChild, a = r.nextSibling;
+			return L(r, () => e.title, i), L(a, A(j, {
 				get each() {
-					return e.items;
+					return t();
 				},
 				get children() {
 					return e.children;
 				}
-			})), t;
+			})), n;
 		}
 	});
 }
-function Xu(e) {
+function rd(e) {
 	if (!e) return null;
 	let t;
 	try {
@@ -6650,14 +6683,14 @@ function Xu(e) {
 		src: t.href
 	};
 }
-function Zu(e) {
-	let t = () => Xu(e.url);
+function id(e) {
+	let t = () => rd(e.url);
 	return A(M, {
 		get when() {
 			return t();
 		},
 		get children() {
-			var e = Tc();
+			var e = jc();
 			return L(e, A(Me, { get children() {
 				return [
 					A(Ne, {
@@ -6665,7 +6698,7 @@ function Zu(e) {
 							return t().kind === "iframe";
 						},
 						get children() {
-							var e = Sc();
+							var e = Oc();
 							return C(() => F(e, "src", t().src)), e;
 						}
 					}),
@@ -6674,7 +6707,7 @@ function Zu(e) {
 							return t().kind === "video";
 						},
 						get children() {
-							var e = Cc();
+							var e = kc();
 							return C(() => F(e, "src", t().src)), e;
 						}
 					}),
@@ -6683,7 +6716,7 @@ function Zu(e) {
 							return t().kind === "link";
 						},
 						get children() {
-							var e = wc();
+							var e = Ac();
 							return L(e, () => t().src), C(() => F(e, "href", t().src)), e;
 						}
 					})
@@ -6692,7 +6725,7 @@ function Zu(e) {
 		}
 	});
 }
-function Qu(e) {
+function ad(e) {
 	let [t] = T(async () => ei(await J(e.pageThumbnailFile))), [n] = T(() => fi(e)), [r] = T(async () => {
 		let t = e.folderID ?? await J(e.title?.trim()), [n, r] = await Promise.all([q(t).catch(() => ""), Gr(t).catch(() => "")]);
 		return {
@@ -6702,22 +6735,22 @@ function Qu(e) {
 	});
 	return [
 		(() => {
-			var t = js();
+			var t = Ls();
 			return L(t, () => e.title), t;
 		})(),
-		A(Cl, { get folderID() {
+		A(kl, { get folderID() {
 			return e.folderID;
 		} }),
 		(() => {
-			var t = Oc(), n = t.firstChild;
-			return n.firstChild, L(t, A(Zu, { get url() {
+			var t = Pc(), n = t.firstChild;
+			return n.firstChild, L(t, A(id, { get url() {
 				return e.pageThumbnailVideo;
 			} }), n), L(n, A(M, {
 				get when() {
 					return !r.loading;
 				},
 				get fallback() {
-					return Ja();
+					return eo();
 				},
 				get children() {
 					return A(M, {
@@ -6725,7 +6758,7 @@ function Qu(e) {
 							return r()?.md || r()?.old;
 						},
 						get fallback() {
-							return kc();
+							return Fc();
 						},
 						get children() {
 							return [A(M, {
@@ -6733,29 +6766,29 @@ function Qu(e) {
 									return N(() => !r().md)() && r().old;
 								},
 								get children() {
-									return Ec();
+									return Mc();
 								}
 							}), (() => {
-								var e = Dc();
+								var e = Nc();
 								return C(() => e.innerHTML = K.parse(r().md || r().old)), e;
 							})()];
 						}
 					});
 				}
-			}), null), L(t, A(yl, { get citations() {
+			}), null), L(t, A(Tl, { get citations() {
 				return e.citations;
-			} }), null), L(t, A(bl, { get folderID() {
+			} }), null), L(t, A(El, { get folderID() {
 				return e.folderID;
-			} }), null), L(t, A(xl, { get folderID() {
+			} }), null), L(t, A(Dl, { get folderID() {
 				return e.folderID;
 			} }), null), t;
 		})()
 	];
 }
-async function $u(e) {
-	let { link: t, dates: n, views: r } = await ku(e);
+async function od(e) {
+	let { link: t, dates: n, views: r } = await Fu(e);
 	return (() => {
-		var i = Ac(), a = i.firstChild, o = a.firstChild, s = a.nextSibling, c = s.firstChild;
+		var i = Ic(), a = i.firstChild, o = a.firstChild, s = a.nextSibling, c = s.firstChild;
 		return c.nextSibling, F(o, "src", `/content/${t}/photo.avif`), L(c, n), L(s, r || 0, null), C((n) => {
 			var r = Y(t), i = e.title;
 			return r !== n.e && F(a, "href", n.e = r), i !== n.t && F(o, "alt", n.t = i), n;
@@ -6765,10 +6798,10 @@ async function $u(e) {
 		}), i;
 	})();
 }
-async function ed(e) {
+async function sd(e) {
 	let t = e.folderID ?? await J(e.title);
 	return (() => {
-		var n = jc(), r = n.firstChild, i = r.firstChild;
+		var n = Lc(), r = n.firstChild, i = r.firstChild;
 		return F(i, "src", `/content/${t}/photo.avif`), C((n) => {
 			var a = Y(t), o = e.title;
 			return a !== n.e && F(r, "href", n.e = a), o !== n.t && F(i, "alt", n.t = o), n;
@@ -6778,20 +6811,20 @@ async function ed(e) {
 		}), n;
 	})();
 }
-function td(e, t = []) {
+function cd(e, t = []) {
 	switch ((e.type || "").toLowerCase()) {
-		case "photos": return $u(e);
-		default: return Au(e, t);
+		case "photos": return od(e);
+		default: return Iu(e, t);
 	}
 }
-function nd(e, t = []) {
+function ld(e, t = []) {
 	switch ((e.type || "").toLowerCase()) {
-		case "photos": return ed(e);
-		default: return ju(e, t);
+		case "photos": return sd(e);
+		default: return Lu(e, t);
 	}
 }
-function rd(e) {
-	let [t] = T(() => oi(e)), [n] = T(async () => {
+function ud(e) {
+	let [t] = T(() => ai(e)), [n] = T(async () => {
 		let t = e.folderID ?? await J(e.title?.trim()), [n, r] = await Promise.all([q(t).catch(() => ""), Gr(t).catch(() => "")]);
 		return {
 			md: await di(n),
@@ -6800,14 +6833,14 @@ function rd(e) {
 	});
 	return [
 		(() => {
-			var t = js();
+			var t = Ls();
 			return L(t, () => e.title), t;
 		})(),
-		A(Cl, { get folderID() {
+		A(kl, { get folderID() {
 			return e.folderID;
 		} }),
 		(() => {
-			var r = Mc(), i = r.firstChild, a = i.nextSibling;
+			var r = Rc(), i = r.firstChild, a = i.nextSibling;
 			return a.firstChild, L(i, A(M, {
 				get when() {
 					return N(() => !t.loading)() && t();
@@ -6820,7 +6853,7 @@ function rd(e) {
 					return !n.loading;
 				},
 				get fallback() {
-					return Ja();
+					return eo();
 				},
 				get children() {
 					return A(M, {
@@ -6828,7 +6861,7 @@ function rd(e) {
 							return n()?.md || n()?.old;
 						},
 						get fallback() {
-							return Nc();
+							return zc();
 						},
 						get children() {
 							return [A(M, {
@@ -6836,26 +6869,26 @@ function rd(e) {
 									return N(() => !n().md)() && n().old;
 								},
 								get children() {
-									return Ec();
+									return Mc();
 								}
 							}), (() => {
-								var e = Dc();
+								var e = Nc();
 								return C(() => e.innerHTML = K.parse(n().md || n().old)), e;
 							})()];
 						}
 					});
 				}
-			}), null), L(r, A(yl, { get citations() {
+			}), null), L(r, A(Tl, { get citations() {
 				return e.citations;
-			} }), null), L(r, A(bl, { get folderID() {
+			} }), null), L(r, A(El, { get folderID() {
 				return e.folderID;
-			} }), null), L(r, A(xl, { get folderID() {
+			} }), null), L(r, A(Dl, { get folderID() {
 				return e.folderID;
 			} }), null), r;
 		})()
 	];
 }
-function id(e) {
+function dd(e) {
 	let [t] = T(async () => ei(await J(e.pageThumbnailFile))), [n] = T(() => fi(e)), [r] = T(async () => {
 		let t = e.folderID ?? await J(e.title?.trim()), [n, r] = await Promise.all([q(t).catch(() => ""), Gr(t).catch(() => "")]);
 		return {
@@ -6865,19 +6898,19 @@ function id(e) {
 	});
 	return [
 		(() => {
-			var t = js();
+			var t = Ls();
 			return L(t, () => e.title), t;
 		})(),
-		A(kl, {
+		A(Fl, {
 			meta: e,
 			get children() {
-				var i = Lc(), a = i.firstChild;
+				var i = Uc(), a = i.firstChild;
 				return L(i, A(M, {
 					get when() {
 						return (e.type || "").toLowerCase() !== "meta";
 					},
 					get children() {
-						var r = Ic(), i = r.firstChild, a = i.nextSibling.firstChild, o = a.firstChild.firstChild.nextSibling, s = o.firstChild, c = s.nextSibling.nextSibling;
+						var r = Hc(), i = r.firstChild, a = i.nextSibling.firstChild, o = a.firstChild.firstChild.nextSibling, s = o.firstChild, c = s.nextSibling.nextSibling;
 						return L(i, A(M, {
 							get when() {
 								return N(() => !t.loading)() && t();
@@ -6890,60 +6923,60 @@ function id(e) {
 								return e.sqft;
 							},
 							get children() {
-								var t = Pc(), n = t.firstChild.nextSibling, r = n.firstChild;
+								var t = Bc(), n = t.firstChild.nextSibling, r = n.firstChild;
 								return L(n, () => e.sqft, r), t;
 							}
-						}), null), L(r, A(Yu, {
+						}), null), L(r, A(nd, {
 							title: "Remodels",
 							get items() {
 								return e.remodels;
 							},
 							children: (e) => (() => {
-								var t = Rc(), n = t.firstChild, r = n.nextSibling.nextSibling;
+								var t = Wc(), n = t.firstChild, r = n.nextSibling.nextSibling;
 								return r.nextSibling, L(n, () => e.n), L(t, () => X(e.s), r), t;
 							})()
-						}), null), L(r, A(Yu, {
+						}), null), L(r, A(nd, {
 							title: "Stages",
 							get items() {
 								return e.stages;
 							},
 							children: (e) => (() => {
-								var t = Bc(), n = t.firstChild, r = n.nextSibling.nextSibling, i = r.nextSibling.nextSibling;
+								var t = Kc(), n = t.firstChild, r = n.nextSibling.nextSibling, i = r.nextSibling.nextSibling;
 								return i.nextSibling, L(n, () => e.n), L(t, () => X(e.s), r), L(t, () => $r(e.e), i), L(t, A(M, {
 									get when() {
 										return e.desc;
 									},
 									get children() {
-										var t = zc();
+										var t = Gc();
 										return L(t, () => e.desc), t;
 									}
 								}), null), t;
 							})()
-						}), null), L(r, A(Yu, {
+						}), null), L(r, A(nd, {
 							title: "Franchisees",
 							get items() {
 								return e.franchisees;
 							},
 							children: (e) => (() => {
-								var t = Bc(), n = t.firstChild, r = n.nextSibling.nextSibling, i = r.nextSibling.nextSibling;
+								var t = Kc(), n = t.firstChild, r = n.nextSibling.nextSibling, i = r.nextSibling.nextSibling;
 								return i.nextSibling, L(n, () => e.n), L(t, () => X(e.s), r), L(t, () => $r(e.e), i), t;
 							})()
-						}), null), L(r, A(Yu, {
+						}), null), L(r, A(nd, {
 							title: "Downloads",
 							get items() {
 								return e.downloadLinks;
 							},
 							children: (e) => (() => {
-								var t = Vc(), n = t.firstChild;
+								var t = qc(), n = t.firstChild;
 								return L(n, () => e.label), C(() => F(n, "href", e.url)), t;
 							})()
-						}), null), L(r, A(Yu, {
+						}), null), L(r, A(nd, {
 							title: "Showtape Formats",
 							get items() {
 								return e.showtapeFormats;
 							},
 							children: (e) => (() => {
-								var t = dc();
+								var t = _c();
 								return L(t, e), t;
 							})()
 						}), null), L(r, A(M, {
@@ -6951,13 +6984,13 @@ function id(e) {
 								return e.credits?.length;
 							},
 							get children() {
-								var t = Fc(), n = t.firstChild.nextSibling;
+								var t = Vc(), n = t.firstChild.nextSibling;
 								return L(n, A(j, {
 									get each() {
 										return e.credits;
 									},
 									children: (e) => (() => {
-										var t = Hc(), n = t.firstChild, r = n.firstChild;
+										var t = Jc(), n = t.firstChild, r = n.firstChild;
 										return n.nextSibling, L(n, () => e.role, r), L(t, () => e.n, null), t;
 									})()
 								})), t;
@@ -6976,7 +7009,7 @@ function id(e) {
 						return !r.loading;
 					},
 					get fallback() {
-						return Ja();
+						return eo();
 					},
 					get children() {
 						return A(M, {
@@ -6984,7 +7017,7 @@ function id(e) {
 								return r()?.md || r()?.old;
 							},
 							get fallback() {
-								return Uc();
+								return Yc();
 							},
 							get children() {
 								return [A(M, {
@@ -6992,24 +7025,24 @@ function id(e) {
 										return N(() => !r().md)() && r().old;
 									},
 									get children() {
-										return Ec();
+										return Mc();
 									}
 								}), (() => {
-									var e = Dc();
+									var e = Nc();
 									return C(() => e.innerHTML = K.parse(r().md || r().old)), e;
 								})()];
 							}
 						});
 					}
-				})), L(i, A(yl, { get citations() {
+				})), L(i, A(Tl, { get citations() {
 					return e.citations;
 				} }), null), i;
 			}
 		}),
-		A(bl, { get folderID() {
+		A(El, { get folderID() {
 			return e.folderID;
 		} }),
-		A(xl, { get folderID() {
+		A(Dl, { get folderID() {
 			return e.folderID;
 		} })
 	];
@@ -7017,53 +7050,53 @@ function id(e) {
 Ge(["click", "input"]);
 //#endregion
 //#region src/App.jsx
-var ad = /*#__PURE__*/ P("<link rel=icon href=/viewers/cep-js/assets/Logos/favicon-cep.ico>"), od = /*#__PURE__*/ P("<link rel=stylesheet href=/viewers/cep-solid/css/themes.css>"), sd = /*#__PURE__*/ P("<link rel=stylesheet href=/viewers/cep-solid/css/main.css>"), cd = /*#__PURE__*/ P("<link rel=stylesheet href=/viewers/cep-solid/css/extra.css>"), ld = /*#__PURE__*/ P("<link rel=stylesheet href=/viewers/cep-solid/css/fonts.css>"), ud = /*#__PURE__*/ P("<link rel=stylesheet href=/viewers/cep-solid/css/mobile-modifiers.css>"), dd = /*#__PURE__*/ P("<link rel=stylesheet href=/viewers/cep-solid/css/theme-modifiers.css>");
-function fd(e) {
+var fd = /*#__PURE__*/ P("<link rel=icon href=/viewers/cep-js/assets/Logos/favicon-cep.ico>"), pd = /*#__PURE__*/ P("<link rel=stylesheet href=/viewers/cep-solid/css/themes.css>"), md = /*#__PURE__*/ P("<link rel=stylesheet href=/viewers/cep-solid/css/main.css>"), hd = /*#__PURE__*/ P("<link rel=stylesheet href=/viewers/cep-solid/css/extra.css>"), gd = /*#__PURE__*/ P("<link rel=stylesheet href=/viewers/cep-solid/css/fonts.css>"), _d = /*#__PURE__*/ P("<link rel=stylesheet href=/viewers/cep-solid/css/mobile-modifiers.css>"), vd = /*#__PURE__*/ P("<link rel=stylesheet href=/viewers/cep-solid/css/theme-modifiers.css>");
+function yd(e) {
 	return [
-		ad(),
-		od(),
-		sd(),
-		cd(),
-		ld(),
-		ud(),
-		dd(),
-		N(Gu),
-		N(() => N(() => e.type === "search")() ? Ua() : N(() => e.type === "stats")() ? Xl() : N(() => e.type === "settings")() ? Yl() : N(() => e.type === "userpage")() ? tl(e.user) : Al(e)),
-		N(Ju),
-		N(zu)
+		fd(),
+		pd(),
+		md(),
+		hd(),
+		gd(),
+		_d(),
+		vd(),
+		N(Zu),
+		N(() => N(() => e.type === "search")() ? Ya() : N(() => e.type === "stats")() ? nu() : N(() => e.type === "settings")() ? tu() : N(() => e.type === "userpage")() ? sl(e.user) : Il(e)),
+		N(ed),
+		N(Gu)
 	];
 }
 //#endregion
 //#region index.jsx
-var pd = /^[a-z0-9]{8,32}$/;
-function md(e) {
+var bd = /^[a-z0-9]{8,32}$/;
+function xd(e) {
 	fetch(`/track?p=${encodeURIComponent(e)}`).catch(() => {});
 }
-async function hd(e, t) {
-	if (Jl(), e.get("page") === "search") {
-		We(() => fd({ type: "search" }), t), md("_search");
+async function Sd(e, t) {
+	if (eu(), e.get("page") === "search") {
+		We(() => yd({ type: "search" }), t), xd("_search");
 		return;
 	}
 	let n = e.get("user");
 	if (n) {
-		We(() => fd({
+		We(() => yd({
 			type: "userpage",
 			user: n
 		}), t);
 		return;
 	}
 	if (e.get("page") === "stats") {
-		We(() => fd({ type: "stats" }), t);
+		We(() => yd({ type: "stats" }), t);
 		return;
 	}
 	if (e.get("page") === "settings") {
-		We(() => fd({ type: "settings" }), t);
+		We(() => yd({ type: "settings" }), t);
 		return;
 	}
 	let r = (e.get("") || "").replace(/^\/+|\/+$/g, ""), i = await Wr(r);
-	We(() => fd(i), t);
+	We(() => yd(i), t);
 	let a = r === "" ? "_home" : r;
-	(a === "_home" || pd.test(a)) && md(a);
+	(a === "_home" || bd.test(a)) && xd(a);
 }
 //#endregion
-export { hd as render };
+export { Sd as render };

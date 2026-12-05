@@ -1,0 +1,1 @@
+Their walkaround at a birthday party a few months before closure.

@@ -23,7 +23,13 @@
       "desc": "First C-Stage to be removed. One of 3 in Illinois."
     }
   ],
-  "franchisees": [],
+  "franchisees": [
+    {
+      "n": "Family Pizza Centers, Inc.",
+      "s": "1984-00-00",
+      "e": "1990-12-00"
+    }
+  ],
   "attractions": [],
   "sqft": "",
   "latitudeLongitude": [

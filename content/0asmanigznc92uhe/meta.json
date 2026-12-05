@@ -1,10 +1,11 @@
 {
   "title": "Jungle Jim's RAE Sign (RAE Sign Retrofit)",
-  "startDate": "",
+  "startDate": "1995-09-00",
   "endDate": "",
   "pageThumbnailFile": "x1g1tgPXCfbFByOFOpn9.avif",
   "contributors": [
-    "CyberSnout"
+    "CyberSnout",
+    "TheEntireShrekScript"
   ],
   "citations": [
     "https://youtu.be/wXQxEUeOkok?t=445"
@@ -12,5 +13,9 @@
   "type": "Retrofits",
   "tags": [
     "Jungle Jim's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

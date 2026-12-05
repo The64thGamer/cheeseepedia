@@ -1,1 +1,1 @@
-alt=Stage Center Houston, TX (Antoine)
+Center Stage Houston, TX (Antoine)

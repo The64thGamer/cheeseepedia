@@ -986,6 +986,25 @@ export function renderStatsPage() {
           <Tabs
             tabs={[
               {
+                name: 'Site Details',
+                content: () => (
+                  <>
+                    <br/>
+                    Additional info of the site idk where else to put.
+                    <div class="SiteDetails">
+                      <div><strong>Total Homepage Views:</strong> {data().homeTotal.toLocaleString()}</div>
+                      <div><strong>Total Searches:</strong> {data().searchTotal.toLocaleString()}</div>
+                      <h3>Homepage Views by Month</h3>
+                      <ul>
+                        <For each={data().homeMonths}>
+                          {(h) => <li>{monthLabel(h)}: {h.count.toLocaleString()}</li>}
+                        </For>
+                      </ul>
+                    </div>
+                  </>
+                ),
+              },
+              {
                 name: `Citations (${data().links.length.toLocaleString()})`,
                 content: () => (
                   <>
@@ -1039,25 +1058,6 @@ export function renderStatsPage() {
                       </For>
                     </div>
                     </>
-                ),
-              },
-              {
-                name: 'Site Details',
-                content: () => (
-                  <>
-                    <br/>
-                    Additional info of the site idk where else to put.
-                    <div class="SiteDetails">
-                      <div><strong>Total Homepage Views:</strong> {data().homeTotal.toLocaleString()}</div>
-                      <div><strong>Total Searches:</strong> {data().searchTotal.toLocaleString()}</div>
-                      <h3>Homepage Views by Month</h3>
-                      <ul>
-                        <For each={data().homeMonths}>
-                          {(h) => <li>{monthLabel(h)}: {h.count.toLocaleString()}</li>}
-                        </For>
-                      </ul>
-                    </div>
-                  </>
                 ),
               },
             ]}
@@ -2298,6 +2298,7 @@ export function renderHeader() {
                 <span><strong>{count('articles')}</strong> articles</span>
                 <span><strong>{count('photos')}</strong> photos</span>
                 <span><strong>{count('videos')}</strong> videos</span>
+                <span><strong>{count('social')}</strong> posts</span>
                 <span><strong>{count('tags')}</strong> tags</span>
                 <span><strong>{count('articles')}</strong> articles</span>
               </div>
@@ -2450,13 +2451,17 @@ export function renderRandomCards() {
   );
 }
 
+const dateKey = (item) => (item?.s && !String(item.s).startsWith('0000') ? String(item.s) : '9999');
+
 function InfoboxList(props) {
+  const items = () => [...(props.items || [])].sort((a, b) => dateKey(a).localeCompare(dateKey(b)));
+
   return (
     <Show when={props.items?.length}>
       <div class="infobox-list">
         <strong>{props.title}:</strong>
         <ul>
-          <For each={props.items}>{props.children}</For>
+          <For each={items()}>{props.children}</For>
         </ul>
       </div>
     </Show>

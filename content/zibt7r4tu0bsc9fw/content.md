@@ -1,4 +1,4 @@
-***Maple Heights, CA (5376 Northfield Rd)*** was a [Pizza Time Theatre] that opened on October 28th, 1980, and closed in January 1986
+***Maple Heights, CA (5376 Northfield Rd)*** was a [Pizza Time Theatre] that opened on October 28th, 1980, and closed on January 5th, 1986
 
 ### History
 
@@ -21,9 +21,10 @@ APCOA, Inc. would later operate locations in Ohio, Texas, and Georgia. In late 1
 
 Maple Heights would replace Madame Oink with Harmony Howlette sometime in 1981. By 1983, the restaurant would likely have received Helen Henny as the permanent guest-star.
 
-In January 1986, the franchisee closed Maple Heights Pizza Time Theatre for unknown reasons, but possibly was underperforming. The assets were auctioned off on January 26th, 1986 at 10 A.M, by Rosan & Company, Inc [9][10].
+On January 5th, 1986, the franchisee closed
+the Maple Heights Pizza Time Theatre for unknown reasons, but possibly was underperforming. The assets were auctioned off on January 26th, 1986 at 10 A.M, by Rosan & Company, Inc [9][10].
 
 ##### Post-Closure
 
-In the late 1980s, the former building would become a Sherman-Williams Floor World paint store [11]. The building will remodel their exterior through the 1990s with dividing the space into other business, with the Southgate Cinema 5, which was right next to the former Pizza Time Theatre, would close in 1998, and would eventually be demolished in May of 2005 [12]. Currently, the former Pizza Time Theatre space is vacant, with the U.S. Bank closing in early 2020 in a small part of the former space.
 
+In the late 1980s, the former building would become a Sherman-Williams Floor World paint store [11]. The building will remodel their exterior through the 1990s with dividing the space into other business, with the Southgate Cinema 5, which was right next to the former Pizza Time Theatre, would close in 1998, and would eventually be demolished in May of 2005 [12]. Currently, the former Pizza Time Theatre space is vacant, with the U.S. Bank closing in early 2020 in a small part of the former space.

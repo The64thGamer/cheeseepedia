@@ -2,7 +2,7 @@
   "title": "Middleburg Heights, OH (6920 W 130th St)",
   "storeNumber": "",
   "startDate": "1981-06-03",
-  "endDate": "1986-09-00",
+  "endDate": "1986-09-15",
   "remodels": [
     {
       "n": "PTT Standard Layout",
@@ -13,7 +13,7 @@
     {
       "n": "Balcony Stage",
       "s": "1981-06-03",
-      "e": "1986-09-00"
+      "e": "1986-09-15"
     }
   ],
   "franchisees": [
@@ -25,7 +25,7 @@
     {
       "n": "Electronic Theatre Restaurants, Inc.",
       "s": "1981-12-00",
-      "e": "0000-00-00"
+      "e": "1986-09-15"
     }
   ],
   "attractions": [

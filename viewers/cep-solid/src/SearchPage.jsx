@@ -30,6 +30,16 @@ const TAG_MODES = [
   ['and', 'AND Search'],
 ];
 const TAG_MODE_KEYS = TAG_MODES.map(([key]) => key);
+const MEDIA = ['photos', 'videos'];
+const META = ['reviews', 'meta', 'transcriptions'];
+const SOCIAL_MEDIA = ['linkedin post', 'twitter post', 'steam comment'];
+const PAGE_FILTERS = [
+  ['all', 'All Pages', []],
+  ['no-social', 'No Social Media', SOCIAL_MEDIA],
+  ['wiki', 'Only Wiki Articles', [...SOCIAL_MEDIA, ...MEDIA, ...META]],
+];
+const PAGE_FILTER_KEYS = PAGE_FILTERS.map(([key]) => key);
+const HIDDEN_TYPES = Object.fromEntries(PAGE_FILTERS.map(([key, , types]) => [key, new Set(types)]));
 const DEFAULT_TYPE_COLOR = 'var(--primary)';
 const COLOR_GROUPS = {
   '#4a7bd1': [
@@ -92,7 +102,7 @@ const TYPE_COLORS = Object.fromEntries(
   Object.entries(COLOR_GROUPS).flatMap(([color, types]) => types.map((t) => [t, color]))
 );
 const typeColor = (type) => TYPE_COLORS[(type || '').toLowerCase()] || DEFAULT_TYPE_COLOR;
-const DATELESS = new Set(['photos', 'videos', 'reviews', 'user', 'steam comment', 'theories', 'meta', 'transcriptions']);
+const DATELESS = new Set([...MEDIA, ...META, 'user', 'steam comment', 'theories']);
 
 let TagMap = null;
 let searchDataPromise = null;
@@ -752,6 +762,7 @@ export function renderSearchPage() {
   const [sort, setSort] = createSignal(loadKey('sSort', 'relevancy', (v) => SORT_KEYS.includes(v)));
   const [view, setView] = createSignal(loadKey('sResultView', RESULT_VIEW_KEYS[0], (v) => RESULT_VIEW_KEYS.includes(v)));
   const [tagMode, setTagMode] = createSignal(loadKey('sTagMode', TAG_MODE_KEYS[0], (v) => TAG_MODE_KEYS.includes(v)));
+  const [pageFilter, setPageFilter] = createSignal(loadKey('sPageFilter', PAGE_FILTER_KEYS[0], (v) => PAGE_FILTER_KEYS.includes(v)));
   const [activeType, setActiveType] = createSignal('');
   const [quietType, setQuietType] = createSignal(null);
   const [page, setPage] = createSignal(0);
@@ -774,6 +785,7 @@ export function renderSearchPage() {
     if (!data() || base.loading) return byType;
     for (const e of base() || []) {
       const t = data().idType[e.id] || 'other';
+      if (HIDDEN_TYPES[pageFilter()].has(t)) continue;
       if (!byType.has(t)) byType.set(t, []);
       byType.get(t).push(e);
     }
@@ -807,6 +819,7 @@ const allList = createMemo(() => [...typeGroups()].flatMap(([, list]) => list));
   createEffect(() => saveKey('sSort', sort()));
   createEffect(() => saveKey('sResultView', view()));
   createEffect(() => saveKey('sTagMode', tagMode()));
+  createEffect(() => saveKey('sPageFilter', pageFilter()));
 
   const onPop = () => setCommitted(readSearchURL());
   window.addEventListener('popstate', onPop);
@@ -868,6 +881,18 @@ const allList = createMemo(() => [...typeGroups()].flatMap(([, list]) => list));
                   <For each={TAG_MODES}>
                     {([key, label]) => (
                       <option value={key} selected={tagMode() === key}>
+                        {label}
+                      </option>
+                    )}
+                  </For>
+                </select>
+              </label>
+              <label>
+                Show:{' '}
+                <select id="sPageFilter" onChange={(e) => setPageFilter(e.target.value)}>
+                  <For each={PAGE_FILTERS}>
+                    {([key, label]) => (
+                      <option value={key} selected={pageFilter() === key}>
                         {label}
                       </option>
                     )}

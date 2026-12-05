@@ -21,7 +21,13 @@
       "e": "1992-02-29"
     }
   ],
-  "franchisees": [],
+  "franchisees": [
+    {
+      "n": "Family Pizza Centers, Inc.",
+      "s": "1983-03-28",
+      "e": "1992-02-29"
+    }
+  ],
   "attractions": [],
   "sqft": "",
   "latitudeLongitude": [

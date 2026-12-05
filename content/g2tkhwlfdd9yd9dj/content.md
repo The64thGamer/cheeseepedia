@@ -1,7 +1,4 @@
-The ***PTT Training Center & Test Kitchen* was a set of programs starting in December of 1981 at the [San Jose (Tully), CA (2445 Fontaine Rd)] location, which ended sometime in 1984.[1]
-The *Training Center* would be the first place employees could have proper official training, as no training videos, documents, or programs were present at *Pizza Time Theatre* stores outside of store guidelines and what a store manager would be told when attending the PTT Management Training Program.
-The *Test Kitchen* would be the first food product research lab used by the company. It would be used for new products, evaluating old products, standardizing distribution for stores, and later bringing in franchisee input for regionalization of selected products.
-Both programs would work closely with each other due to their relating fields, allowing further assistance and demonstration.**
+The ***PTT Training Center & Test Kitchen ***was a set of programs starting in December of 1981 at the [San Jose (Tully), CA (2445 Fontaine Rd)] location, which ended sometime in 1984.[1]The ***Training Center ***would be the first place employees could have proper official training, as no training videos, documents, or programs were present at *Pizza Time Theatre* stores outside of store guidelines and what a store manager would be told when attending the PTT Management Training Program.The ***Test Kitchen ***would be the first food product research lab used by the company. It would be used for new products, evaluating old products, standardizing distribution for stores, and later bringing in franchisee input for regionalization of selected products.Both programs would work closely with each other due to their relating fields, allowing further assistance and demonstration.
 
 ## Layout
 
@@ -12,22 +9,22 @@ When entering the upper floor from the stairway (the elevator was used for freig
 
 Adorning the upper floor was a large amount of custom, hand painted Pizza Time Theatre signage, sent from a Wardrobe Department[3] of presumably the Pizza Time Theatre Milpitas, CA Cyberamic Manufacturing Center. It is unclear if this signage was sent during the store's opening, or if this later added to the training area. This includes:
 
-- Madame Oink, Jasper, & Pasqually eating at a table
-- Dolli Dimples putting on makeup
-- An Angry Chuck (Likely part of a bigger piece)
-- The King next to some sketches
-- Robots building Cyberamic Chuck E.'s
-- The Warblettes pushing a button on a machine (Likely part of a bigger piece)
-- Mr. Munch opening a cabinet full of birds
-- Chuck E. posing with various animated mice, including Mickey Mouse
+* Madame Oink, Jasper, & Pasqually eating at a table
+* Dolli Dimples putting on makeup
+* An Angry Chuck (Likely part of a bigger piece)
+* The King next to some sketches
+* Robots building Cyberamic Chuck E.'s
+* The Warblettes pushing a button on a machine (Likely part of a bigger piece)
+* Mr. Munch opening a cabinet full of birds
+* Chuck E. posing with various animated mice, including Mickey Mouse
 
 ## Training Center Material
 
 Only three training tapes are known to have been made for training, though likely more were made.
 
-- [Pizza Time Theatre Cashiering]
-- Pizza Time Theatre 'Pizza Cook'
-- [Pizza Time Theatre Gamesroom]
+* [Pizza Time Theatre Cashiering]
+* Pizza Time Theatre 'Pizza Cook'
+* [Pizza Time Theatre Gamesroom]
 
 Any other training material, such as documents and other supplementary material for the classrooms, have not surfaced at all.
 
@@ -37,12 +34,12 @@ The Test Kitchen would be the starting ground for the standardization of previou
 
 ### Ingredient & Preparation Changes
 
-By June of 1982, a variety of ingredients for existing products would be reevaluated and changed up. These would be listed as meats, salad bar condiments, salad dressings, sandwich breads, dough mixes, tomato products, and pizza spiceshttps://www.showbizpizza.com/info/documents/ptt/ptt_pizzatimes2-2.pdf. Changes to the preparation methods for previous products are also listed, though it is unclear what exactly what changed in the standardization process.
+By June of 1982, a variety of ingredients for existing products would be reevaluated and changed up. These would be listed as meats, salad bar condiments, salad dressings, sandwich breads, dough mixes, tomato products, and pizza spices.[6] Changes to the preparation methods for previous products are also listed, though it is unclear what exactly what changed in the standardization process.
 
 ### Salad Bar Program
 
 Starting in June of 1982, a new Salad Bar (PTT Menu Item)|Salad Bar program, complete with an PTT Salad Bar Manual (1982)|eighty-page manual, would be tested in the North Bay district after development in the Test Kitchen. This would be done to maximize consistency and presentation of the salad bar. The new bar would include 25-40 ingredients depending on the store size, alongside new small wares and bowls. The manual detailed layouts, ingredients, small wares, and other preparation with step by step instructions and pictures. The new program also emphasized awareness on purchasing and preparing fresh produce.
-During its extensive testing, increases in salad sales and reductions in costs were noted. A new character would be introduced to promote the salad bar program as it made its way to all stores, being Roy L. Rabbit. This rollout to all stores would be planned to start in January of 1983, but was delayed to February, and wrapped up by the summer.https://www.showbizpizza.com/info/documents/ptt/ptt_pizzatimes2-2.pdf[4]
+During its extensive testing, increases in salad sales and reductions in costs were noted. A new character would be introduced to promote the salad bar program as it made its way to all stores, being Roy L. Rabbit. This rollout to all stores would be planned to start in January of 1983, but was delayed to February, and wrapped up by the summer.[4]
 
 ### CEC Birthday Cake
 
@@ -73,10 +70,10 @@ Referenced as early as June 1982, a 'proprietary dessert concept' would be in th
 Most of the staff and staffing positions for the programs are undocumented. The Training Center likely had an entire team of instructors, though they may have been part-time positions for current staff at the San Jose when training was needed.
 The Test Kitchen Staff had the Product Research & Development team, with the only named employee being *Jeanie Sorensen* as the team's manager, presumably hired during its opening. The Test Kitchen staff worked closely with the Food Standards Department of Pizza Time Theatre, where several staff members have been named.[2]
 
-- Linda Sako, Director of Food Standards, and writer for the Test Kitchen's work in *The Pizza Times* newsletter.[2]
-- Jan McGalliard, Food Purchasing Coordinator, hired in 1982[2]
-- Alyce Birdsall, Associate Buyer, hired in 1982.[2]
-- Susan Bridwell, Food Standards Secretary, hired in 1981.[2]
+* Linda Sako, Director of Food Standards, and writer for the Test Kitchen's work in *The Pizza Times* newsletter.[2]
+* Jan McGalliard, Food Purchasing Coordinator, hired in 1982[2]
+* Alyce Birdsall, Associate Buyer, hired in 1982.[2]
+* Susan Bridwell, Food Standards Secretary, hired in 1981.[2]
 
 ## Closing
 

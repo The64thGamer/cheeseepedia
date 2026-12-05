@@ -1,18 +1,18 @@
 {
   "title": "Chico, CA (966 East Ave)",
   "storeNumber": "",
-  "startDate": "1982-07-00",
+  "startDate": "1982-07-31",
   "endDate": "2011-01-11",
   "remodels": [
     {
       "n": "PTT Standard Layout",
-      "s": "1982-07-00"
+      "s": "1982-07-31"
     }
   ],
   "stages": [
     {
       "n": "Balcony Stage",
-      "s": "1982-07-00",
+      "s": "1982-07-31",
       "e": "1988-00-00"
     },
     {
@@ -52,7 +52,9 @@
     "-121.8430586"
   ],
   "citations": [],
-  "contributors": [],
+  "contributors": [
+    "Getretrofit"
+  ],
   "downloadLinks": [],
   "pageThumbnailFile": "kaY8UrgSIgTiG23eJCud.avif",
   "type": "Locations",
