@@ -16,7 +16,13 @@
       "e": "1984-00-00"
     }
   ],
-  "franchisees": [],
+  "franchisees": [
+    {
+      "n": "Pizza Theatres Management, Inc.",
+      "s": "1981-11-26",
+      "e": "1983-07-00"
+    }
+  ],
   "attractions": [],
   "sqft": "",
   "latitudeLongitude": [

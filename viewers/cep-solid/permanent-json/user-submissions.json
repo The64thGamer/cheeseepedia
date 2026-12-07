@@ -1,679 +1,5 @@
 [
   {
-    "username": "bluefaceproductions",
-    "title": "ctqx0ltotlaor5mc",
-    "submittedAt": "2026-11-25T16:21:41Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "bluefaceproductions",
-    "title": "Captain Andy's Rivertowne",
-    "submittedAt": "2026-11-25T16:21:41Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 12,
-        "del": 1
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 3,
-        "del": 2
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "rd5us6q0487znmx1",
-    "submittedAt": "2026-11-25T20:23:52Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "8tbw1quzf927edd5",
-    "submittedAt": "2026-11-25T20:23:58Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "92iebjwzno71hukf",
-    "submittedAt": "2026-11-25T20:41:40Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "w9e2w964pu172j1v",
-    "submittedAt": "2026-11-25T20:41:46Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "y4hhm24jfmwk42qw",
-    "submittedAt": "2026-11-25T20:46:45Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "kqyovra8f6w0q7jl.avif",
-    "submittedAt": "2026-11-25T20:53:10Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "kqyovra8f6w0q7jl.avif",
-    "submittedAt": "2026-11-25T20:53:10Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "ltwez32yeil59dg2.avif",
-    "submittedAt": "2026-11-25T21:14:07Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 9,
-        "del": 2
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "ltwez32yeil59dg2.avif",
-    "submittedAt": "2026-11-25T21:14:07Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "7iqycbu89xaii8b7.avif",
-    "submittedAt": "2026-11-25T21:14:32Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 9,
-        "del": 2
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "7iqycbu89xaii8b7.avif",
-    "submittedAt": "2026-11-25T21:14:32Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "TheEntireShrekScript",
-    "title": "Houston, TX (6760 Antoine Dr)",
-    "submittedAt": "2026-11-25T21:20:07Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 2,
-        "del": 2
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "p23e3ojwrnrln8ny",
-    "submittedAt": "2026-11-25T22:13:45Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "gfzb2fwewaay90pd",
-    "submittedAt": "2026-11-25T22:13:54Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "ck0k6mxsq7ncezg6",
-    "submittedAt": "2026-11-25T22:14:01Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "13a8xotsyib1p96y",
-    "submittedAt": "2026-11-25T22:14:07Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "kk4wcv2kdf697k6r",
-    "submittedAt": "2026-11-25T22:14:14Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "jjtdb8frlgdrn91j",
-    "submittedAt": "2026-11-25T22:14:31Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "6av7xpwxf8osw8of",
-    "submittedAt": "2026-11-25T22:14:39Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "014jbea92omgj84q",
-    "submittedAt": "2026-11-25T22:14:49Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "r8fjctvu1ev9r19c",
-    "submittedAt": "2026-11-25T22:15:11Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Westland_1982.avif",
-    "submittedAt": "2026-11-26T01:58:47Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 10,
-        "del": 3
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Westland_1982.avif",
-    "submittedAt": "2026-11-26T01:58:47Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Showbiz Pizza Place Free Rides And Games Commercial 1984 St Paul Locations",
-    "submittedAt": "2026-11-26T03:09:27Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 35,
-        "del": 0
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Showbiz Pizza commercial from the mid-80s",
-    "submittedAt": "2026-11-26T03:13:35Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 33,
-        "del": 0
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Showbiz Pizza Place With Dick Van Patten (Commercial, 1983)",
-    "submittedAt": "2026-11-26T03:18:54Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 36,
-        "del": 0
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Showbiz Pizza Place Commercial - 5/26/1983",
-    "submittedAt": "2026-11-26T03:20:28Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 32,
-        "del": 0
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Showbiz Pizza Place (1983)",
-    "submittedAt": "2026-11-26T03:22:07Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 33,
-        "del": 0
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "1985 SHOWBIZ PIZZA COMMERCIAL LARRY FUNKSTER JONES*",
-    "submittedAt": "2026-11-26T03:24:11Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 32,
-        "del": 0
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "1984 Showbiz Pizza Place TV Commercial Phoenix, AZ",
-    "submittedAt": "2026-11-26T03:25:13Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 33,
-        "del": 0
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "1984 Showbiz Pizza Place Commercial",
-    "submittedAt": "2026-11-26T03:26:37Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 33,
-        "del": 0
-      }
-    ]
-  },
-  {
     "username": "Getretrofit",
     "title": "CEC on Showbiz Pizza on Promo on (1988)",
     "submittedAt": "2026-11-26T03:28:27Z",
@@ -3662,6 +2988,534 @@
       {
         "name": "photo.avif",
         "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "Bailey's Crossroads, VA (3516 S Jefferson St)",
+    "submittedAt": "2026-12-05T21:05:55Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "Tempe, AZ (1000 E Broadway Rd)",
+    "submittedAt": "2026-12-05T21:29:18Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 7,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "El Paso, TX (9348 Dyer St)",
+    "submittedAt": "2026-12-05T21:31:26Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 7,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "El Paso, TX (1166 N Yarbrough Dr)",
+    "submittedAt": "2026-12-05T21:32:54Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 7,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "Tucson, AZ (5534 E 22nd St)",
+    "submittedAt": "2026-12-05T21:33:41Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 2,
+        "del": 2
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "b20t03zjduabj63o",
+    "submittedAt": "2026-12-05T23:14:49Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "CECmodesto81",
+    "title": "Clawson / Troy, MI (1241 E 14 Mile Rd)",
+    "submittedAt": "2026-12-05T23:31:54Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 4,
+        "del": 3
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "s1l6z92ggbb.avif",
+    "submittedAt": "2026-12-05T23:52:57Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "s1l6z92ggbb.avif",
+    "submittedAt": "2026-12-05T23:52:57Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "nJLmVHphWCtFmv_3uNgY.avif",
+    "submittedAt": "2026-12-05T23:56:36Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 8,
+        "del": 1
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "nJLmVHphWCtFmv_3uNgY.avif",
+    "submittedAt": "2026-12-05T23:56:36Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "osw1yqFMSXGJAKfjRxxD.avif",
+    "submittedAt": "2026-12-05T23:57:38Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "emptied",
+        "add": 0,
+        "del": 1
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 10,
+        "del": 2
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "osw1yqFMSXGJAKfjRxxD.avif",
+    "submittedAt": "2026-12-05T23:57:38Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "ih4j2dgqhc5xuh6a",
+    "submittedAt": "2026-12-06T00:01:15Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 3,
+        "del": 2
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "ecq80u4sbo2i4b8w",
+    "submittedAt": "2026-12-06T00:13:02Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 2,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "65fwul34qkqd3ny8",
+    "submittedAt": "2026-12-06T00:14:37Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 3,
+        "del": 2
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "65fwul34qkqd3ny8",
+    "submittedAt": "2026-12-06T00:14:37Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Cecstafford",
+    "title": "zxu3n0krp7lpye44",
+    "submittedAt": "2026-12-06T02:46:41Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Cecstafford",
+    "title": "zxu3n0krp7lpye44",
+    "submittedAt": "2026-12-06T02:46:41Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Cecstafford",
+    "title": "zxu3n0krp7lpye44",
+    "submittedAt": "2026-12-06T02:46:41Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Cecstafford",
+    "title": "zxu3n0krp7lpye44",
+    "submittedAt": "2026-12-06T02:46:41Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Cecstafford",
+    "title": "Kate-Lynn 2nd Birthday 1995",
+    "submittedAt": "2026-12-06T02:48:13Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "Cecstafford",
+    "title": "Kate-Lynn 2nd Birthday 1995",
+    "submittedAt": "2026-12-06T02:49:44Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "Cecstafford",
+    "title": "Kate-Lynn 2nd Birthday 1995",
+    "submittedAt": "2026-12-06T02:49:46Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "Cecstafford",
+    "title": "Kate-Lynn 2nd Birthday 1995",
+    "submittedAt": "2026-12-06T02:49:47Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "Tampa, FL (2363 E. Fowler Ave)",
+    "submittedAt": "2026-12-06T08:07:34Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 20,
+        "del": 4
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 10,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "TheEntireShrekScript",
+    "title": "s5zpyl4ze4pgodvo",
+    "submittedAt": "2026-12-06T15:20:47Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 3,
+        "del": 1
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "TheEntireShrekScript",
+    "title": "s5zpyl4ze4pgodvo",
+    "submittedAt": "2026-12-06T15:20:47Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "Jacksonville, FL (5721 Beach Blvd)",
+    "submittedAt": "2026-12-06T20:48:08Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 3,
+        "del": 3
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "Westminster, CO (7121 N. Sheridan Blvd)",
+    "submittedAt": "2026-12-06T23:30:59Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 8,
+        "del": 9
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 8,
+        "del": 6
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "An Intro to the Chuck E. Cheese Fandom!!",
+    "submittedAt": "2026-12-07T02:43:40Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Holiday20123stg.avif",
+    "submittedAt": "2026-12-07T02:44:27Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 12,
+        "del": 3
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Holiday20123stg.avif",
+    "submittedAt": "2026-12-07T02:44:27Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
       }
     ]
   }

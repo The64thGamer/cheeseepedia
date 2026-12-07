@@ -16,7 +16,13 @@
       "e": "1984-12-24"
     }
   ],
-  "franchisees": [],
+  "franchisees": [
+    {
+      "n": "Prime Time Ventures, Inc.",
+      "s": "1981-06-00",
+      "e": "0000-00-00"
+    }
+  ],
   "attractions": [],
   "sqft": "",
   "latitudeLongitude": [

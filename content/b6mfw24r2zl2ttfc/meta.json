@@ -1,7 +1,16 @@
 {
   "title": "Holiday20123stg.avif",
   "type": "Photos",
-  "tags": [],
-  "startDate": "",
-  "citations": []
+  "tags": [
+    "Happy Holidays 2012 (Studio C)"
+  ],
+  "startDate": "0000-00-00",
+  "citations": [],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "sudo-trans-pony"
+  ]
 }
