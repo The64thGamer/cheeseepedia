@@ -1,20 +1,20 @@
 ## **History**
 
-Ralph Kennard, Former ShowBiz's Vice President of Operations and who [Rolfe Dewolf] was named after, was largely driven by his frustration with the quality and reliability of ShowBiz's animatronics and desired to build a more upscale version of the concept. [9][10] So with the help of Edward and Andrew Whelan (father and son), he formed Animated Playhouses Corporations, based in Maryland.
+Ralph Kennard, Former ShowBiz's Vice President of Operations and who [Rolfe Dewolfe] was named after, was largely driven by his frustration with the quality and reliability of ShowBiz's animatronics and desired to build a more upscale version of the concept. [9][10] So with the help of Edward and Andrew Whelan (father and son), he formed Animated Playhouses Corporations (APC), based in Maryland.
 
-To stand out from cheaper competition, APC, through Applied Entertainment Systems/Sequoia Creative, partnered with former Disney Imagineers Bob Gurr, Dave Schweninger, and Thomas James Reidenbach in 1981 to design Captain Andy's River-Towne.
+To stand out from cheaper competition, through Applied Entertainment Systems/Sequoia Creative, APC partnered with former Disney Imagineers Bob Gurr, Dave Schweninger, and Thomas James Reidenbach in 1981 to design Captain Andy's River-Towne.
 
-The first restaurants would open on April 13, 1982 in Baltimore, MD. They'd open up more restaurants between 1982 - 1984.
+The first restaurant would open on April 13, 1982 in Baltimore, MD. They'd open up more restaurants between 1982-1984.
 
-The elaborate animatronics and large restaurants were far more expensive to build and maintain than standard pizza-arcade chains. And with the Video Game Crash and family entertainment center oversaturation, APC practically bled money. In November 1984, APC would file for Chapter 11 Bankruptcy. Every location would close and be liquidated. 
+The elaborate animatronics and large restaurants were far more expensive to build and maintain than standard pizza-arcade chains. And with the Video Game Crash and family entertainment center oversaturation, APC practically bled money. In November 1984, APC would file for Chapter 11 Bankruptcy. Every location would close and be liquidated.
 
-Sequoia was left with multiple shows after APC went under. A couple years later a guy named Hugh Ehrlich, former employee of Sequoia, called them up and asked if he could buy a Andy's show. Sequoia gave him three! He opened RiverTowne Steak Company, where he put some of the characters on display. The Restaurant would appear on the Antelope Valley Restaurant Directory in 1994.
+Sequoia was left with multiple shows after APC went under. A couple years later a guy named Hugh Ehrlich, former employee of Sequoia, called them up and asked if he could buy a Andy's show. Sequoia gave him three! He opened RiverTowne Steak Company, where he put some of the characters on display. The Restaurant would appear on the Antelope Valley Restaurant Directory in 1994. Eventually Hugh would sell of the characters individually or together. In the spring of 2010, Hugh brought a Clarabelle and Sparky on Season two, Episode 31 of Pawn Stars. They didn't actually end up buying it from Hugh. [12] But in early 2023, Hugh sold off his last character, who was Jubilation, to George Flanagan (Known as either Cartoon Cahoots or formerly Briar Patch Productions).
 
 ## **Characters**
 
 ### **Captain Andy**
 
-Captain Andy was the Volunteer Fireman Chief, the leader of the show, and is who the show is named after. He was a schnauzer who wore a blue suit with a red and white undershirt and tie and a tall Breton hat, and played the banjo. He was voiced by Michael McGinnis, a singer-songwriter, musician, actor, and storyteller, and named after Andrew J. Whalen. [7] [8]
+[Captain Andy] was the Volunteer Fireman Chief, the leader of the show, and is who the show is named after. He was a schnauzer who wore a blue suit with a red and white undershirt and tie and a tall Breton hat, and played the banjo. He was voiced by Michael McGinnis, a singer-songwriter, musician, actor, and storyteller, and named after Andrew J. Whalen. [7] [8]
 
 ### **Matthew**
 
@@ -34,25 +34,25 @@ Gus Gus was a mute piano-playing dog who was mostly a background character yet w
 
 Goober, (Gus Gus), Happy, and Homer made up the volunteer fireman band.
 
-Happy was a fiddle-playing dog who had a high voice. Note that he was a favorite of the kids and based on Andrew Whalen's brother, who was nicknamed Happy. [8]
+Happy was a fiddle-playing dog who had a high voice. Note that he was a favorite of the kids and based on Andrew Whalen's brother, who was nicknamed Uncle Happy. [8]
 
 Homer was a dopey guitar-playing dog who had a low voice. He would always mess up the lyrics, and Happy and Goober would always correct him.
 
 Goober was a Gutbucket-playing dog who had a "going through puberty"-sounding voice.
 
-Both Goober and Homer were kind of carry-overs from some of Tom Reidenbach's work with Silver Dollar City. The band of beagles would come out of a big red firehouse that had a sliding door. [8]
+Both Goober and Homer were kind of carry-overs from some of Tom Reidenbach's work with Silver Dollar City. [8] The band of beagles would come out of a big red firehouse that had a sliding door.
 
 ### **Dixie, Daisy, and Delilah**
 
-Dixie, Daisy, and Delilah were three young cats who would appear on the top floor of the yellow building on the right side of the stage
+Dixie, Daisy, and Delilah were three young cats who would appear on the top floor of the yellow building on the right side of the stage.
 
 Dixie was a white cat on the right, she wore a orange/red dress and a yellow hat.
 
-Daisy was a white cat in the middle, She wore a red dress and bow
+Daisy was a white cat in the middle, she wore a red dress and bow.
 
-Delilah was a grey cat on the left, She wore a blue dress and hat
+Delilah was a grey cat on the left, she wore a blue dress and hat.
 
-They were based on Tom Reidenbach's Cats [8]
+They were based on Tom Reidenbach's Cats. [8]
 
 ### **Honeysuckle Ambrosia Hippoto-Mae**
 
@@ -62,7 +62,7 @@ Honeysuckle was a pink hippo that would come out of the bottom of the yellow bui
 
 Jubilation T. Bullfrog was the lazy mayor of River-Towne. He could be seen sleeping and fishing off of a dock.
 
-### **Mrs Bullfrog**
+### **Mrs. Bullfrog**
 
 Mrs. Bullfrog is the mayors wife. She would pop out of a window shutter at the top of a house, known as the Frog House.
 
@@ -73,7 +73,7 @@ Mrs. Bullfrog is the mayors wife. She would pop out of a window shutter at the t
 * 7934 Belair Rd, Putty Hill Plaza, Baltimore, MD (April 13, 1982 - 1984/1989?)
 * Behind the Wheaton Plaza Mall, Wheaton, MD (November 15, 1982 - July 1984) [3]
 * 5201 Clark Ave, Lakewood, CA (September 14, 1983 - 1985/1986)
-* 6061 W. Sunset Blvd, Sunrise, Fort Lauderdale, FL (October 14, 1983 - November 1984)
+* 6101 W. Sunrise Blvd, Sunrise, Fort Lauderdale, FL (October 14, 1983 - November 1984)
 * 13457 Telegraph Rd, Santa Fe Springs, CA (October 17, 1983 - 1987)
 * 2275 Ellsworth Rd, Roundtree Shopping Plaza, Ypsilanti, MI (October 27, 1983 - August 24, 1984) {Show Relocated to Boblo Island}
 * 22001 Hawthorne Blvd, Torrance, CA (1984 - 198?)

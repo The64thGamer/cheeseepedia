@@ -1,0 +1,1 @@
+Prime Time Ventures, Inc. sold the Fresno and Bakersfield PTT's to Corporate.

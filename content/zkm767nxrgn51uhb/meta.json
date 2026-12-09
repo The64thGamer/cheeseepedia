@@ -9,7 +9,7 @@
   "tags": [
     "Fresno, CA (5384 N Blackstone Ave)"
   ],
-  "startDate": "0000-00-00",
+  "startDate": "1980-08-21",
   "endDate": "0000-00-00",
   "recommend": false,
   "latitudeLongitude": [
@@ -24,6 +24,7 @@
   "attractions": [],
   "showtapeFormats": [],
   "contributors": [
-    "sudo-trans-pony"
+    "sudo-trans-pony",
+    "Getretrofit"
   ]
 }

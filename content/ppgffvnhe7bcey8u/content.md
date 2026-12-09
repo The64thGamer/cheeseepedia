@@ -1,0 +1,1 @@
+Upland PTT exterior found in a 83' yearbook from Rancho Cucamonga

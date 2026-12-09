@@ -1,0 +1,1 @@
+Fresno June 15th, opening delayed.

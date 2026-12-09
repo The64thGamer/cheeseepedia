@@ -9,7 +9,7 @@
   "tags": [
     "Tucson, AZ (5534 E 22nd St)"
   ],
-  "startDate": "0000-00-00",
+  "startDate": "1980-05-07",
   "endDate": "0000-00-00",
   "recommend": false,
   "latitudeLongitude": [
@@ -24,6 +24,7 @@
   "attractions": [],
   "showtapeFormats": [],
   "contributors": [
-    "sudo-trans-pony"
+    "sudo-trans-pony",
+    "Getretrofit"
   ]
 }

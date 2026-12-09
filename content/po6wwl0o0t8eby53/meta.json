@@ -1,18 +1,18 @@
 {
   "title": "Tyler, TX (4023 S Broadway Ave)",
   "storeNumber": "",
-  "startDate": "1982-11-00",
+  "startDate": "1982-12-00",
   "endDate": "1984-00-00",
   "remodels": [
     {
       "n": "PTT Standard Layout",
-      "s": "1982-11-00"
+      "s": "1982-12-00"
     }
   ],
   "stages": [
     {
       "n": "Balcony Stage",
-      "s": "1982-11-00",
+      "s": "1982-12-00",
       "e": "1984-00-00"
     }
   ],
