@@ -59,6 +59,12 @@
       "desc": "Unknown where the bot went after the fire."
     },
     {
+      "n": "Dook Larue (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-82 2-23"
+    },
+    {
       "n": "Fatz Geronimo (Animatronic)",
       "s": "0000-00-00",
       "e": "0000-00-00",
@@ -106,6 +112,18 @@
       "e": "0000-00-00",
       "l": "10-82 10-23",
       "desc": "Unknown, possibly not sent to Mishawaka"
+    },
+    {
+      "n": "Choo Choo (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-82 8-23"
+    },
+    {
+      "n": "Sun (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-82 10-23"
     },
     {
       "n": "Moon (Animatronic)",

@@ -36,7 +36,7 @@
 .roller-track {
   display: flex;
   flex-direction: column;
-  animation: rollLines 9s cubic-bezier(0.77, 0, 0.175, 1) infinite;
+  animation: rollLines 11.25s cubic-bezier(0.77, 0, 0.175, 1) infinite;
 }
 
 .roller-track span {
@@ -47,20 +47,23 @@
 }
 
 @keyframes rollLines {
-  0%, 20% {
+  0%, 16% {
     transform: translateY(0);
   }
-  25%, 45% {
+  20%, 36% {
     transform: translateY(-1.5em);
   }
-  50%, 70% {
+  40%, 56% {
     transform: translateY(-3em);
   }
-  75%, 95% {
+  60%, 76% {
     transform: translateY(-4.5em);
   }
-  100% {
+  80%, 96% {
     transform: translateY(-6em);
+  }
+  100% {
+    transform: translateY(-7.5em);
   }
 }
 

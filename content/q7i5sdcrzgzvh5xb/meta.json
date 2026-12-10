@@ -1,7 +1,18 @@
 {
   "title": "q7i5sdcrzgzvh5xb.avif",
   "type": "Photos",
-  "tags": ["Winter Park, FL (1997 Aloma Ave)"],
+  "tags": [
+    "Winter Park, FL (1999 Aloma Ave)"
+  ],
   "startDate": "0000-00-00",
-  "citations": ["https://archive.org/search?query=creator%3A%22PTT1977%22"]
+  "citations": [
+    "https://archive.org/search?query=creator%3A%22PTT1977%22"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Getretrofit"
+  ]
 }

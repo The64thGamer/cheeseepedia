@@ -10,22 +10,27 @@
     },
     {
       "n": "Concept Unification",
+      "s": "1992-00-00"
+    },
+    {
+      "n": "SPT 1980's Remodel Program",
       "s": "0000-00-00"
     },
     {
-      "n": "SPP Standard Layout",
+      "n": "SPT 1990's Remodel Program",
       "s": "0000-00-00"
     }
   ],
   "stages": [
     {
       "n": "Classic Stage",
-      "s": "1981-00-00",
-      "e": "0000-00-00"
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "desc": "Replaced Antioch's Wolf Pack 5 show."
     },
     {
       "n": "Concept Unification Stage (3-Stage)",
-      "s": "0000-00-00",
+      "s": "1992-00-00",
       "e": "2007-00-00",
       "desc": "One of 5 3-Stages in Missouri to undergo Concept Unification. Was in Good Condition. Chuck had Tuxedo."
     }
@@ -46,6 +51,68 @@
   "tags": [
     "ShowBiz Pizza Place"
   ],
+  "animatronics": [
+    {
+      "n": "Rolfe Dewolfe & Earl Schmerle (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-80 1-1"
+    },
+    {
+      "n": "Dook Larue (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-80 2-1"
+    },
+    {
+      "n": "Fatz Geronimo (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-80 3-1"
+    },
+    {
+      "n": "Beach Bear (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-80 4-1"
+    },
+    {
+      "n": "Mitzi Mozzarella (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-80 5-1"
+    },
+    {
+      "n": "Billy Bob (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-80 6-1"
+    },
+    {
+      "n": "Looney Bird (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-80 7-1"
+    },
+    {
+      "n": "Choo Choo (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-80 8-1"
+    },
+    {
+      "n": "Sun (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-80 10-1"
+    },
+    {
+      "n": "Moon (Animatronic)",
+      "s": "0000-00-00",
+      "e": "0000-00-00",
+      "l": "10-80 11-1"
+    }
+  ],
   "citations": [
     "https://www.newspapers.com/article/the-kansas-city-star/60161601/",
     "https://www.newspapers.com/article/the-kansas-city-star-northland-shopping/192739655/",
@@ -56,7 +123,15 @@
     "https://www.newspapers.com/article/the-kansas-city-star-last-mention-of-ant/192749376/",
     "https://www.newspapers.com/article/the-kansas-city-star-the-showbiz-pizza-p/163148728/",
     "https://www.newspapers.com/article/the-kansas-city-star-kansas-city-star-co/192752350/",
-    "https://mall-hall-of-fame.blogspot.com/2010/03/kansas-based-showbiz-pizza-place-opened.html (Concept Unification Date)",
-    "https://www.newspapers.com/article/the-kansas-city-star/190542547/"
+    "https://mall-hall-of-fame.blogspot.com/2010/03/kansas-based-showbiz-pizza-place-opened.html",
+    "https://www.newspapers.com/article/the-kansas-city-star/190542547/",
+    "https://www.newspapers.com/article/the-kansas-city-star-kansas-city-missour/211896870/",
+    "https://showbizpizza.com/photos/cec/mo_antioch/index.html",
+    "https://www.youtube.com/watch?v=12Xj8huC7BA",
+    "https://www.youtube.com/watch?v=a3RbvsrLy2U",
+    "https://www.showbizpizza.com/info/promo/spp/spp_80franchise-wp5.pdf",
+    "https://www.showbizpizza.com/info/promo/spp/spp_wp5card.pdf",
+    "https://www.showbizpizza.com/info/promo/spp/spp_80flyer.pdf",
+    "https://www.youtube.com/watch?v=h2ZD9SzXyXw"
   ]
 }

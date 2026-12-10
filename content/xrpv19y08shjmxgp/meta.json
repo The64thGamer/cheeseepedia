@@ -25,7 +25,8 @@
   ],
   "citations": [
     "https://records.lodi.gov/WebLink/DocView.aspx?id=7008&dbid=0&repo=CITY-RECORDS",
-    "https://records.lodi.gov/WebLink/DocView.aspx?id=2707&page=1&dbid=0&cr=1"
+    "https://records.lodi.gov/WebLink/DocView.aspx?id=2707&page=1&dbid=0&cr=1",
+    "https://m.facebook.com/groups/lodihistory411/permalink/1742657550907722/?comment_id=1748195303687280&reply_comment_id=1748333487006795"
   ],
   "contributors": [
     "CECmodesto81"
@@ -36,5 +37,49 @@
   "tags": [
     "Pizza Time Theatre",
     "Balcony Stage"
+  ],
+  "animatronics": [
+    {
+      "n": "Mr. Munch (Cyberamic)",
+      "desc": "",
+      "l": "",
+      "s": "1982-09-26",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Jasper T. Jowls (Cyberamic) (Banjoe)",
+      "desc": "Last seen in 2009",
+      "l": "",
+      "s": "1982-09-26",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Chuck E. Cheese (Cyberamic)",
+      "desc": "",
+      "l": "",
+      "s": "1982-09-26",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Guest Star / Helen Henny (Cyberamic)",
+      "desc": "",
+      "l": "",
+      "s": "1982-09-26",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Pasqually (Cyberamic)",
+      "desc": "",
+      "l": "",
+      "s": "1982-09-26",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Warblettes (Cyberamic)",
+      "desc": "Last seen in 2009",
+      "l": "",
+      "s": "1982-09-26",
+      "e": "0000-00-00"
+    }
   ]
 }

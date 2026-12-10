@@ -1,7 +1,18 @@
 {
   "title": "kcd175yi4v504pag.avif",
   "type": "Photos",
-  "tags": ["Winter Park, FL (1997 Aloma Ave)"],
-  "startDate": "0000-00-00",
-  "citations": ["https://archive.org/search?query=creator%3A%22PTT1977%22"]
+  "tags": [
+    "Winter Park, FL (1999 Aloma Ave)"
+  ],
+  "startDate": "1981-01-26",
+  "citations": [
+    "https://archive.org/search?query=creator%3A%22PTT1977%22"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Getretrofit"
+  ]
 }

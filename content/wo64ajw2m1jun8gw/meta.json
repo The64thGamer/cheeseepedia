@@ -4,7 +4,7 @@
   "tags": [
     ""
   ],
-  "startDate": "",
+  "startDate": "1980-03-00",
   "endDate": "",
   "contributors": [
     "sudo-trans-pony",
@@ -13,5 +13,9 @@
     "ShowBizMidwest"
   ],
   "citations": [],
-  "pageThumbnailFile": "kQv4BXhXNzHV_9PaVsH8.avif"
+  "pageThumbnailFile": "kQv4BXhXNzHV_9PaVsH8.avif",
+  "latitudeLongitude": [
+    "",
+    ""
+  ]
 }

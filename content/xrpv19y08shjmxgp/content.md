@@ -6,4 +6,4 @@ Lodi opened up on September 26, 1982 as the first store to have this smaller lay
 
 ## Post-Closure
 
-The layout would remain unchanged when Straw Hat Pizza moved into the space and converted it into one of their stores.[1] The Pizza Time Theatre bots would also supposedly be kept around until their closure around the mid-late 90s for unknown reasons. After they closed, Mountain Mike's Pizza would move into the space around late 1998.[2] The Mountain Mike's still serves in the space.
+The layout would remain unchanged when Straw Hat Pizza moved into the space and converted it into one of their stores.[1] The Pizza Time Theatre bots were also kept around shortly after the space got converted into Straw Hat Pizza. They would get removed and sold soon after though.[3] After they closed, Mountain Mike's Pizza would move into the space around late 1998.[2] The Mountain Mike's still serves in the space.

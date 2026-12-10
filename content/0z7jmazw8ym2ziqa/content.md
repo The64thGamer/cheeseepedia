@@ -1,0 +1,1 @@
+Spring Show 2003 Studio C Floppy Disc Scan

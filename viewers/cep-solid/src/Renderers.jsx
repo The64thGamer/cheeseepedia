@@ -2190,7 +2190,6 @@ const RANDOM_PHRASES = [
   "Help Wanted",
   "My name is David, Dad, I want some bankruptcy, David, that is my name.",
   "They call me The Bomb Thief, uh",
-  "Originator of The Goongalar (really)",
   "Honey you mean Helpules",
   "Rule 6: Don't touch Freddy.",
   "Please shout out the contributors if you're doing research for a video!",

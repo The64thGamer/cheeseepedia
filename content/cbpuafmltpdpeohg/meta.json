@@ -3,10 +3,17 @@
   "type": "Photos",
   "tags": [
     "Tampa, FL (13210 N Dale Mabry Hwy)",
-    "Victorville, CA (15405 Park Ave)"
+    "Brandon, FL (1540 W Brandon Blvd)"
   ],
-  "startDate": "0000-00-00",
+  "startDate": "1981-08-16",
   "citations": [
     "https://archive.org/search?query=creator%3A%22PTT1977%22"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Getretrofit"
   ]
 }

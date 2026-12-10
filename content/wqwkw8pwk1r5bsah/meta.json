@@ -4,8 +4,15 @@
   "tags": [
     "Fort Worth, TX (8740 Hwy 80 West)"
   ],
-  "startDate": "0000-00-00",
+  "startDate": "1981-06-28",
   "citations": [
     "https://archive.org/search?query=creator%3A%22PTT1977%22"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Getretrofit"
   ]
 }
