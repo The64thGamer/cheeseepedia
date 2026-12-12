@@ -1,0 +1,1 @@
+***Five Nights at Freddy's ***is a multimedia franchise consisting of games, books, movies, and more, starting on August 8th, 2014 with [Five Nights at Freddy's (Game)].

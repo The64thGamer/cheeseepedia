@@ -1,1 +1,1 @@
-Employee posing with Chuck, featuring Lounge Helen Henny in the background.
+Employee posing with Chuck, featuring Lounge Helen Henny in the background, from the 80' Yearbook from the San Juan High School.

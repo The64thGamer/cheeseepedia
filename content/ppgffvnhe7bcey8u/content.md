@@ -1,1 +1,1 @@
-Upland PTT exterior found in a 83' yearbook from Rancho Cucamonga
+Upland PTT exterior found in a 83' yearbook from the Alta Loma High School in Rancho Cucamonga.

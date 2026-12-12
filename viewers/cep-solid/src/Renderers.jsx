@@ -1859,11 +1859,9 @@ export function renderHome() {
       <br/>
       <div class="Homepage">
         <center>
-          Welcome to Cheese-E-Pedia! This unofficial wiki is the archive for all things animatronics!
+          Welcome to Cheese-E-Pedia, the unofficial archive and wiki for all things animatronics!
           <br/>
-          Use the search above to explore our site! Something not listed here? Help contribute or <a href="/?v=cep-editor">create a new page!</a>
-          <br/><br/>
-          <strong>11/17/26: Welcome to the new CEP remodel! <a href="/?v=cep-js">click here if you need to return</a> to the old viewer. Since this layout is new, leave feedback on the <a href="https://forum.cheeseepedia.org/t/cep-solid-wiki-overhaul/485/43">forum thread</a>, as the old renderer will be phased out later on.</strong>
+          Something not listed here? Help contribute or <a href="/?v=cep-editor">create a new page!</a> Animatronic discussions available on <a href="https://forum.cheeseepedia.org">the forums!</a>
         </center>
 
         <h2>News</h2>
@@ -2302,7 +2300,7 @@ export function renderHeader() {
                 <span><strong>{count('articles')}</strong> articles</span>
               </div>
             </div>
-            contributed by <strong><a href="https://forum.cheeseepedia.org/">{count('contributors')} users!</a></strong>
+            contributed by <strong>{count('contributors')} users!</strong>
           <br />
           {!onSearchPage && (
             <button class="FakeSearchBar" onClick={() => (window.location.href = "/?v=cep-solid&page=search")}>Search...</button>

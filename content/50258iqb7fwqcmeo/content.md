@@ -2,7 +2,7 @@ Rocky (Rascals) (Chuck E. Cheese Retrofit) is a retrofitted Chuck E. Cheese (Cyb
 
 ## History
 
-The animatronic is believed to have come from the Greece/Rochester, NY location, which closed in 1996. The animatronic was installed in early 1997.
+The animatronic is from the Mattydale, NY location, which closed in 1996. The animatronic was installed in early 1997.
 
 ## Design
 

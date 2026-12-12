@@ -1,529 +1,5 @@
 [
   {
-    "username": "CECmodesto81",
-    "title": "Lodi, CA (550 S Cherokee Lane)",
-    "submittedAt": "2026-11-30T04:40:26Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 9,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 37,
-        "del": 33
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Houston, TX (12621 Bissonnet St)",
-    "submittedAt": "2026-11-30T04:42:50Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 11,
-        "del": 6
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Pasadena, TX (4111 Fairmont Pkwy)",
-    "submittedAt": "2026-11-30T04:44:29Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 6,
-        "del": 6
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Westminster, CO (7121 N. Sheridan Blvd)",
-    "submittedAt": "2026-11-30T04:46:09Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 7,
-        "del": 6
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 2,
-        "del": 2
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Boulder, CO (633 S Broadway)",
-    "submittedAt": "2026-11-30T04:46:42Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 2,
-        "del": 2
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Sunnyvale, CA (1247 W El Camino Real)",
-    "submittedAt": "2026-11-30T04:47:24Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Milpitas, CA (346 S Abel St)",
-    "submittedAt": "2026-11-30T04:47:38Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Redwood City, CA (380 Convention Way)",
-    "submittedAt": "2026-11-30T04:47:58Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Portsmouth, VA (4082 Victory Blvd)",
-    "submittedAt": "2026-11-30T04:59:16Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 4,
-        "del": 4
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Memphis / Germantown, TN (5016 Park Ave)",
-    "submittedAt": "2026-11-30T05:05:17Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 4,
-        "del": 4
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Granada Hills, CA (16269 San Fernando Mission)",
-    "submittedAt": "2026-11-30T05:07:44Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 3,
-        "del": 3
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Clearwater, FL (2539 Countryside Blvd)",
-    "submittedAt": "2026-11-30T05:14:03Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 3,
-        "del": 3
-      }
-    ]
-  },
-  {
-    "username": "bluefaceproductions",
-    "title": "Captain Andy's Rivertowne",
-    "submittedAt": "2026-11-30T18:52:43Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 37,
-        "del": 13
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 4,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "dame0824",
-    "title": "jkqj27u6p9a1yzif",
-    "submittedAt": "2026-11-30T21:48:31Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "dame0824",
-    "title": "Chuck E. Cheese Legacy Summer Show 2026",
-    "submittedAt": "2026-11-30T21:48:31Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "bluefaceproductions",
-    "title": "Captain Andy",
-    "submittedAt": "2026-12-01T15:42:39Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 13,
-        "del": 18
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 11,
-        "del": 4
-      }
-    ]
-  },
-  {
-    "username": "bluefaceproductions",
-    "title": "",
-    "submittedAt": "2026-12-02T15:28:04Z",
-    "accepted": false
-  },
-  {
-    "username": "CECmodesto81",
-    "title": "3w1r03p4lo52tev5",
-    "submittedAt": "2026-11-30T04:40:25Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "5yypz6kdcqw3ecgi",
-    "submittedAt": "2026-12-02T23:23:13Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "CECmodesto81",
-    "title": "Lodi, CA (550 S Cherokee Lane)",
-    "submittedAt": "2026-12-03T02:18:23Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 2,
-        "del": 2
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 4,
-        "del": 2
-      }
-    ]
-  },
-  {
-    "username": "Plushboi100",
-    "title": "28vbpa3mm1x2jkv6.avif",
-    "submittedAt": "2026-12-03T02:41:25Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 9,
-        "del": 2
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Plushboi100",
-    "title": "28vbpa3mm1x2jkv6.avif",
-    "submittedAt": "2026-12-03T02:41:25Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Plushboi100",
-    "title": "Chucky Cheese Party",
-    "submittedAt": "2026-12-03T02:48:45Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      }
-    ]
-  },
-  {
-    "username": "Plushboi100",
-    "title": "vwnc4i7dk5trm38g",
-    "submittedAt": "2026-12-03T03:52:17Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Plushboi100",
-    "title": "Canadian PTT ad",
-    "submittedAt": "2026-12-03T03:52:17Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 14,
-        "del": 2
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 22,
-        "del": 2
-      }
-    ]
-  },
-  {
-    "username": "Plushboi100",
-    "title": "towncjd7zlhx0ya8",
-    "submittedAt": "2026-12-03T03:58:19Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Plushboi100",
-    "title": "Canadian PTT ad",
-    "submittedAt": "2026-12-03T03:58:19Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 2,
-        "del": 9
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 4,
-        "del": 14
-      }
-    ]
-  },
-  {
-    "username": "CECmodesto81",
-    "title": "PTT Training Center & Test Kitchen",
-    "submittedAt": "2026-12-03T05:22:12Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 19,
-        "del": 22
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 9,
-        "del": 3
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Middleburg Heights, OH (6920 W 130th St)",
-    "submittedAt": "2026-12-03T06:16:48Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 3,
-        "del": 3
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Maple Heights, OH (5376 Northfield Rd)",
-    "submittedAt": "2026-12-03T06:19:51Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 4,
-        "del": 3
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 3,
-        "del": 3
-      }
-    ]
-  },
-  {
     "username": "Getretrofit",
     "title": "Columbus, OH (2578 S Hamilton Rd)",
     "submittedAt": "2026-12-03T06:21:02Z",
@@ -3308,6 +2784,520 @@
         "status": "modified",
         "add": 6,
         "del": 2
+      }
+    ]
+  },
+  {
+    "username": "cecupstateny",
+    "title": "Rocky (Rascals) (Chuck E. Cheese Retrofit)",
+    "submittedAt": "2026-12-11T00:31:05Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 2,
+        "del": 2
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 2,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "s1jgpzu5tu2qqob6.avif",
+    "submittedAt": "2026-12-11T03:11:16Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 2,
+        "del": 1
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 8,
+        "del": 1
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "s1jgpzu5tu2qqob6.avif",
+    "submittedAt": "2026-12-11T03:11:16Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "ifz4yg54kh95f815.avif",
+    "submittedAt": "2026-12-11T03:12:04Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "ifz4yg54kh95f815.avif",
+    "submittedAt": "2026-12-11T03:12:04Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "nJLmVHphWCtFmv_3uNgY.avif",
+    "submittedAt": "2026-12-11T03:12:50Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "nJLmVHphWCtFmv_3uNgY.avif",
+    "submittedAt": "2026-12-11T03:12:50Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "ppgffvnhe7bcey8u",
+    "submittedAt": "2026-12-11T03:16:02Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "ppgffvnhe7bcey8u",
+    "submittedAt": "2026-12-11T03:16:02Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "7k8wymbfu0mg2b7p",
+    "submittedAt": "2026-12-11T03:18:10Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 3,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "7k8wymbfu0mg2b7p",
+    "submittedAt": "2026-12-11T03:18:10Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "02hg2f38swrlgfn3",
+    "submittedAt": "2026-12-11T20:01:18Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Five Nights at Freddy's",
+    "submittedAt": "2026-12-11T20:01:18Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 35,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "opn3ra6vfhgltciw",
+    "submittedAt": "2026-12-11T20:03:15Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Five Nights at Freddy's (Movie)",
+    "submittedAt": "2026-12-11T20:03:16Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 28,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Five Nights at Freddy's 3 (Movie)",
+    "submittedAt": "2026-12-11T20:03:45Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "Cecstafford",
+    "title": "7/29/22 The Last 2 Stage Chuck E. Cheese In Houston Is about To Be Gone!",
+    "submittedAt": "2026-12-12T01:43:33Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "Cecstafford",
+    "title": "Hannu's Birthday party at Stafford Chuck e Cheese",
+    "submittedAt": "2026-12-12T01:44:29Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "Cecstafford",
+    "title": "Chuck E. Cheese’s Store Tour During 2.0 Remodel ( Stafford Texas )",
+    "submittedAt": "2026-12-12T01:51:52Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "I Tour A Private PTT Collection And See Harmony Howlette & Dolli Dimples Perform!",
+    "submittedAt": "2026-12-12T05:42:47Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 6,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "p2z34yir5ki3395n.avif",
+    "submittedAt": "2026-12-12T05:46:44Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 8,
+        "del": 1
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "p2z34yir5ki3395n.avif",
+    "submittedAt": "2026-12-12T05:46:44Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "n5h02l2ir07kuwh0.avif",
+    "submittedAt": "2026-12-12T05:47:12Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 8,
+        "del": 1
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "n5h02l2ir07kuwh0.avif",
+    "submittedAt": "2026-12-12T05:47:12Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "m65wvzid684gxnyl.avif",
+    "submittedAt": "2026-12-12T05:47:59Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 8,
+        "del": 1
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "m65wvzid684gxnyl.avif",
+    "submittedAt": "2026-12-12T05:47:59Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "9ptq7hotbsukrjil",
+    "submittedAt": "2026-12-12T06:00:21Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "9ptq7hotbsukrjil",
+    "submittedAt": "2026-12-12T06:00:21Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "fk2fn1ml6s9nc8ei.avif",
+    "submittedAt": "2026-12-12T06:01:44Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 14,
+        "del": 3
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "fk2fn1ml6s9nc8ei.avif",
+    "submittedAt": "2026-12-12T06:01:44Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
       }
     ]
   }

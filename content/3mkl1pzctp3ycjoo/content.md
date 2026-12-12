@@ -1,1 +1,2 @@
-Citrus Heights flyer during its opening.
+Citrus Heights PTT exterior from the 80' Yearbook from the San Juan High School.
+
