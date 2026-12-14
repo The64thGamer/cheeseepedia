@@ -1,6 +1,6 @@
 {
   "title": "Tampa, FL (2363 E. Fowler Ave)",
-  "type": "Companies/Brands",
+  "type": "Locations",
   "tags": [
     "Pizza Time Theatre"
   ],
@@ -43,6 +43,24 @@
       "s": "1984-00-00",
       "e": "0000-00-00",
       "desc": "Zapp's, Mentioned in June of 1984."
+    },
+    {
+      "n": "Pac-Man",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Cheese Crawl",
+      "desc": "",
+      "s": "1981-05-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Chuck E. Cheese Carousel",
+      "desc": "",
+      "s": "1981-05-00",
+      "e": "0000-00-00"
     }
   ],
   "contributors": [

@@ -9,7 +9,7 @@
   "tags": [
     "Arlington, TX (2216 S Fielder Rd)"
   ],
-  "startDate": "0000-00-00",
+  "startDate": "1982-10-31",
   "endDate": "0000-00-00",
   "recommend": false,
   "latitudeLongitude": [
@@ -24,6 +24,7 @@
   "attractions": [],
   "showtapeFormats": [],
   "contributors": [
-    "sudo-trans-pony"
+    "sudo-trans-pony",
+    "Getretrofit"
   ]
 }

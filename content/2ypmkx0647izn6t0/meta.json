@@ -1,10 +1,11 @@
 {
   "title": "Chuck E. Swing",
   "startDate": "1999-04-00",
-  "endDate": "2008-06-00",
+  "endDate": "2008-03-00",
   "pageThumbnailFile": "cecswing99.avif",
   "contributors": [
-    "Ceclife13"
+    "Ceclife13",
+    "CyberSnout"
   ],
   "credits": [
     {
@@ -47,5 +48,12 @@
   "type": "Live Shows",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "citations": [
+    "https://archive.org/download/studio_c_showtape_dvds/August%201999%20Studio%20C.iso"
   ]
 }

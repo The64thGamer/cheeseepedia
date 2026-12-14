@@ -1,0 +1,1 @@
+Former PTT in Fort Myers, Fl, later be demolished alongside the former supermarket.

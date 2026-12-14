@@ -6,6 +6,7 @@
 
 ##### Pre-Opening
 
+
 Before Pizza Time Theatre moved in, the building was originally a Kurtz Furniture store that shut down in the late 70s after the company went out of business after 74 years in operation [1].
 
 APCOA, Inc., an airport parking company based in Cleveland, Ohio is the franchisee and headed by Chairman Edwin M. Roth, with his son Corey Roth who is managing the restaurant operations ventures [2]
@@ -13,6 +14,7 @@ APCOA, Inc., an airport parking company based in Cleveland, Ohio is the franchis
 By October 1980, "coming soon" signage was shown outside the building, and the franchise began running employment advertisements to recruit its inaugural staff [3].
 
 ##### 1980s
+
 
 On October 28th, 1980, the Pizza Time Theatre at 5376 Northfield Rd officially opened at Southgate USA Shopping Center, right next to the Southgate Cinema 5 [4]. As the 18th Pizza Time Theatre to ever open, the 11,000-square-foot restaurant was remodeled by A. Siegler & Associates of the former furniture store, and also include the former Mawby restaurant, would cost more than $200,000 to remodel [5]. The location opened with Madame Oink as their Guest Star and Dolli Dimples as the Cabaret act, arcade games, a salad bar, an additional private dining area, and theatre room with the Portrait Stage, controlled with the
 Cyberamics Control Center [6]

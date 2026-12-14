@@ -1,0 +1,46 @@
+{
+  "title": "Niles, OH (5555 Youngstown Warren Rd)",
+  "type": "Locations",
+  "pageThumbnailFile": "",
+  "pageThumbnailVideo": "",
+  "downloadLinks": [],
+  "citations": [
+    "https://docs.google.com/spreadsheets/d/1JgSskwR4lyL_GcrlmelRL-zz3VvMgJbjM-ZydsmFuX8/htmlview",
+    "https://archive.org/details/20261211_20261211_1058"
+  ],
+  "tags": [
+    "The Looney Tunes Revue",
+    "Niles, OH (5555 Youngstown Warren Rd)",
+    "Locations",
+    "Ohio",
+    "United States",
+    "1982",
+    "Gadgets"
+  ],
+  "startDate": "1982-12-11",
+  "endDate": "1984-04-01",
+  "recommend": false,
+  "latitudeLongitude": [
+    "41.2145",
+    " -80.7520"
+  ],
+  "credits": [],
+  "stages": [
+    {
+      "n": "The Looney Tunes Revue",
+      "desc": "The Extended Version",
+      "s": "0000-00-00",
+      "e": "0000-00-00"
+    }
+  ],
+  "remodels": [],
+  "franchisees": [],
+  "animatronics": [],
+  "fixtures": [],
+  "walkarounds": [],
+  "attractions": [],
+  "showtapeFormats": [],
+  "contributors": [
+    "bluefaceproductions"
+  ]
+}

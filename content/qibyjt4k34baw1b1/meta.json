@@ -17,7 +17,14 @@
     }
   ],
   "franchisees": [],
-  "attractions": [],
+  "attractions": [
+    {
+      "n": "Chuck E. Cheese Play-N-Place",
+      "desc": "",
+      "s": "1982-08-02",
+      "e": "1987-05-03"
+    }
+  ],
   "sqft": "",
   "latitudeLongitude": [
     "32.4435528",

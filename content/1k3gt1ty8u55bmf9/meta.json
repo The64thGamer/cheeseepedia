@@ -4,8 +4,15 @@
   "tags": [
     "Richmond, VA (7548 W Broad St)"
   ],
-  "startDate": "0000-00-00",
+  "startDate": "1981-11-27",
   "citations": [
     "https://archive.org/search?query=creator%3A%22PTT1977%22"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Getretrofit"
   ]
 }

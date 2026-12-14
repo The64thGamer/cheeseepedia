@@ -10,7 +10,7 @@
     "Arlington, TX (2216 S Fielder Rd)",
     "Pizza Time Theatre"
   ],
-  "startDate": "0000-00-00",
+  "startDate": "1980-00-00",
   "endDate": "0000-00-00",
   "recommend": false,
   "latitudeLongitude": [
@@ -25,6 +25,7 @@
   "attractions": [],
   "showtapeFormats": [],
   "contributors": [
-    "sudo-trans-pony"
+    "sudo-trans-pony",
+    "Getretrofit"
   ]
 }

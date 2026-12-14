@@ -17,13 +17,88 @@
     }
   ],
   "franchisees": [],
-  "attractions": [],
+  "attractions": [
+    {
+      "n": "Tinker Towers",
+      "desc": "",
+      "s": "1983-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Pac-Man",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Zaxxon",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Frogger",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Tail Gunner llner",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Cheese Crawl",
+      "desc": "",
+      "s": "1981-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Chuck E. Cheese Carousel",
+      "desc": "Kiddie-Ride",
+      "s": "1981-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Jungle Hunt",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Bio-Rhythm",
+      "desc": "",
+      "s": "1981-00-00",
+      "e": "0000-00-00"
+    }
+  ],
   "sqft": "",
   "latitudeLongitude": [
     "26.6196800",
     "-81.8723040"
   ],
-  "citations": [],
+  "citations": [
+    "https://www.newspapers.com/article/news-press-ptt-planned-for-fort-myers/32795516/",
+    "",
+    "https://archive.org/details/the-pizza-times-newsletters/1981%20The%20Pizza%20Times%201-1/page/n3/mode/1up?q=Fort+Myers",
+    "https://www.newspapers.com/article/news-press-fort-myers-opening/32796897/",
+    "https://www.newspapers.com/article/news-press-critical-view-of-chuck-e-chee/11267492/",
+    "https://archive.org/details/the-pizza-times-newsletters/1981%20The%20Pizza%20Times%201-2/page/n4/mode/1up?q=Fort+Myers",
+    "https://archive.org/details/the-pizza-times-newsletters/1981%20The%20Pizza%20Times%201-3/page/n5/mode/1up?q=Fort",
+    "https://archive.org/details/the-pizza-times-newsletters/1982%20The%20Pizza%20Times%202-4/page/n6/mode/1up?q=Fort+Meyers",
+    "https://img.newspapers.com/img/img?id=213913027&clippingId=133140810&width=860&height=1106&user=6845676",
+    "https://archive.org/details/the-pizza-times-newsletters/1983%20The%20Pizza%20Times%203-3/page/2/mode/1up?q=Halloween+",
+    "https://archive.org/details/the-pizza-times-newsletters/1983%20The%20Pizza%20Times%203-3/page/5/mode/1up?q=Fort",
+    "https://img.newspapers.com/img/img?id=630177170&clippingId=190535391&width=860&height=1409&user=13370046",
+    "https://img.newspapers.com/img/img?id=214092813&clippingId=56833340&width=860&height=1432&user=7768155",
+    "https://img.newspapers.com/img/img?id=214104063&clippingId=125940142&width=860&height=1157&user=7768155",
+    "https://img.newspapers.com/img/img?id=213744920&clippingId=197682380&width=363&height=829&user=1559630",
+    "https://img.newspapers.com/img/img?id=1254166944&clippingId=197687716&width=404&height=751&user=1559630",
+    "https://img.newspapers.com/img/img?id=228102512&clippingId=197681257&width=405&height=268&user=1559630",
+    "https://img.newspapers.com/img/img?id=335940920&clippingId=197681925&width=372&height=258&user=1559630",
+    "https://img.newspapers.com/img/img?id=214137163&clippingId=38805454&width=860&height=1233&user=7411134"
+  ],
   "contributors": [
     "Getretrofit"
   ],

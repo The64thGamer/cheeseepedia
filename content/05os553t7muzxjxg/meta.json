@@ -1,7 +1,18 @@
 {
   "title": "05os553t7muzxjxg.avif",
   "type": "Photos",
-  "tags": ["Fort Myers, FL (3112 Cleveland Ave)"],
+  "tags": [
+    "Columbus, OH (5842 Columbus Square)"
+  ],
   "startDate": "0000-00-00",
-  "citations": ["https://archive.org/search?query=creator%3A%22PTT1977%22"]
+  "citations": [
+    "https://archive.org/search?query=creator%3A%22PTT1977%22"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Getretrofit"
+  ]
 }

@@ -3,10 +3,21 @@
   "type": "Photos",
   "tags": [
     "Westland, MI (208 S Wayne Rd)",
-    "White Lake, MI (9531 Highland Rd)"
+    "Sylvan Lake, MI (2380 Orchard Lake Rd)",
+    "Warren, MI (11555 Engleman Rd)",
+    "White Lake, MI (9531 Highland Rd)",
+    "Ann Arbor, MI (2196 W Stadium Blvd)",
+    "Clawson / Troy, MI (1241 E 14 Mile Rd)"
   ],
-  "startDate": "0000-00-00",
+  "startDate": "1982-00-00",
   "citations": [
     "https://archive.org/search?query=creator%3A%22PTT1977%22"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Getretrofit"
   ]
 }

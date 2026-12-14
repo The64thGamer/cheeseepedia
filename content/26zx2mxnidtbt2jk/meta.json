@@ -1,7 +1,18 @@
 {
   "title": "26zx2mxnidtbt2jk.avif",
   "type": "Photos",
-  "tags": ["Westland, MI (208 S Wayne Rd)"],
+  "tags": [
+    "Warren, MI (11555 Engleman Rd)"
+  ],
   "startDate": "0000-00-00",
-  "citations": ["https://archive.org/search?query=creator%3A%22PTT1977%22"]
+  "citations": [
+    "https://archive.org/search?query=creator%3A%22PTT1977%22"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Getretrofit"
+  ]
 }

@@ -1,1 +1,1 @@
-A picture of Arlington in 1983.
+A picture of Arlington.

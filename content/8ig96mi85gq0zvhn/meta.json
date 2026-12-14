@@ -5,10 +5,18 @@
     "Modesto, CA (3037 Sisk Rd)",
     "Tracy, CA (775 W Clover Rd)",
     "Lodi, CA (550 S Cherokee Lane)",
-    "Manteca, CA (1703 E Yosemite Ave)"
+    "Manteca, CA (1703 E Yosemite Ave)",
+    "Stockton, CA (4555 N Pershing Ave)"
   ],
-  "startDate": "0000-00-00",
+  "startDate": "1983-05-06",
   "citations": [
     "https://archive.org/search?query=creator%3A%22PTT1977%22"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Getretrofit"
   ]
 }
