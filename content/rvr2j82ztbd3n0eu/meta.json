@@ -16,17 +16,114 @@
       "e": "1986-02-00"
     }
   ],
-  "franchisees": [],
-  "attractions": [],
+  "franchisees": [
+    {
+      "n": "Cutler Ridge",
+      "s": "1984-08-16",
+      "e": "1986-02-00"
+    }
+  ],
+  "attractions": [
+    {
+      "n": "Zaxxon",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Donkey Kong",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Pac-Man",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Q*Bert",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Pole Position",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Sega Turbo",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Galaga",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Centipede",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Star Wars (1983)",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Helicopter",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Horse",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Car",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Airplane",
+      "desc": "Referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "1986-02-00"
+    },
+    {
+      "n": "Skeeball",
+      "desc": "10 Lanes, referenced in March 1986 auction listing.",
+      "s": "0000-00-00",
+      "e": "0000-00-00"
+    }
+  ],
   "sqft": "",
   "latitudeLongitude": [
-    "0",
-    "0"
+    "25.58876483136049",
+    "-80.35780605903763"
   ],
-  "citations": [],
-  "contributors": [],
+  "citations": [
+    "https://www.showbizpizza.com/info/documents/spp/spp_bulletin04.pdf",
+    "https://www.newspapers.com/article/the-miami-herald-miami-auction/98319665/",
+    "https://www.newspapers.com/article/the-miami-news-new-skills-and-thrill-gam/212251781/"
+  ],
+  "contributors": [
+    "CyberSnout"
+  ],
   "downloadLinks": [],
-  "pageThumbnailFile": "",
+  "pageThumbnailFile": "w39nd6a9m80q34nw",
   "type": "Locations",
   "tags": [
     "ShowBiz Pizza Place"
@@ -34,63 +131,73 @@
   "animatronics": [
     {
       "n": "Rolfe Dewolfe & Earl Schmerle (Animatronic)",
-      "s": "0000-00-00",
-      "e": "0000-00-00",
-      "l": "???"
+      "s": "1984-08-16",
+      "e": "1986-02-00",
+      "l": "4-81 1-5",
+      "desc": "Originally from Sharonville, OH (1429 E Kemper Rd)"
     },
     {
       "n": "Dook Larue (Animatronic)",
-      "s": "0000-00-00",
-      "e": "0000-00-00",
-      "l": "???"
+      "s": "1984-08-16",
+      "e": "1986-02-00",
+      "l": "4-81 2-5",
+      "desc": "Originally from Sharonville, OH (1429 E Kemper Rd)"
     },
     {
       "n": "Fatz Geronimo (Animatronic)",
-      "s": "0000-00-00",
-      "e": "0000-00-00",
-      "l": "???"
+      "s": "1984-08-16",
+      "e": "1986-02-00",
+      "l": "4-81 3-5",
+      "desc": "Originally from Sharonville, OH (1429 E Kemper Rd)"
     },
     {
       "n": "Beach Bear (Animatronic)",
-      "s": "0000-00-00",
-      "e": "0000-00-00",
-      "l": "???"
+      "s": "1984-08-16",
+      "e": "1986-02-00",
+      "l": "4-81 4-5",
+      "desc": "Originally from Sharonville, OH (1429 E Kemper Rd)"
     },
     {
       "n": "Mitzi Mozzarella (Animatronic)",
-      "s": "0000-00-00",
-      "e": "0000-00-00",
-      "l": "???"
+      "s": "1984-08-16",
+      "e": "1986-02-00",
+      "l": "4-81 5-5",
+      "desc": "Originally from Sharonville, OH (1429 E Kemper Rd)"
     },
     {
       "n": "Billy Bob (Animatronic)",
-      "s": "0000-00-00",
-      "e": "0000-00-00",
-      "l": "???"
+      "s": "1984-08-16",
+      "e": "1986-02-00",
+      "l": "4-81 6-5",
+      "desc": "Originally from Sharonville, OH (1429 E Kemper Rd)"
     },
     {
       "n": "Looney Bird (Animatronic)",
-      "s": "0000-00-00",
-      "e": "0000-00-00",
-      "l": "???"
+      "s": "1984-08-16",
+      "e": "1986-02-00",
+      "l": "4-81 7-5",
+      "desc": "Originally from Sharonville, OH (1429 E Kemper Rd)"
     },
     {
       "n": "Choo Choo (Animatronic)",
-      "s": "0000-00-00",
-      "e": "0000-00-00",
-      "l": "???"
+      "s": "1984-08-16",
+      "e": "1986-02-00",
+      "l": "4-81 8-5",
+      "desc": "Originally from Sharonville, OH (1429 E Kemper Rd)"
     },
     {
       "n": "Sun (Animatronic)",
-      "s": "0000-00-00",
-      "e": "0000-00-00",
-      "l": "???"
+      "s": "1984-08-16",
+      "e": "1986-02-00",
+      "l": "4-81 11-5",
+      "desc": "Originally from Sharonville, OH (1429 E Kemper Rd)"
     },
     {
       "n": "Moon (Animatronic)",
-      "s": "0000-00-00",
-      "e": "0000-00-00",
-      "l": "???"
+      "s": "1984-08-16",
+      "e": "1986-02-00",
+      "l": "4-81 11-5",
+      "desc": "Originally from Sharonville, OH (1429 E Kemper Rd)"
     }
   ]
 }

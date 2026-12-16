@@ -8,7 +8,9 @@
     "https://docs.google.com/spreadsheets/d/1JgSskwR4lyL_GcrlmelRL-zz3VvMgJbjM-ZydsmFuX8/htmlview",
     "outube.com/@CartoonCahoots/playlists"
   ],
-  "tags": [],
+  "tags": [
+    "Gadgets"
+  ],
   "startDate": "1982-05-28",
   "endDate": "1984-09-07",
   "recommend": false,
@@ -33,6 +35,7 @@
   "attractions": [],
   "showtapeFormats": [],
   "contributors": [
-    "bluefaceproductions"
+    "bluefaceproductions",
+    "Getretrofit"
   ]
 }

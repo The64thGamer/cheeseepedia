@@ -208,6 +208,12 @@
       "s": "0000-00-00",
       "e": "2006-09-00",
       "desc": "6 Units"
+    },
+    {
+      "n": "Toddler Zone",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "2006-09-00"
     }
   ],
   "citations": [
@@ -223,5 +229,90 @@
     "https://www.youtube.com/watch?v=MSynpwaQg1w",
     "https://archive.org/download/95-8431-bz-plans/Antoine1998CEC.pdf"
   ],
-  "fixtures": []
+  "fixtures": [
+    {
+      "n": "Pasqually (1991 Portrait)",
+      "desc": "",
+      "s": "1998-08-00",
+      "e": "2006-10-00"
+    },
+    {
+      "n": "Chuck E. Cheese (1991 Portrait)",
+      "desc": "",
+      "s": "1998-08-00",
+      "e": "2006-00-00"
+    },
+    {
+      "n": "Helen (1991 Portrait)",
+      "desc": "",
+      "s": "1998-08-00",
+      "e": "2006-10-00"
+    },
+    {
+      "n": "Jasper (1991 Portrait)",
+      "desc": "",
+      "s": "1998-08-00",
+      "e": "2006-10-00"
+    },
+    {
+      "n": "BatMunch (Parody Poster)",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "2006-10-00"
+    },
+    {
+      "n": "MUNCH (Parody Poster)",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "2006-10-00"
+    },
+    {
+      "n": "Wall Sconce Planters (SPT Décor)",
+      "desc": "",
+      "s": "1998-08-00",
+      "e": "2006-10-00"
+    },
+    {
+      "n": "1998 Chuck E. Pop Art (Quad)",
+      "desc": "Only two seem to have been present.",
+      "s": "0000-00-00",
+      "e": "2006-10-00"
+    },
+    {
+      "n": "Reflective Stars (SPT Décor)",
+      "desc": "",
+      "s": "1998-08-00",
+      "e": "2006-10-00"
+    },
+    {
+      "n": "Toddler Zone Fire Truck (CEC Décor)",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "2006-10-00"
+    },
+    {
+      "n": "Star Cap Thumb Logo (SPT Signage)",
+      "desc": "Seen in remodel plans from 1998.",
+      "s": "1998-08-00",
+      "e": "2006-00-00"
+    },
+    {
+      "n": "ShowBiz Pizza Place Logo (SPP Signage)",
+      "desc": "Replaced with the 'ShowBiz Pizza' signage during the 1980's Remodel Program.",
+      "s": "1981-07-15",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "'Chuck E. Cheese's Pizza' (SPT Exterior Signage)",
+      "desc": "Replaced the 'ShowBiz Pizza' signage from the 1980's Remodel Program.",
+      "s": "1991-00-00",
+      "e": "1998-08-00"
+    },
+    {
+      "n": "'ShowBiz Pizza' (SPT Exterior Signage)",
+      "desc": "Replaced with the 'Chuck E. Cheese's Pizza' signage during Concept Unification.",
+      "s": "0000-00-00",
+      "e": "1991-00-00"
+    }
+  ]
 }

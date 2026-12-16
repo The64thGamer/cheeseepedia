@@ -46,7 +46,8 @@
     " https://eztrak.cagis.org/CitizenAccess/CAGIS/CAGISReport.aspx Permit: 26HAM-PMT-005084",
     "https://www.facebook.com/share/p/1EVAZ7LDFu/",
     "https://www.youtube.com/watch?v=pO4nUYcLOes",
-    "https://www.facebook.com/share/p/1KNEMpkGP8/"
+    "https://www.facebook.com/share/p/1KNEMpkGP8/",
+    "https://www.newspapers.com/article/the-cincinnati-enquirer-colerainsharonv/212212961/"
   ],
   "storeNumber": "561",
   "sqft": "10,406",
@@ -532,7 +533,7 @@
     },
     {
       "n": "Phase 3 (2000)",
-      "s": "0000-00-00"
+      "s": "2002-00-00"
     },
     {
       "n": "CEC 2000's Remodel Program",
@@ -942,5 +943,6 @@
       "s": "2009-00-00",
       "e": "2019-09-22"
     }
-  ]
+  ],
+  "credits": []
 }

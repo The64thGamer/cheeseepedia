@@ -19,26 +19,90 @@
     {
       "n": "Asteroids",
       "desc": "",
-      "s": "0000-00-00",
+      "s": "1980-11-00",
       "e": "0000-00-00"
     },
     {
       "n": "Fire Truck - Atari",
       "desc": "",
-      "s": "0000-00-00",
+      "s": "1980-11-00",
       "e": "0000-00-00"
     },
     {
       "n": "Targ",
+      "desc": "",
+      "s": "1980-11-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Crazy Climber",
+      "desc": "",
+      "s": "1980-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Pac-Man",
+      "desc": "",
+      "s": "1980-11-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Sprint 2",
+      "desc": "",
+      "s": "1980-11-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Drag Race",
+      "desc": "",
+      "s": "1980-11-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Night Driver",
+      "desc": "Sit-down Arcade Style",
+      "s": "1980-11-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Tempest",
+      "desc": "",
+      "s": "1981-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Whac-A-Mole",
+      "desc": "",
+      "s": "1980-11-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Pizza Time Theatre Musical Ferris Wheel",
+      "desc": "",
+      "s": "1980-11-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Skee-Ball",
+      "desc": "",
+      "s": "1980-11-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Chuck E. Cheese Carousel",
+      "desc": "",
+      "s": "1980-11-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Chuck Wagon",
       "desc": "",
       "s": "0000-00-00",
       "e": "0000-00-00"
     }
   ],
   "sqft": "",
-  "citations": [
-    "https://www.showbizpizza.com/info/promo/ptt//ptt_program_nc.pdf"
-  ],
+  "citations": [],
   "contributors": [
     "PizzaEntertainment",
     "Getretrofit",
@@ -58,6 +122,10 @@
     {
       "n": "PTT Standard Layout",
       "s": "1980-11-00"
+    },
+    {
+      "n": "PTT 1981 Exterior Update",
+      "s": "0000-00-00"
     }
   ],
   "stages": [

@@ -7,7 +7,16 @@
   "startDate": "1992-05-00",
   "endDate": "1992-08-00",
   "contributors": [
-    "sudo-trans-pony"
+    "sudo-trans-pony",
+    "CyberSnout"
   ],
-  "citations": []
+  "citations": [
+    "https://www.youtube.com/watch?v=HutfYTPurGs",
+    "https://en.wikipedia.org/wiki/Dance_to_the_Music_(Sly_and_the_Family_Stone_album)"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "pageThumbnailFile": "ndbfjug6t3gvc3n9"
 }

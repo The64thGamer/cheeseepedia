@@ -34,39 +34,40 @@ This was created to play from January to March 2009.
 
 ## Studio C DVD #3
 
-* Studio C Diagnostics
-* Birthday Extravaganza w/ 5 Minute Countdown
-* Birthday Extravaganza w/ 2 Minute Countdown
-* Chuck E. Shuffle
-* Chuck E. March
-* Bingo
-* Chuck E. Says
-* Havin' A Party
-* Happy & You Know It
-* Birthday Break 1
-* Birthday Break 2
+* Character Diagnostics
+* Lighting Diagnostics
+* AV Diagnostics
+* Birthday Extravaganza (5 Minute Countdown)
+* Birthday Extravaganza (2 Minute Countdown)
+* Chuck E. Shuffle 2006
+* Chuck E. March 2001
+* BINGO
+* Chuck E. Says 2002
+* Havin' A Party 2001
+* Happy and You Know It
+* Birthday Break (1 Minute)
+* Birthday Break (2 Minutes)
 * Old MacDonald
 * Jumpin'
-* Intermission - Dirt Biking
-* Intermission - Flying
-* Go to the Blue Screen!
-* Intermission - Driving
-* Blue Screen - Let's Ski!
-* Blue Screen - Time to Skydive!
+* ATV
+* Flying
+* It's Time For The Bluescreen: Break Out The Longboards!!!
+* It's Time For The Bluescreen: Let's Ski!
+* It's Time For The Blue Screen: Time To Skydive!!
 * Head Shoulders Knees & Toes Training
-* Bday Extravaganza Training
-* Party Place 94' (No audio)
-* One minute of the retro 80s CEC TV.
-* The ballgame
-* Dancing In The Street
-* One minute of the retro 80s CEC TV.
-* Spring Cleaning
-* I Heard It Through The Grapevine
-* One minute of the retro 80s CEC TV.
-* Chuck E.'s Zoo View
-* Spring Cleaning
-* One minute of the retro 80s CEC TV.
-* The Tortoise and the Hare
+* Birthday Extravaganza Training
+* Party Place 1994 (No Audio)
+* CEC TV January 2009 Logo (1 Minute)
+* The Ballgame (No Audio)
+* Dancing In The Street (No Audio)
+* CEC TV January 2009 Logo (1 Minute)
+* Spring Cleaning (No Audio)
+* I Heard It Through The Grapevine (No Audio)
+* CEC TV January 2009 Logo (1 Minute)
+* Chuck E.'s Zoo View (No Audio)
+* Spring Cleaning (No Audio)
+* CEC TV January 2009 Logo (1 Minute)
+* Storytime With Chuck E.
 
 ## Live Shows
 
