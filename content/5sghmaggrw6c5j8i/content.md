@@ -52,7 +52,7 @@ Around the time of these discussions, certain stores that were closing or going 
 - [Tallahassee, FL (2810 Sharer Rd)]
   - May 5, 2024 - Curtains taken, later relocated to [Charlotte, NC (7701 Pineville-Matthews Rd)] on July 2024.
 - [Mentor, OH (8000 Plaza Blvd)]
-  - May 13, 2024 - Animatronics taken (besides [Wink (Cyberamic)]).
+  - May 13, 2024 - Animatronics taken (besides [Wink (Animatronic)]).
 - [Altoona, PA (3415 Pleasant Valley Blvd)]
   - May 13, 2024 - Animatronics taken.
 - [Charlotte, NC (5612 Albemarle Rd)]

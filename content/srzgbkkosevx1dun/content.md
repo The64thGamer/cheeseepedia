@@ -1,4 +1,4 @@
-**Super Chuck Summer Show 2005** was a rerelease of [Summertime 2003] with new and revised intermissions promoting the 2005 Super Chuck Summer Event. It is the first known show to be released on the DVD format for Existing Stages.
+**Super Chuck Summer Show 2005** was a rerelease of [Summertime 2003] with new and revised intermissions promoting the 2005 Super Chuck Summer Event.
 
 ## Studio C Show List:
 
@@ -40,13 +40,13 @@
     Segment 5
     1. 'America'
 
-<br>
+
 9. Intermission 5
-    1. Military Montage
-    2. Super Chuck Summer VJ Spot
-    3. CEC TV ID - 'Haircut'
-    4. Monkey Ninjas - Episode 1
-    5. CEC TV ID - 'Singing Animals'
+1. Military Montage
+2. Super Chuck Summer VJ Spot
+3. CEC TV ID - 'Haircut'
+4. Monkey Ninjas - Episode 1
+5. CEC TV ID - 'Singing Animals'
 
 ## Existing Stage Show List:
 

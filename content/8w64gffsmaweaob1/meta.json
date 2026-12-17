@@ -7,10 +7,12 @@
     "sudo-trans-pony",
     "CyberSnout",
     "Ceclife13",
-    "RedaCEC"
+    "RedaCEC",
+    "Sonim07"
   ],
   "citations": [
-    "https://archive.org/download/studio_c_showtape_dvds/April%202005%20Studio%20C-007.iso"
+    "https://archive.org/download/studio_c_showtape_dvds/April%202005%20Studio%20C-007.iso",
+    "https://www.youtube.com/watch?v=TzBhz0A4ODw&t=9s"
   ],
   "credits": [
     {
@@ -54,7 +56,9 @@
   "showtapeFormats": [
     "Studio C 3x DVD + Floppy",
     "3-Stage SVHS (Post-93)",
-    "R12 SVHS (Post-93)"
+    "R12 SVHS (Post-93)",
+    "3-Stage DVD",
+    "Cyberamics DVD"
   ],
   "downloadLinks": [
     {
@@ -69,5 +73,9 @@
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

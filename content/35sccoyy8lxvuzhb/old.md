@@ -16,7 +16,7 @@ The store originally opened with the Balcony Stage as shown on the November 1st,
 | [Flag Wavers (Cyberamic)]            | Unknown                | Unknown, likely destroyed                                                                                     |
 | [Applause Board (Cyberamic)]         | Unknown                | Unknown, likely destroyed                                                                                     |
 | [Drum Board (Cyberamic)]             | Unknown                | Unknown, likely destroyed                                                                                     |
-| [Wink (Cyberamic)]                   | Unknown                | Destroyed                                                                                                     |
+| [Wink (Animatronic)]                   | Unknown                | Destroyed                                                                                                     |
 
 ### Lounge
 

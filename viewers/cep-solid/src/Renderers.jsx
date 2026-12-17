@@ -152,7 +152,6 @@ function UserPage(props) {
                 </Show>
                 <div>
                   <h1 class="article-title">
-                    <ArticleMetaLine meta={meta} />
                     <Show when={user.url} fallback={username}>
                       <a href={user.url} target="_blank" rel="noopener noreferrer">{username}</a>
                     </Show>

@@ -1,6 +1,6 @@
 {0:08} We are here at the Chuck E. Cheese in
 
-{0:08} Woodland Park, California. We're going
+{0:08} Walnut Park, California. We're going
 
 {0:11} to [music] go in here to a store tour.
 

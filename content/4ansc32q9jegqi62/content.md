@@ -36,4 +36,4 @@ Additional unique characters would be built for the Lounge and Ice Cream Emporiu
 * [Helen Henny (Lounge)]
 * [Four Little Shavers (Ice Cream Emporium)]
 
-The [Wink (Cyberamic)] would later be added to the Cyberamics lineup retroactively from the production of the 3-Stage.
+The [Wink (Animatronic)] would later be added to the Cyberamics lineup retroactively from the production of the 3-Stage.

@@ -4073,7 +4073,7 @@ function ul(e) {
 									var t = no();
 									return F(t, "alt", d), C(() => F(t, "src", `${el}/${e.av}`)), t;
 								}
-							}), h), L(g, A(Nl, { meta }), null), L(g, A(M, {
+							}), h), L(g, A(M, {
 								get when() {
 									return e.url;
 								},
@@ -4082,7 +4082,7 @@ function ul(e) {
 									var t = ro();
 									return L(t, d), C(() => F(t, "href", e.url)), t;
 								}
-							}), null), L(_, () => o.rank, v), L(_, () => e.count || 0, y), L(h, A(M, {
+							})), L(_, () => o.rank, v), L(_, () => e.count || 0, y), L(h, A(M, {
 								get when() {
 									return n?.bio;
 								},

@@ -1,456 +1,6 @@
 [
   {
     "username": "Getretrofit",
-    "title": "5KBhsdC25M4RFfCkq7Zl.avif",
-    "submittedAt": "2026-12-13T09:08:23Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "1iP9ivEn1pf7EMgV_OEy.avif",
-    "submittedAt": "2026-12-13T09:08:41Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 8,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "1iP9ivEn1pf7EMgV_OEy.avif",
-    "submittedAt": "2026-12-13T09:08:41Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "sbouhvbi0hc8xxh9",
-    "submittedAt": "2026-12-13T09:10:00Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 3,
-        "del": 2
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "7heddxk43rhvlo8n",
-    "submittedAt": "2026-12-13T09:11:17Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 3,
-        "del": 2
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "7heddxk43rhvlo8n",
-    "submittedAt": "2026-12-13T09:11:17Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "m21kvo8dkdqe578v",
-    "submittedAt": "2026-12-13T09:11:31Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "gut8ypddu55aega1",
-    "submittedAt": "2026-12-13T09:13:33Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "xil4i765ouvme96u",
-    "submittedAt": "2026-12-13T09:13:38Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "xgm7ccwhurjkptws",
-    "submittedAt": "2026-12-13T09:13:42Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "1k3gt1ty8u55bmf9.avif",
-    "submittedAt": "2026-12-13T09:15:33Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 8,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "1k3gt1ty8u55bmf9.avif",
-    "submittedAt": "2026-12-13T09:15:33Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "8dv6bjihbyfwiijz.avif",
-    "submittedAt": "2026-12-13T09:16:04Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 8,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "8dv6bjihbyfwiijz.avif",
-    "submittedAt": "2026-12-13T09:16:04Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "84tkmlgtykkunw8d.avif",
-    "submittedAt": "2026-12-13T09:16:22Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 8,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "84tkmlgtykkunw8d.avif",
-    "submittedAt": "2026-12-13T09:16:22Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "t0canov4v3u7cqtr.avif",
-    "submittedAt": "2026-12-13T09:17:13Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 15,
-        "del": 4
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "t0canov4v3u7cqtr.avif",
-    "submittedAt": "2026-12-13T09:17:13Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "6j7u1dc8esxt7lgr.avif",
-    "submittedAt": "2026-12-13T09:17:38Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 15,
-        "del": 4
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "6j7u1dc8esxt7lgr.avif",
-    "submittedAt": "2026-12-13T09:17:38Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "dq4ck6jjrwce82p3.avif",
-    "submittedAt": "2026-12-13T09:18:11Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 15,
-        "del": 4
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "dq4ck6jjrwce82p3.avif",
-    "submittedAt": "2026-12-13T09:18:11Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "lv1qsy4pnz0ma87g",
-    "submittedAt": "2026-12-13T09:24:41Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "News Hour: Battle of the Bears",
-    "submittedAt": "2026-12-13T20:06:29Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "News Hour: Battle of the Bears",
-    "submittedAt": "2026-12-13T20:06:29Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "m9lf6n7wz4ifz77z.avif",
-    "submittedAt": "2026-12-13T20:07:27Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 10,
-        "del": 2
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
     "title": "m9lf6n7wz4ifz77z.avif",
     "submittedAt": "2026-12-13T20:07:27Z",
     "accepted": true,
@@ -5475,7 +5025,7 @@
   },
   {
     "username": "sudo-trans-pony",
-    "title": "Wink (Cyberamic)",
+    "title": "Wink (Animatronic)",
     "submittedAt": "2026-12-17T09:26:51Z",
     "accepted": true,
     "files": [
@@ -5592,6 +5142,550 @@
         "status": "modified",
         "add": 63,
         "del": 64
+      }
+    ]
+  },
+  {
+    "username": "CECmodesto81",
+    "title": "The Chuck E. Cheese That’s NOT In A Park | Walnut Park, CA",
+    "submittedAt": "2026-12-17T15:37:37Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 8,
+        "del": 3
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "CECmodesto81",
+    "title": "The Chuck E. Cheese That’s NOT In A Park | Walnut Park, CA",
+    "submittedAt": "2026-12-17T15:37:37Z",
+    "accepted": false
+  },
+  {
+    "username": "Sonim07",
+    "title": "gjtk6h8hsnrnfaj8",
+    "submittedAt": "2026-12-17T18:41:41Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "6qzw3jc0zi32s3ty",
+    "submittedAt": "2026-12-17T18:46:27Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "k8xat1duethoj1wn",
+    "submittedAt": "2026-12-17T18:47:32Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "0cbhna99c4lqlolq",
+    "submittedAt": "2026-12-17T18:48:45Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "ohe1y3ttn6skcjrm",
+    "submittedAt": "2026-12-17T18:57:25Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "v5y0husqm1loz9iy",
+    "submittedAt": "2026-12-17T19:01:36Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "dchcu0cuq2cipkkh",
+    "submittedAt": "2026-12-17T19:06:40Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "d0aa4cseypiiu4n3",
+    "submittedAt": "2026-12-17T19:09:33Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "7g8pg6302ws5twcq",
+    "submittedAt": "2026-12-17T19:15:43Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "bl0qp3iy1sc2rat1",
+    "submittedAt": "2026-12-17T19:18:42Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "tas40p32el0i8pb8",
+    "submittedAt": "2026-12-17T19:20:14Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "3r67m6mtkzpvtpbz",
+    "submittedAt": "2026-12-17T19:30:50Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "n23rn5ie6ra2vig0",
+    "submittedAt": "2026-12-17T19:31:56Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "CEC TV April 2005 Show",
+    "submittedAt": "2026-12-17T19:38:54Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 76,
+        "del": 77
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 11,
+        "del": 3
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "rilp4h8u6r2one90",
+    "submittedAt": "2026-12-17T19:39:49Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "Super Chuck Summer Show 2005",
+    "submittedAt": "2026-12-17T19:40:54Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 7,
+        "del": 7
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 2,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "09u3r0j203r.avif",
+    "submittedAt": "2026-12-17T19:52:50Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 11,
+        "del": 2
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "09u3r0j203r.avif",
+    "submittedAt": "2026-12-17T19:52:50Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "09u3r0j203r.avif",
+    "submittedAt": "2026-12-17T19:54:37Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      },
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "09u3r0j203r.avif",
+    "submittedAt": "2026-12-17T19:54:37Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "photo.avif",
+        "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "Sonim07",
+    "title": "4iu6cmt1hivijimr",
+    "submittedAt": "2026-12-17T20:24:58Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "CyberSnout",
+    "title": "Chuck E. Cheese Show 1 2026 International Spanish",
+    "submittedAt": "2026-12-17T22:17:46Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 24,
+        "del": 23
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "CyberSnout",
+    "title": "Chuck E. Cheese Show 1 2026 International English",
+    "submittedAt": "2026-12-17T22:18:03Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 6,
+        "del": 2
+      }
+    ]
+  },
+  {
+    "username": "CyberSnout",
+    "title": "Chuck E. Cheese Summer 2026 Show",
+    "submittedAt": "2026-12-17T22:18:47Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 3,
+        "del": 1
       }
     ]
   }

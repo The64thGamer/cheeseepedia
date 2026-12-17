@@ -161,7 +161,7 @@ IMPLIED_TAGS = {
     "B.B. Bubbles (Cabaret)": ["B.B. Bubbles","Pizza Time Theatre","Cyberamics"],
     "The King / King Kat (Lounge)": ["Pizza Time Theatre","Cyberamics"],
     "Helen Henny (Lounge)": ["Helen Henny", "Pizza Time Theatre","Cyberamics"],
-    "Wink (Cyberamic)": ["Pizza Time Theatre","Cyberamics"],
+    "Wink (Animatronic)": ["Pizza Time Theatre","Cyberamics"],
     "Cyberamics": ["Pizza Time Theatre"],
     "Concept Unification Stage (3-Stage)": ["Chuck E. Cheese's","Rock-afire Explosion"],
     "Concept Unification Prototype Stage": ["Chuck E. Cheese's","Rock-afire Explosion"],

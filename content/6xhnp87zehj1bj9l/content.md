@@ -1,4 +1,4 @@
-**Wink (Cyberamic)** is an animatronic figure created by Diversified Designs [1] for ShowBiz Pizza and Chuck E. Cheese's Pizza locations from 1990 to 1998 as a part of Concept Unification, which turned the Rock-Afire Explosion into the Chuck E. Cheese characters. The Wink is an emblem of Chuck E. colored gold and winks at the end of segments or songs. It is on the valence of center stage. The Wink mechanism used the airline from Antioch from the Rock-afire Explosion[2] and was eventually incorporated into the design of multiple Cyberamic stages.[3]
+***Wink (Animatronic)*** is an animatronic figure created by Diversified Designs [1] for ShowBiz Pizza and Chuck E. Cheese's Pizza locations from 1990 to 1998 as a part of Concept Unification, which turned the Rock-Afire Explosion into the Chuck E. Cheese characters. The Wink is an emblem of Chuck E. colored gold and winks at the end of segments or songs. It is on the valence of center stage. The Wink mechanism used the airline from Antioch from the Rock-afire Explosion[2] and was eventually incorporated into the design of multiple Cyberamic stages.[3]
 
 ## History
 
@@ -22,7 +22,7 @@ This version was identical to the 3-Stage Wink, except the entire Wink is painte
 
 The figure features 1 movement in total.
 
-| Movement | Bit # |
-| -------- | ----- |
-|  |
-| Wink (CEC Stages) | 10 |
+| Movement                         | Bit # |
+| -------------------------------- | ----- |
+| Wink (Concept Unification Stage (3-Stage)) | 49    |
+| Wink (CEC Stages)                | 10    |

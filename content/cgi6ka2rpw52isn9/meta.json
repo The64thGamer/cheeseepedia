@@ -1,7 +1,7 @@
 {
   "title": "Chuck E. Cheese Show 1 2026 International English",
   "startDate": "2026-01-00",
-  "endDate": "",
+  "endDate": "2026-03-00",
   "pageThumbnailFile": "Show125Int.avif",
   "contributors": [
     "CyberSnout"
@@ -16,5 +16,9 @@
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

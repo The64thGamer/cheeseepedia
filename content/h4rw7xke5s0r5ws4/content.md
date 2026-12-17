@@ -10,7 +10,7 @@ In the early batches of 1983,a new sculpt for Antioch's cake would made.This cak
 
 Antioch animatronics would continue to be produced up until 1983.The January batch would be the last used inside ShowBiz Pizza restaurants, and would be kept and stored for future openings, while [Creative Engineering] would continue to produce bots until June. Now with a surplus of bots, these would need to be sold to other family entertainment centers.
 
-During [Concept Unification] process,Antioch's mech would not be used for anything,however Antioch's airlines [5] would be used for the [3-Stage Wink (Animatronic)]
+During [Concept Unification] process,Antioch's mech would not be used for anything,however Antioch's airlines [5] would be used for the [Wink (Animatronic)]
 
 ## Design
 
