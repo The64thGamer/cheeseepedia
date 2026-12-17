@@ -152,6 +152,7 @@ function UserPage(props) {
                 </Show>
                 <div>
                   <h1 class="article-title">
+                    <ArticleMetaLine meta={meta} />
                     <Show when={user.url} fallback={username}>
                       <a href={user.url} target="_blank" rel="noopener noreferrer">{username}</a>
                     </Show>
@@ -250,6 +251,7 @@ function renderTaggedList(type, ids, data) {
           </For>
         </div>
       );
+    case 'transcriptions':
     case 'reviews':
     case 'steam comment':
     case 'linkedin post':
@@ -364,6 +366,44 @@ function ArticleTags(props) {
     </Show>
   );
 }
+
+async function lastModified(url) {
+  try {
+    const res = await fetch(url, { method: 'HEAD' });
+    if (!res.ok || res.headers.get('content-length') === '0') return null;
+    const lm = res.headers.get('last-modified');
+    return lm ? formatUtc(new Date(lm).toISOString()) : null;
+  } catch {
+    return null;
+  }
+}
+async function fetchLastUpdated(id) {
+  return (await lastModified(`/content/${id}/content.md`)) ?? (await lastModified(`/content/${id}/meta.json`));
+}
+
+function ArticleMetaLine(props) {
+  const [data] = createResource(async () => {
+    const id = props.meta.folderID ?? await fetchFolderIDFromTitle((props.meta.title || '').trim());
+    const [viewsMap, updated] = await Promise.all([loadViewsMap(), fetchLastUpdated(id)]);
+    return { views: viewsMap[id] || 0, updated };
+  });
+
+  const type = () => props.meta.type || 'Other';
+
+  return (
+    <div class="ArticleMetaLine">
+      <a href={`/?v=cep-solid&page=search&tags=${encodeURIComponent(type())}`}>{type()}</a>
+      <Show when={data()?.updated}>
+        <span>·</span>
+        <span>Last updated {timeAgo(data().updated)}</span>
+      </Show>
+      <span>·</span>
+      <span>👁{(data()?.views ?? 0).toLocaleString()}</span>
+    </div>
+  );
+}
+
+
 
 function ArticleContributors(props) {
   const [list] = createResource(async () => (await loadContributorsByArticle()).get(props.folderID) || []);
@@ -1426,6 +1466,7 @@ export function renderLinkedInPostArticle(meta) {
   return (
     <>
       <h1 class="article-title">{`${account.name} – ${convertStartDate(meta.startDate)}`}</h1>
+      <ArticleMetaLine meta={meta} />
       <EditPageButton folderID={meta.folderID} />
       <div class="ArticleBody type-linkedin-post">
         <div class="LinkedInCard LinkedInArticle fade-in">
@@ -1611,11 +1652,25 @@ export async function renderTwitterPostCard(meta, words = []) {
   );
 }
 
+export async function renderTranscriptionCard(meta, words = []) {
+  const link = meta.folderID ?? await fetchFolderIDFromTitle(meta.title);
+  const md = await fetchContent(link).catch(() => '');
+  return (
+    <div class="TranscriptionCard fade-in">
+      <h2><a href={getFolderPath(link)}>{highlightText(meta.title, words)}</a></h2>
+      <div class="TranscriptionBody" innerHTML={marked.parse(md || '')} />
+    </div>
+  );
+}
+
+
+
 export function renderTwitterPostArticle(meta) {
   const account = twitterAccount(meta);
   return (
     <>
       <h1 class="article-title">{`${account.name} – ${convertStartDate(meta.startDate)}`}</h1>
+      <ArticleMetaLine meta={meta} />
       <EditPageButton folderID={meta.folderID} />
       <div class="ArticleBody type-twitter-post">
         <div class="TwitterCard TwitterArticle fade-in">
@@ -1639,6 +1694,8 @@ export function renderCard(meta, words = []) {
       return renderLinkedInPostCard(meta, words);
     case 'twitter post':
       return renderTwitterPostCard(meta, words);
+        case 'transcriptions':
+      return renderTranscriptionCard(meta, words);
     default:
       return renderStandardCard(meta, words);
   }
@@ -2561,6 +2618,7 @@ export function renderVideoArticle(meta) {
   return (
     <>
       <h1 class="article-title">{meta.title}</h1>
+      <ArticleMetaLine meta={meta} />
       <EditPageButton folderID={meta.folderID} />
       <div class="ArticleBody type-video">
         <VideoEmbed url={meta.pageThumbnailVideo} />
@@ -2647,6 +2705,7 @@ export function renderPhotoArticle(meta) {
   return (
     <>
       <h1 class="article-title">{meta.title}</h1>
+      <ArticleMetaLine meta={meta} />
       <EditPageButton folderID={meta.folderID} />
       <div class="ArticleBody type-photo">
         <div class="ArticlePhoto fade-in type-photo">
@@ -2698,6 +2757,7 @@ export function renderStandardArticle(meta) {
   return (
     <>
       <h1 class="article-title">{meta.title}</h1>
+      <ArticleMetaLine meta={meta} />
       <ArticleTabs meta={meta}>
       <div class="ArticleBody">
         <Show when={(meta.type || '').toLowerCase() !== 'meta'}>

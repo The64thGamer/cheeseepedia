@@ -614,6 +614,26 @@ select{
   padding: 0.25rem;
 }
 
+.ArticleMetaLine{
+	color: color-mix(in srgb, var(--text) 30%, transparent);
+	display: flex;
+	gap: 0.6em;
+	align-items: center;
+	font-size: 0.9em;
+	opacity: 0.85;
+	margin: -0.25em 0 0.5em;
+}
+
+.TranscriptionCard {
+	border: solid;
+	border-color: var(--dark);
+	border-radius: 1rem;
+	padding: 1.5rem;
+	width: 100%;
+	text-align: center;
+}
+
+
 .Nav {
   display: grid;
   grid-template-columns: 1fr 1fr;
