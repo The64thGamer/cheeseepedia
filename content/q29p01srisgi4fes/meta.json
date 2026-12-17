@@ -1,10 +1,11 @@
 {
   "title": "Bella Bunny",
-  "startDate": "",
+  "startDate": "2018-00-00",
   "endDate": "",
   "contributors": [
     "CECMentor",
-    "Capitanyoda20"
+    "Capitanyoda20",
+    "sudo-trans-pony"
   ],
   "citations": [
     "https://www.instagram.com/iamandyhayward/p/C8AYMpUx7IJ/"
@@ -12,5 +13,10 @@
   "type": "Characters",
   "tags": [
     "Chuck E. Cheese's"
-  ]
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "pageThumbnailFile": "8pc3wslc0inkf84g"
 }

@@ -1,8 +1,8 @@
 {
   "title": "Mr. Munch",
-  "startDate": "",
+  "startDate": "1978-00-00",
   "endDate": "",
-  "pageThumbnailFile": "PCAxj87MBMaErxKfhxDC.avif",
+  "pageThumbnailFile": "jlkude32v85l27k3",
   "contributors": [
     "Herzognate",
     "ChuckEPediaIsTheBest!",
@@ -19,5 +19,9 @@
   "type": "Characters",
   "tags": [
     "Pizza Time Theatre"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

@@ -1,8 +1,8 @@
-**Chuck E. Cheese Spring 2026 Show** was released on March 2, 2026 & way played until April 26 2026
+**Chuck E. Cheese Spring 2026 Show** was released on March 2, 2026, and played until April 26, 2026
 
-## Showlist Update 4/24
+## Show list 04/24 Update:
 
-1. Paris Hilton-Paris & Pups-Starkle On
+1. Paris Hilton-Paris & Pups - 'Starkle On'
 2. Chuck E. Cheese - 'Stay Positive'
 3. Dippin' Dots Promo
 4. Chuck E. & Friends - 'Do Re Mi'
@@ -29,7 +29,7 @@
 3. Me & My Friends (Media Navori)
 4. Spring Break Break Dance (Media Navori)
 
-## Showlist Update 3/22
+## Showlist Update 03/22
 
 1. Harlem Globetrotters - 'Ways We Celebrate'
     1. Chuck E. Cheese - 'Stay Positive'
@@ -59,13 +59,12 @@
 3. Me & My Friends (Media Navori)
 4. Spring Break Break Dance (Media Navori)
 
-## Showlist 03/14 & 3/24 Update:
+## Showlist 03/14 & 03/24 Update:
 
-1. Intermission 1
-2. Paris & Pups: Paris Hilton - 'STARKLE ON!'
+1. Paris & Pups: Paris Hilton - 'STARKLE ON!'
     1. Harlem Globetrotters - 'Ways We Celebrate'
     2. Chuck E. Cheese - 'Stay Positive'
-    3. Dippin' Dots Edit-I Want My Dipin Dots (2024)
+    3. Dippin' Dots Edit - 'I Want My Dippin' Dots' (2024)
     4. Chuck E. & Friends - 'Do Re Mi'
     5. KIDZ BOP Kids - 'Golden' (ASL)
     6. Bella B. & Chuck E. - 'Bella's Garden'
@@ -94,7 +93,7 @@
 ## Showlist 03/03 Update:
 
 1. Intermission 1
-2. Paris & Pups-Starkle On
+2.  Paris & Pups-Starkle On
     1. Harlem Globetrotters - 'Ways We Celebrate'
     2. Chuck E. Cheese - 'Stay Positive'
     3. Chuck E. & Friends - 'Do Re Mi'
@@ -133,7 +132,7 @@
     5. Chuck E. Cheese - 'The Snail Band Marching Band'
     6. Bella B. & Chuck E. - 'Bella's Garden'
     7. Jasper T. Jowls - 'This Friendship Ain't No Accident'
-    8. Chuck E Cheese-ASL Water Buffalo
+    8. Chuck E. Cheese - 'ASL Water Buffalo'
     9. Helen Henny - 'Disco Dancing Dinosaur Party'
     10. Chuck E. & Helen - 'I Dare You Not to Laugh'
     11. KIDZ BOP Kids - 'DeBÍ TiRAR MáS FOToS'

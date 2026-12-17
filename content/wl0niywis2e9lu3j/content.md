@@ -1,9 +1,9 @@
 **Chuck E. Cheese Legacy Spring 2026 Show** was released on March 2, 2026 & played until April 26 2026
 
-## Showlist 04/24 update
+## Show list 04/24 Update:
 
 1. Intermission 1
-    1. Harlem Globetrotters-Ways We Celebrate
+    1. Harlem Globetrotters - 'Ways We Celebrate'
     2. Chuck E. Cheese - 'Stay Positive'
     3. Dippin' Dots Promo
     4. Chuck E. & Friends - 'Do Re Mi'
@@ -11,7 +11,7 @@
     1. Chuck E. & Friends - 'Most Perfect Day'
 3. Intermission 2
     1. KIDZ BOP Kids - 'Golden' (ASL)
-    2. Chuck E Cheese & Friends-Bubble Bubble Pop
+    2. Chuck E. Cheese & Friends- 'Bubble Bubble Pop'
     3. Bella B. & Chuck E. - 'Bella's Garden'
     4. Jasper T. Jowls - 'This Friendship Ain't No Accident'
     5. Chuck E. & Friends - 'Water Buffalo' (ASL)
@@ -273,6 +273,6 @@
 
 1. 03/03 Update - Chuck E. Cheese - 'The Snail Band Marching Band', Chuck E. & Friends - 'Just Like This', Chuck E. Cheese Silly Song - 'Unicorn, Unicorn!', Chuck E. Cheese - 'Rainbow Hamster Family', Chuck E. Cheese - 'Dancin' Kitten', Pasqually The Chef - 'It's The 70's', Chuck E. & Friends - 'Let's Have a Party' (DJ Munch Remix), Chuck E. & Friends - 'Crochet All Day', Chuck E. Cheese - 'Where do the Socks Go?', and Chuck E. Cheese Partymobile Sing-Along - 'Me & My Friends' are removed. Chuck E. & Friends - 'Do Re Mi', Helen & Bella B. - 'Baliando' (2023), and Chuck E. & Friends - 'Water Buffalo' (ASL) are added as an intermission. Chuck E. & Friends - 'Do Re Mi' is replaced with Chuck E. & Friends - 'Most Perfect Day', Bella B. & Helen - 'Bailando' (2018) is replaced with Chuck E. Cheese - 'Let's Have a Party', and Helen & Bella B. - 'Baliando' (2018) Fireable is replaced with Helen & Bella B. - 'Baliando' (2023).
 2. 03/14 Update - Dippin' Dots Promo is added.
-3. 3/22-Paris & Pups-Starkle On Removal
-4. 3/24-Paris & Pups-Starkle On added back (same schedule as 3/14)
-5. 4/24-Chuck E & Friends-“Bubble Bubble Pop” moved to after Kidzbop Kids-ASL “Golden”
+3. 3/22-Paris & Pups - 'Starkle On Removal
+4. 3/24-Paris & Pups - 'Starkle On added back' (same schedule as 3/14)
+5. 4/24-Chuck E & Friends- 'Bubble Bubble Pop' moved to after Kidzbop Kids-ASL 'Golden'

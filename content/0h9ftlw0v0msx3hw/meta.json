@@ -1,11 +1,12 @@
 {
   "title": "Dook Larue",
-  "startDate": "",
+  "startDate": "1980-00-00",
   "endDate": "",
   "contributors": [
     "CECMentor",
     "Kathydra",
-    "Gorillaman2"
+    "Gorillaman2",
+    "sudo-trans-pony"
   ],
   "citations": [
     "https://www.showbizpizza.com/info/documents/spp/spp_81_name-changes.pdf",
@@ -15,5 +16,9 @@
   "tags": [
     "ShowBiz Pizza Place"
   ],
-  "pageThumbnailFile": "1pegpdmp1lnwkedc"
+  "pageThumbnailFile": "6l6yt97hx8d07464",
+  "latitudeLongitude": [
+    "",
+    ""
+  ]
 }

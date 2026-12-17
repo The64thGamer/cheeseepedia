@@ -1,10 +1,11 @@
 {
   "title": "Fatz Geronimo",
-  "startDate": "",
+  "startDate": "1980-00-00",
   "endDate": "",
   "contributors": [
     "CECMentor",
-    "Livelycheese"
+    "Livelycheese",
+    "sudo-trans-pony"
   ],
   "citations": [
     "<a href=\"https://youtu.be/HW5lq2LlXCU?si=rD9JeqZhqiBW6Bwu&t=192\">https://youtu.be/HW5lq2LlXCU?si=rD9JeqZhqiBW6Bwu&t=192</a>"
@@ -13,5 +14,9 @@
   "tags": [
     "ShowBiz Pizza Place"
   ],
-  "pageThumbnailFile": "s6flgusyld3xxm5c"
+  "pageThumbnailFile": "ygyd0oh8v38m2dxr",
+  "latitudeLongitude": [
+    "",
+    ""
+  ]
 }

@@ -4,12 +4,17 @@
   "pageThumbnailFile": "6lrknutf2i7d1yt9",
   "pageThumbnailVideo": "",
   "downloadLinks": [],
-  "citations": [],
-  "tags": [
-    "The Looney Tunes Revue"
+  "citations": [
+    "https://docs.google.com/spreadsheets/d/1JgSskwR4lyL_GcrlmelRL-zz3VvMgJbjM-ZydsmFuX8/htmlview",
+    "https://www.facebook.com/groups/284165928718566/posts/901964570272029/",
+    "https://www.youtube.com/watch?v=6UBixP48GtI"
   ],
-  "startDate": "0000-00-00",
-  "endDate": "0000-00-00",
+  "tags": [
+    "The Looney Tunes Revue",
+    "Gadgets"
+  ],
+  "startDate": "1981-00-00",
+  "endDate": "2026-00-00",
   "recommend": false,
   "latitudeLongitude": [
     "",
@@ -25,6 +30,7 @@
   "attractions": [],
   "showtapeFormats": [],
   "contributors": [
-    "sudo-trans-pony"
+    "sudo-trans-pony",
+    "bluefaceproductions"
   ]
 }

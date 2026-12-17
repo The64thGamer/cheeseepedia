@@ -39,9 +39,15 @@
   ],
   "attractions": [
     {
-      "n": "SkyTubes",
+      "n": "Chuck E. Cheese's Tinker Towers",
       "s": "1998-00-00",
       "e": "2002-10-00"
+    },
+    {
+      "n": "SkyTubes",
+      "desc": "",
+      "s": "1998-00-00",
+      "e": "0000-00-00"
     }
   ],
   "sqft": "",
@@ -51,7 +57,8 @@
   ],
   "citations": [],
   "contributors": [
-    "ThatRockHistorian76"
+    "ThatRockHistorian76",
+    "Getretrofit"
   ],
   "downloadLinks": [],
   "pageThumbnailFile": "ziojPIB3XWH8z9vSYsTc.avif",
