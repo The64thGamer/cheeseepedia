@@ -2,7 +2,7 @@
 
 ## Stages
 
-When the store opened in 2006, it featured a Studio C Beta stage with a [Chuck E Cheese 16m (Animatronic)]. By 2013, the animatronic would have its outfit replaced with the Rockstar outfit. This would remain this way until the store's remodel; when the store received 2.0, the stage's backdrop was removed first(1) before the entire stage's eventual removal by mid-July 2019.
+When the store opened in 2006, it featured a Studio C Beta stage with a [Chuck E. Cheese 16m (Animatronic)]. By 2013, the animatronic would have its outfit replaced with the Rockstar outfit. This would remain this way until the store's remodel; when the store received 2.0, the stage's backdrop was removed first(1) before the entire stage's eventual removal by mid-July 2019.
 
 ## History
 

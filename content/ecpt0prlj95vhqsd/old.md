@@ -4,7 +4,7 @@
 
 ##### = Opening
 
-= In June 2003, almost 20 years after the Bayamón Pizza Time Theater in Santa Rosa Plaza opened in November/December of 1983, a brand-new CEC opened in Bayamón, this time located at the then-recently built Rexville Town Center under a completely different franchisee than the one that opened the PTTs in San Juan and Bayamón back in 1983. The store opened with the Cool Chuck remodel, which contained poster withs from mostly 1998-2001, as well as some posters from 1993-1995, and a Studio C Beta which included a [Chuck E Cheese 16m (Animatronic)] produced by Garner Holt Productions that was just starting to roll out to new stores.
+= In June 2003, almost 20 years after the Bayamón Pizza Time Theater in Santa Rosa Plaza opened in November/December of 1983, a brand-new CEC opened in Bayamón, this time located at the then-recently built Rexville Town Center under a completely different franchisee than the one that opened the PTTs in San Juan and Bayamón back in 1983. The store opened with the Cool Chuck remodel, which contained poster withs from mostly 1998-2001, as well as some posters from 1993-1995, and a Studio C Beta which included a [Chuck E. Cheese 16m (Animatronic)] produced by Garner Holt Productions that was just starting to roll out to new stores.
 
 ##### = 2000s
 

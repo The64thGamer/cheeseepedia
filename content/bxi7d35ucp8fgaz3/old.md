@@ -2,7 +2,7 @@
 
 ## Stages
 
-This location was the second to last Studio C Beta to be installed with a [Chuck E Cheese 32m (Animatronic)] and was also speculated to have the oldest Studio C Animatronic on a Studio C Beta. The Chuck E. Cheese Animatronic was installed incorrectly with many movements reversed or hooked up to the wrong valve, making the eyelids being stuck upwards and for the head to be stuck tilted for years. The Show itself was updated at some point from 2017 to 2020 to have LED lighting; at the same time, new fur arms, jeans, feet, and small miscellaneous repairs for the Chuck E. Animatronic.
+This location was the second to last Studio C Beta to be installed with a [Chuck E. Cheese 32m (Animatronic)] and was also speculated to have the oldest Studio C Animatronic on a Studio C Beta. The Chuck E. Cheese Animatronic was installed incorrectly with many movements reversed or hooked up to the wrong valve, making the eyelids being stuck upwards and for the head to be stuck tilted for years. The Show itself was updated at some point from 2017 to 2020 to have LED lighting; at the same time, new fur arms, jeans, feet, and small miscellaneous repairs for the Chuck E. Animatronic.
 
 ## History
 

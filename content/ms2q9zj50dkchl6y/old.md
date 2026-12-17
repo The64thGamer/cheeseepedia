@@ -1,4 +1,4 @@
-***Nanuet, NY (250 West Route 59), Store #849*** is a Chuck E. Cheese's that opened on December 20th, 2003 with a [Studio C Beta] [Chuck E Cheese 16m (Animatronic)], and is still open to this day. This store is one of the 5 stores selected for the [CEC Legacy Locations], planning to keep its animatronic stage even after its [CEC 2.0 Remodel Program]
+***Nanuet, NY (250 West Route 59), Store #849*** is a Chuck E. Cheese's that opened on December 20th, 2003 with a [Studio C Beta] [Chuck E. Cheese 16m (Animatronic)], and is still open to this day. This store is one of the 5 stores selected for the [CEC Legacy Locations], planning to keep its animatronic stage even after its [CEC 2.0 Remodel Program]
 
 ## History
 
@@ -13,7 +13,7 @@ This store opened housing a Studio C Beta (Beta) with a 16 movement Garner Holt 
 |                                                            |               |                                                                      |
 |------------------------------------------------------------|---------------|----------------------------------------------------------------------|
 | Animatronic                                                | Serial Number | Whereabouts                                                          |
-| [Chuck E Cheese 16m (Animatronic)] | Unknown       | In store; Replaced by another 16m animatronic from SPT Distrubition. |
+| [Chuck E. Cheese 16m (Animatronic)] | Unknown       | In store; Replaced by another 16m animatronic from SPT Distrubition. |
 | [Pizza Time Clock (Animatronic)]   | Unknown       | In store.                                                            |
 
 ## Videos

@@ -1,0 +1,28 @@
+**Wink (Cyberamic)** is an animatronic figure created by Diversified Designs [1] for ShowBiz Pizza and Chuck E. Cheese's Pizza locations from 1990 to 1998 as a part of Concept Unification, which turned the Rock-Afire Explosion into the Chuck E. Cheese characters. The Wink is an emblem of Chuck E. colored gold and winks at the end of segments or songs. It is on the valence of center stage. The Wink mechanism used the airline from Antioch from the Rock-afire Explosion[2] and was eventually incorporated into the design of multiple Cyberamic stages.[3]
+
+## History
+
+The Wink debuted with the Concept Unification retrofit in 1990.[4] The ribbons next to the Chuck E. head originally read 'In Pizza We Trust' but complaints were given about the phrase regarding religion and the actual phrase 'In God We Trust' so existing winks with this phrase were retrofitted just to have red and white ribbons covering up the offending phrase starting in 1992. [5] Some stores did not cover 'In Pizza We Trust' with the red and white ribbons. Starting in 1992 CEC would produce a smaller variant of the wink which would most commonly be installed on 2-Stages and 1-Stages. Winks reused on the Concept Unification Stage (3-Stage) In 2023 the wink would appear on the promotional poster for Northridge, CA Legacy Grand Re-Opening featuring the red and white stripes.[6] Then in 2024, the wink would again appear on the promotional poster for Charlotte, North Carolina (Pineville) featuring the 'In Pizza We Trust' text instead of the red and white ribbon design. [7] This would be the first time CEC would ever reference the 'In Pizza We Trust' text since 1992.
+
+## Design
+
+### 1990 Wink
+
+The first version of the Wink features Chuck E. Cheese’s head in the center (who winks his left eye), the words "In Pizza We Trust" across the top, and two stars on each side. Below his head reads "Chuck E. Cheese". There is also a TM symbol under the "We" portion. This version was manufactured from 1990 to 1992. Afterward, many locations would cover the "In Pizza We Trust" text with white and red striped covers similar to the 1992 version. [8]
+
+### 1992 Wink
+
+The second version of the Wink has white and red stripes in place of the "In Pizza We Trust" text, only one star on each side, and no "Chuck E. Cheese" text. This version was manufactured from 1992 to 1998. [9]
+
+### Colored Wink
+
+This version was identical to the 3-Stage Wink, except the entire Wink is painted in unique colors. The store's techs did these, meaning CEC Entertainment did not officially produce them. The stores that had painted winks were in [Mobile, AL (710 Downtowner Loop)],[10] [Birmingham, AL (9325 Parkway East)], [11] and [Huntsville, AL (1220 Jordan Lane)][12] . After the closure of Birmingham (Roebuck) in November 2007, their Wink was sent to the [Madison, TN (2070 Gallatin Pike)] location. On March 26, 2023, Huntsville, AL would remove its 3-Stage which included its Colored Wink, making them now extinct. Some stores also did minor paint jobs to the wink. That being painting the derby red. The known stores are [Chesapeake, VA (1528 Sam's Circle)],[13] and [Tallahassee, FL (2810 Sharer Rd)], [14]. Tallahassee, FL would remove its 3-Stage which included the 1992 wink with a colored hat this would be the last. It was removed during their 2.0 remodel on May 5, 2024. On June 26, 2025 [Chesapeake, VA (1528 Sam's Circle)] wink would appear at the Kansas City, MO Chuck's Arcade location being installed on the wall featuring older artwork. [15]
+
+## Movements
+
+The figure features 1 movement in total.
+
+| Movement | Bit # |
+| -------- | ----- |
+|  |
+| Wink (CEC Stages) | 10 |

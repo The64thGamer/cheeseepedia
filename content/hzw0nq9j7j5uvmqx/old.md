@@ -2,7 +2,7 @@
 
 ## Stages
 
-When the store opened, they had a Studio C Beta, 16m which they still have to this day. When they opened, the store's [Chuck E Cheese 16m (Animatronic)] had the Cool Chuck outfit with the Shirt, Khaki Shorts, and Red Cap. In around the Early-Mid 2010's, Garland replaced Chuck's outfit with the Avenger outfit. In 2013, Chuck's cap was removed. In the Mid 2010's, Chuck's Avenger shorts were replaced with the Rockstar Jeans. This the last of two Garland locations to have an animatronic show.
+When the store opened, they had a Studio C Beta, 16m which they still have to this day. When they opened, the store's [Chuck E. Cheese 16m (Animatronic)] had the Cool Chuck outfit with the Shirt, Khaki Shorts, and Red Cap. In around the Early-Mid 2010's, Garland replaced Chuck's outfit with the Avenger outfit. In 2013, Chuck's cap was removed. In the Mid 2010's, Chuck's Avenger shorts were replaced with the Rockstar Jeans. This the last of two Garland locations to have an animatronic show.
 
 ## History
 

@@ -2,7 +2,7 @@
 
 ## Stages and Animatronics
 
-Largo opened with a Studio C Beta [Chuck E Cheese 16m (Animatronic)]. It received the 2.0 remodel in 2023.
+Largo opened with a Studio C Beta [Chuck E. Cheese 16m (Animatronic)]. It received the 2.0 remodel in 2023.
 
 ## History
 

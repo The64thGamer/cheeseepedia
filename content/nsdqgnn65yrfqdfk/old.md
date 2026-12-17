@@ -2,7 +2,7 @@
 
 ## Stage
 
-When the store first opened, it featured a [Studio C Beta] stage with a [Chuck E Cheese 16m (Animatronic)]. The bot would have its cap removed around September 2013. It also had its left ear torn off sometime around Summer 2021, being repaired weeks later. The bolts of the bot's head also broke sometime in March 2022, causing the bot's head to spin around continuously during its head movements, which would later be fixed months later. The show would go into Random Movements mode in September 2022 as a result of the [Chuck E Cheese Halloween Boo-Tacular 2022 Show], which used the [Navori System] that resulted in excluding programming signals for Studio C stages. The stage would eventually be removed in February 2023 in favor of the store receiving the 2.0 remodel.
+When the store first opened, it featured a [Studio C Beta] stage with a [Chuck E. Cheese 16m (Animatronic)]. The bot would have its cap removed around September 2013. It also had its left ear torn off sometime around Summer 2021, being repaired weeks later. The bolts of the bot's head also broke sometime in March 2022, causing the bot's head to spin around continuously during its head movements, which would later be fixed months later. The show would go into Random Movements mode in September 2022 as a result of the [Chuck E Cheese Halloween Boo-Tacular 2022 Show], which used the [Navori System] that resulted in excluding programming signals for Studio C stages. The stage would eventually be removed in February 2023 in favor of the store receiving the 2.0 remodel.
 
 ## History
 

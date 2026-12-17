@@ -2,7 +2,7 @@
 
 ## Stage
 
-This store opened with a [Studio C Cappa] stage with a [Chuck E Cheese 16m (Animatronic)].
+This store opened with a [Studio C Cappa] stage with a [Chuck E. Cheese 16m (Animatronic)].
 
 ## History
 

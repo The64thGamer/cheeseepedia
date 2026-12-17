@@ -8,7 +8,7 @@ The entire shopping center that Chuck E. Cheese currently occupies was originall
 
 ### Opening as CEC
 
-On December 16th, 1999, this store had opened their doors with the 1999 Remodel and Studio C Alpha stage with a [Chuck E Cheese 32m (Animatronic)].
+On December 16th, 1999, this store had opened their doors with the 1999 Remodel and Studio C Alpha stage with a [Chuck E. Cheese 32m (Animatronic)].
 
 ### 2005 Update
 

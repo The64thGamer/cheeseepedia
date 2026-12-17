@@ -97,6 +97,87 @@ FAN_CHANNELS = [
     "@JonnyBlox"
 ]
 
+IMPLIED_TAGS = {
+    "Billy Bob (Animatronic)": ["Billy Bob","Creative Engineering","Rock-afire Explosion"],
+    "Mini Billy Bob (Animatronic)": ["Mini Billy Bob","Billy Bob","Creative Engineering","Rock-afire Explosion"],
+    "Uncle Klunk (Animatronic)": ["Uncle Klunk","Creative Engineering","Rock-afire Explosion"],
+    "Looney Bird (Animatronic)": ["Looney Bird","Creative Engineering","Rock-afire Explosion"],
+    "Choo Choo (Animatronic)": ["Choo Choo","Creative Engineering","Rock-afire Explosion"],
+    "Antioch (Animatronic)": ["Antioch","Creative Engineering","Rock-afire Explosion"],
+    "Billy Bob (Mijjin)": ["Billy Bob","Creative Engineering","New Rock-afire Explosion"],
+    "Sun (Animatronic)": ["Sun","Creative Engineering","Rock-afire Explosion"],
+    "Dook Larue (Mijjin)": ["Dook Larue","Creative Engineering","New Rock-afire Explosion"],
+    "Fatz Geronimo (Mijjin)": ["Fatz Geronimo","Creative Engineering","New Rock-afire Explosion"],
+    "Mijjinator (Mijjin)": ["Mijjinator","Creative Engineering","New Rock-afire Explosion"],
+    "Moon (Animatronic)": ["Moon","Creative Engineering","Rock-afire Explosion"],
+    "Looney Bird Labratory (Mijjin)": ["Looney Bird","Creative Engineering","New Rock-afire Explosion"],
+    "Beach Bear (Mijjin)": ["Beach Bear","Creative Engineering","New Rock-afire Explosion"],
+    "Looney Bird Interactive (Mijjin)": ["Looney Bird","Creative Engineering","New Rock-afire Explosion"],
+    "Looney Bird Window (Mijjin)": ["Looney Bird","Creative Engineering","New Rock-afire Explosion"],
+    "Mitzi Mozzarella (Mijjin)": ["Mitzi Mozzarella","Creative Engineering","New Rock-afire Explosion"],
+    "Billy Bob (Early Mijjin)": ["Billy Bob","Creative Engineering","New Rock-afire Explosion"],
+    "Beach Bear (Animatronic)": ["Beach Bear","Creative Engineering","Rock-afire Explosion"],
+    "Rolfe Dewolfe & Earl Schmerle (Animatronic)": ["Rolfe Dewolfe","Earl Schmerle","Creative Engineering","Rock-afire Explosion"],
+    "Dook Larue (Animatronic)": ["Dook Larue","Creative Engineering","Rock-afire Explosion"],
+    "Fatz Geronimo (Animatronic)": ["Fatz Geronimo","Creative Engineering","Rock-afire Explosion"],
+    "Yogi Bear (Animatronic)": ["ShowBiz Pizza Place","Creative Engineering","Rock-afire Explosion"],
+    "2nd Generation Beach Bear Prototype (Animatronic)": ["Beach Bear","Creative Engineering","Rock-afire Explosion"],
+    "Click / Murray D. Bird (Animatronic)": ["Click / Murray D. Bird","Creative Engineering","Rock-afire Explosion"],
+    "Statue of Liberty (Animatronic)": ["ShowBiz Pizza Place","Classic Stage","Creative Engineering","Rock-afire Explosion"],
+    "Mitzi Mozzarella (Animatronic)": ["Mitzi Mozzarella","Creative Engineering","Rock-afire Explosion"],
+    "AAM Chuck E. Cheese (Animatronic)": ["Chuck E. Cheese's","Chuck E. Cheese","Animation World","Awesome Adventure Machine"],
+    "Chuck E. Cheese 16m (Animatronic)": ["Chuck E. Cheese","Chuck E. Cheese's","Studio C"],
+    "Chuck E. Cheese 32m (Animatronic)": ["Chuck E. Cheese","Chuck E. Cheese's","Studio C"],
+    "Chuck E. Cheese 32/16m Hybrid (Animatronic)": ["Chuck E. Cheese","Chuck E. Cheese's","Studio C"],
+    "Chuck E. Cheese (Cyberamic)": ["Chuck E. Cheese","Pizza Time Theatre","Cyberamics"],
+    "Guest Star / Helen Henny (Cyberamic)": ["Pizza Time Theatre","Cyberamics"],
+    "Mr. Munch (Cyberamic)": ["Mr. Munch","Pizza Time Theatre","Cyberamics"],
+    "Pasqually (Cyberamic)": ["Pasqually","Pizza Time Theatre","Cyberamics"],
+    "Jasper T. Jowls (Cyberamic)": ["Jasper T. Jowls","Pizza Time Theatre","Cyberamics"],
+    "Warblettes (Cyberamic)": ["Warblettes","Pizza Time Theatre","Cyberamics"],
+    "Drum Board (Cyberamic)": ["Pizza Time Theatre","Cyberamics"],
+    "Clapper Board (Cyberamic)": ["Pizza Time Theatre","Cyberamics"],
+    "Flag Wavers (Cyberamic)": ["Pizza Time Theatre","Cyberamics"],
+    "Singing Flowers (Cyberamic)": ["Pizza Time Theatre","Cyberamics"],
+    "Dolli Dimples (Cabaret)": ["Dolli Dimples","Pizza Time Theatre","Cyberamics"],
+    "Artie Antlers (Cabaret)": ["Artie Antlers","Pizza Time Theatre","Cyberamics"],
+    "B.B. Bubbles (Cabaret)": ["B.B. Bubbles","Pizza Time Theatre","Cyberamics"],
+    "The King / King Kat (Lounge)": ["Pizza Time Theatre","Cyberamics"],
+    "Helen Henny (Lounge)": ["Helen Henny", "Pizza Time Theatre","Cyberamics"],
+    "Wink (Cyberamic)": ["Pizza Time Theatre","Cyberamics"],
+    "Cyberamics": ["Pizza Time Theatre"],
+    "Concept Unification Stage (3-Stage)": ["Chuck E. Cheese's","Rock-afire Explosion"],
+    "Concept Unification Prototype Stage": ["Chuck E. Cheese's","Rock-afire Explosion"],
+    "Concept Unification 1-Stage": ["Chuck E. Cheese's","Rock-afire Explosion"],
+    "2-Stage": ["Chuck E. Cheese's","Cyberamics"],
+    "1-Stage": ["Chuck E. Cheese's","Cyberamics"],
+    "Studio C Alpha": ["Chuck E. Cheese's","Studio C"],
+    "Studio C Beta": ["Chuck E. Cheese's","Studio C"],
+    "Studio C Beta Prototype": ["Chuck E. Cheese's","Studio C"],
+    "Studio C Cappa": ["Chuck E. Cheese's","Studio C"],
+    "CU Beta 16M": ["Chuck E. Cheese's","Studio C"],
+    "Studio C Cappa Prototype": ["Chuck E. Cheese's","Studio C"],
+    "Circles of Light": ["Chuck E. Cheese's","Studio C"],
+    "Galaxy Stage": ["Chuck E. Cheese's","Studio C"],
+    "Star Stage": ["Chuck E. Cheese's","Studio C"],
+    "Chuck E. Live Stage (Dance Floor)": ["Chuck E. Cheese's","CEC 2.0 Remodel Program"],
+    "Video Wall": ["Chuck E. Cheese's","CEC 2.0 Remodel Program"],
+    "Road Stage": ["Chuck E. Cheese's","Cyberamics"],
+    "Balcony Stage": ["Pizza Time Theatre","Cyberamics"],
+    "Portrait / Shelf Stage": ["Pizza Time Theatre"],
+    "Chuck E.'s House (Rocker Stage)": ["Pizza Time Theatre","Cyberamics"],
+    "Chuck E.'s House (Rocker Stage)": ["Pizza Time Theatre","Cyberamics"],
+    "Classic Stage": ["Rock-afire Explosion","Creative Engineering"],
+    "ShowBiz Pizza Campground": ["Rock-afire Explosion","Creative Engineering","ShowBiz Pizza Place"],
+    "Mini Stage": ["Rock-afire Explosion","Creative Engineering","ShowBiz Pizza Place"],
+    "Yogi Bear Stage": ["Rock-afire Explosion","Creative Engineering","ShowBiz Pizza Place"],
+    "Magic Stage Prototype": ["Rock-afire Explosion","Creative Engineering","ShowBiz Pizza Place"],
+    "Country Stage": ["Rock-afire Explosion","Creative Engineering","ShowBiz Pizza Place"],
+    "Bear-A-Dice Stage": ["Rock-afire Explosion","Creative Engineering"],
+    "Rock-afire Explosion": ["Creative Engineering"],
+    
+}
+
 LINKEDIN_ACCOUNTS = [
     ("company/chuck-e-cheese", "Chuck E. Cheese LinkedIn Account"),
     ("company/chuckecheesecl", "Chuck E. Cheese Chile LinkedIn Account"),
@@ -398,6 +479,9 @@ def main():
     copy_search_worker()
     step("Channel handles", 50)
     fill_video_channel_handles(articles)
+
+    step("Checking for Forced Tags", 55)
+    apply_implied_tags(articles)
 
     step("Building indexes", 60)
     title_to_id = build_title_to_id_map(articles)
@@ -3338,6 +3422,27 @@ def add_twitter_posts():
     except (KeyboardInterrupt, EOFError):
         print(yellow("\nStopped."))
     print(f"{green('Twitter/X'.ljust(10))} {tally((totals['posts'], 'posts'), (totals['photos'], 'photo pages'))}")
+
+def apply_implied_tags(articles):
+    changed = []
+    for a in articles:
+        meta = a["meta"]
+        tags = meta.get("tags")
+        if not isinstance(tags, list):
+            continue
+        lowered = {str(t).strip().lower() for t in tags}
+        add = []
+        for tag in tags:
+            for implied in IMPLIED_TAGS.get(str(tag).strip(), []):
+                if implied.lower() in lowered or any(implied.lower() == x.lower() for x in add):
+                    continue
+                add.append(implied)
+        if add:
+            meta["tags"] = tags + add
+            changed.append(a)
+            change("Implied", a["id"], ", ".join(add), yellow)
+    with ThreadPoolExecutor(max_workers=IO_WORKERS) as executor:
+        list(executor.map(write_meta, changed))
 
 
 def run_solid_build():

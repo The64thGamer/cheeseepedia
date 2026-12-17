@@ -2,7 +2,7 @@
 
 ## Stages
 
-As the location was being planned in 2011, it was originally going to house a [Studio C Beta]. But ever since it was pushed back it eventually got a [Circles of Light] show with a [Chuck E Cheese 16m (Animatronic)].
+As the location was being planned in 2011, it was originally going to house a [Studio C Beta]. But ever since it was pushed back it eventually got a [Circles of Light] show with a [Chuck E. Cheese 16m (Animatronic)].
 
 ## History
 

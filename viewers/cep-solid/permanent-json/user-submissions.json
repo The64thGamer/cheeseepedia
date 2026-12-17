@@ -1,108 +1,6 @@
 [
   {
     "username": "Getretrofit",
-    "title": "r3un88enkde0qw32",
-    "submittedAt": "2026-12-13T09:06:42Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "rqldx62p401nrrhx",
-    "submittedAt": "2026-12-13T09:07:00Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 3,
-        "del": 2
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "rqldx62p401nrrhx",
-    "submittedAt": "2026-12-13T09:07:00Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "spmqxphrnfi8paz6",
-    "submittedAt": "2026-12-13T09:07:33Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 3,
-        "del": 2
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "spmqxphrnfi8paz6",
-    "submittedAt": "2026-12-13T09:07:33Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "txfqp8mqjwnsym08",
-    "submittedAt": "2026-12-13T09:07:46Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 3,
-        "del": 2
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "txfqp8mqjwnsym08",
-    "submittedAt": "2026-12-13T09:07:46Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
     "title": "HOFwoSIS5WHpvuEPBeVU.avif",
     "submittedAt": "2026-12-13T09:08:04Z",
     "accepted": true,
@@ -5567,6 +5465,142 @@
         "name": "meta.json",
         "status": "modified",
         "add": 9,
+        "del": 3
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Cyberamics",
+    "submittedAt": "2026-12-17T09:16:12Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 6,
+        "del": 2
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "pbnpdj7q14mspo17",
+    "submittedAt": "2026-12-17T09:20:21Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Clapper Board (Cyberamic)",
+    "submittedAt": "2026-12-17T09:20:21Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Wink (Cyberamic)",
+    "submittedAt": "2026-12-17T09:26:51Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 28,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 20,
+        "del": 40
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "51aq1f2bxodykm5e",
+    "submittedAt": "2026-12-17T09:38:08Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "B.B. Bubbles",
+    "submittedAt": "2026-12-17T09:38:08Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 31,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Pasqually (Cyberamic)",
+    "submittedAt": "2026-12-17T09:58:08Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 8,
         "del": 3
       }
     ]
