@@ -192,7 +192,10 @@ IMPLIED_TAGS = {
     "Country Stage": ["Rock-afire Explosion","Creative Engineering","ShowBiz Pizza Place"],
     "Bear-A-Dice Stage": ["Rock-afire Explosion","Creative Engineering"],
     "Rock-afire Explosion": ["Creative Engineering"],
-    
+    "Peter Piper Pizza 2.0 Remodel Program": ["Peter Piper Pizza"],
+    "CEC Adventure World 2.0 Remodel": ["Chuck E. Cheese Adventure World"],
+    "Gemini Remodel": ["Chuck E. Cheese's"],
+    "CEC 2.0 Remodel Program": ["Chuck E. Cheese's"],
 }
 
 LINKEDIN_ACCOUNTS = [
