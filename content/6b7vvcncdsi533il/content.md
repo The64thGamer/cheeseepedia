@@ -65,14 +65,14 @@ This update contained a provision for initiating an alternate show schedule at a
     1. CEC TV ID - 'Skeeball'
     2. Snowboarding
     3. Coke Spot
-    4. Chillout - Arctic Life
+    4. Chillout - 'Icebergs'
 3. **Segment 2**
     1. 'Pollution Is Crazy' (parody of ['She Drives Me Crazy'](https://en.wikipedia.org/wiki/She_Drives_Me_Crazy))
     2. 'Opposite Day'
 4. **Intermission 2**
     1. CEC TV ID - 'Bubble Kids'
     2. Jonas Brothers: 'Love Bug'
-    3. Chillout - Landscapes
+    3. Chillout - 'Landscapes'
     4. The Announcer
 5. **Segment 3**
     1. ['Girls Just Wanna Have Fun'](https://en.wikipedia.org/wiki/Girls_Just_Want_to_Have_Fun)
@@ -88,7 +88,7 @@ This update contained a provision for initiating an alternate show schedule at a
 8. **Intermission 4**
     1. CEC TV ID - 'Sports'
     2. Cloudy With A Chance of Meatballs
-    3. Chillout - Fish
+    3. Chillout - 'Underwater'
     4. PBS Kids
 
 ## Existing Stage Schedule
@@ -127,21 +127,21 @@ This update contained a provision for initiating an alternate show schedule at a
     2. Bday Promo
     3. Chuck E.'s Big Bowling Date
     4. PBS Kids
-    5. Chillout - Fish
+    5. Chillout - 'Underwater'
 
 ## Live Shows:
 
 * BDAY 10 Program
 * BDAY 10 Training
-* Bingo
-* Dancin' All Night Long
+* BINGO
 * Happy & You Know It
-* Havin' A Party
+* Havin' A Party 2001
 * Jumpin'
-* Chuck E. March
-* Chuck E. Says
-* Chuck E. Shuffle
+* Chuck E. March 2001
+* Chuck E. Says 2002
+* Chuck E. Shuffle 2006
 * Storytime w/ Chuck E.
+* Dancin' All Night Long (Existing Stages)
 
 ## Production
 
@@ -149,8 +149,8 @@ This update contained a provision for initiating an alternate show schedule at a
 
 ## Trivia:
 
-* This was the only show to use the AM/PM format on Studio C. In April 2010 the system was updated to remove the AM/PM feature but kept the clock on the panel.
+* This is the only show to use the AM/PM format on Studio C. In April 2010 the system was updated to remove the AM/PM feature but kept the clock on the panel.
 * Jonas Brothers: 'Love Bug' appears twice on show DVDs for all stage types, with one version being glitched. This glitched version is skipped by the DVDs.
 * 'Free Ride' has been re-edited with a vintage filter placed over it. 'Disco Inferno' has also been edited, with it now featuring each character's name at the beginning of the song.
 * Trivia, Charlie Rockit - 'Cooler Downer' and Chuck E.'s Zoo View are reused from [Let The Good Times Roll], Chuck E.'s Big Bowling Date is reused from [September '94], The Announcer is reused from [Studio C Premiere], Singing Cowboy reused from [April 1999], Pasqually's Polka Minute is reused from [January 2002 Show], Snowboarding is reused from [January 2006 Show], and the Chillouts are reused from [January 2007].
-* Birthday 2009 Program/Training are labeled as BDAY 10 Program/Training on the show DVD menu.
+* Birthday 2009 Program and Training are labeled as BDAY 10 Program and Training on the show DVD menu.

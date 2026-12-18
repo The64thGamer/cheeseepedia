@@ -25,3 +25,5 @@ Disclaimer: The segment list is currently incomplete, as it is unclear what the 
 5. **Special 1**
     1. It's Somebody's Birthday (Spanish)
 
+## Trivia:
+- The audio from 'It's Somebody's Birthday (Spanish)' would later be reused for [Spanish Birthday] in 1994 with no changes.

@@ -1,43 +1,43 @@
-***September 2010*** was a 'best of' show which played through the fall of 2010.
+***September 2010*** was a 'best of' show that played through the fall of 2010.
 This show featured eight songs from various shows released throughout the 2000s.
 
 ## Show List
 
 1. **Intermission 1**
-   1. 'CEC TV ID - 'Dancing Food'
+    1. 'CEC TV ID - 'Dancing Food'
 2. **Segment 1**
-   1. 'Roll The Pizza Dough' (parody of ['Good Times Roll'](https://en.wikipedia.org/wiki/Good_Times_Roll))
+    1. 'Roll The Pizza Dough' (parody of ['Good Times Roll'](https://en.wikipedia.org/wiki/Good_Times_Roll))
 3. **Intermission 1**
-   1. Backstage Pass - 'Hanson'
-   2. Hanson - 'Thinking 'Bout Somethin''
-   3. Sound Splosion: Yo Gabba Gabba! - 'It's A Party For Brobee'
-   4. Fun Facts - 'Gorillas'
-   5. CEC TV ID - 'Aquarium'
-   6. The Zone - 'Drifting'
-   7. CEC TV ID - 'Parachute'
+    1. Backstage Pass - 'Hanson'
+    2. Hanson - 'Thinking 'Bout Somethin''
+    3. Sound Splosion: Yo Gabba Gabba! - 'It's A Party For Brobee'
+    4. Fun Facts - 'Gorillas'
+    5. CEC TV ID - 'Aquarium'
+    6. The Zone - 'Drifting'
+    7. CEC TV ID - 'Parachute'
 4. **Segment 2**
-   1. 'Mailman'
+    1. 'Mailman'
 5. **Intermission 2**
-   1. CEC TV ID - 'Crane Game'
-   2. Sound Splosion: Ralph's World - 'My Magic Trick'
-   3. Animal Atlas - 'Animal Passport'
-   4. Trivia - 'Not a Continent'
-   5. CEC TV ID - 'Pizza Parachute'
+    1. CEC TV ID - 'Crane Game'
+    2. Sound Splosion: Ralph's World - 'My Magic Trick'
+    3. Animal Atlas - 'Animal Passport'
+    4. Trivia - 'Not a Continent'
+    5. CEC TV ID - 'Pizza Parachute'
 6. **Segment 3**
-   1. 'No Other Place'
+    1. 'No Other Place'
 7. **Intermission 3**
-   1. CEC TV ID - 'Color The Numbers'
-   2. Yo Gabba Gabba! - 'A Flower's Power'
-   3. How to Train Your Dragon DVD Promo
-   4. Caspar Babypants - '$9.99'
-   5. Wow Wow Wubbzy! - 'Everyone in Wuzzleburg is Excited to Learn! Learn! Learn!'
+    1. CEC TV ID - 'Color The Numbers'
+    2. Yo Gabba Gabba! - 'A Flower's Power'
+    3. How to Train Your Dragon DVD Promo
+    4. Caspar Babypants - '$9.99'
+    5. Wow Wow Wubbzy! - 'Everyone in Wuzzleburg is Excited to Learn! Learn! Learn!'
 8. **Segment 4**
-   1. 'Our Mouse' (parody of ['Our House'](https://en.wikipedia.org/wiki/Our_House_(Madness_song)))
+    1. 'Our Mouse' (parody of ['Our House'](https://en.wikipedia.org/wiki/Our_House_(Madness_song)))
 9. **Intermission 4**
-   1. Fun Facts - 'Bats'
-   2. Backstage Pass: Dan Zanes - 'Catch That Train'
-   3. Noonbory & The Super 7 - 'A Honey Of A Tale'
-   4. Sid The Science Kid - 'Don't Forget The Leaves'
+    1. Fun Facts - 'Bats'
+    2. Backstage Pass: Dan Zanes - 'Catch That Train'
+    3. Noonbory & The Super 7 - 'A Honey Of A Tale'
+    4. Sid The Science Kid - 'Don't Forget The Leaves'
 10. **Segment 5**
     1. 'Dinner' (Parody of ['Thriller'](https://en.wikipedia.org/wiki/Thriller_(song)))
 11. **Intermission 5**
@@ -81,8 +81,8 @@ This show featured eight songs from various shows released throughout the 2000s.
 * BINGO
 * Happy & You Know It
 * Jumpin'
-* Story Time with Chuck E.
-* Dancin' All Night Long
+* Storytime with Chuck E. (Existing Stages)
+* Dancin' All Night Long (Existing Stages)
 
 ## Trivia
 

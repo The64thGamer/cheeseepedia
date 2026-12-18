@@ -74,13 +74,13 @@ This show played from July - August 31, 2010.
 
 * Birthday Program 2009
 * BINGO
-* Dancin' All Night Long
+* Dancin' All Night Long (Existing Stages)
 * Happy and You Know It
-* Havin' a Party
+* Havin' a Party 2001
 * Jumpin'
-* Chuck E. March
-* Chuck E. Says
-* Chuck E. Shuffle
+* Chuck E. March 2001
+* Chuck E. Says 2002
+* Chuck E. Shuffle 2006
 
 ## Production
 
@@ -89,5 +89,5 @@ This show played from July - August 31, 2010.
 ## Trivia:
 
 * Segment 1, and Segment 6 are reused from [Summer 2007 Show], 'Ain't Nothing Wrong With That', 'Ray of Sunshine', 'Hey, Soul Sister', and 'Magic' are reused from [April 2010 Show]. VeggieTales - 'Song Of The Cebu' is reused from [Just for Kids Show 2000].
-* None of the puppet footage from Summer 2007 was reused for this show. The April 2010 segments reuse the puppet footage only on Studio C, while the Summer 2007 show logo replaced it for Existing Stages.
+* No puppet footage was reused for the Studio C version, and the Summer 2007 show logo was added to the April 2010 segments to replace the puppet footage for all stages.
 * This was Matt Daniel's first show after returning to the Entertainment Department. [1]

@@ -36,17 +36,14 @@
     1. Cinemark Summer Movie Clubhouse Spot
     2. Coke Groove
     3. Countdown
-
-    Segment 5
+9. **Segment 4**
     1. 'America'
-
-
-9. Intermission 5
-1. Military Montage
-2. Super Chuck Summer VJ Spot
-3. CEC TV ID - 'Haircut'
-4. Monkey Ninjas - Episode 1
-5. CEC TV ID - 'Singing Animals'
+10. **Intermission 5**
+    1. Military Montage
+    2. Super Chuck Summer VJ Spot
+    3. CEC TV ID - 'Haircut'
+    4. Monkey Ninjas - Episode 1
+    5. CEC TV ID - 'Singing Animals'
 
 ## Existing Stage Show List:
 

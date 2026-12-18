@@ -2484,6 +2484,11 @@ def linkedin_needs_login(page):
     url = page.url.lower()
     return any(s in url for s in ("/login", "authwall", "/checkpoint", "/uas/"))
 
+def linkedin_wait_for_user(page):
+    print(yellow("A browser window is open. Finish signing in and complete any CAPTCHA there."))
+    clear_bar()
+    input(yellow("Press Enter here once you are ready... "))
+
 
 def linkedin_ensure_login(page):
     if linkedin_needs_login(page):
@@ -2527,7 +2532,11 @@ def linkedin_collect_urns(page):
     last_height = 0
     while True:
         before = len(found)
-        for kind, num in LINKEDIN_URN_RE.findall(page.content()):
+        try:
+            html = page.content()
+        except Exception:
+            html = ""
+        for kind, num in LINKEDIN_URN_RE.findall(html):
             if num not in found or kind == "activity":
                 found[num] = kind
         try:
@@ -2615,6 +2624,8 @@ def scrape_linkedin_accounts(rejected, save):
         )
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
         try:
+            page.goto("https://www.linkedin.com/feed/", wait_until="domcontentloaded", timeout=45000)
+            linkedin_wait_for_user(page)
             for acct, tag in LINKEDIN_ACCOUNTS:
                 print(cyan(f"Listing LinkedIn {acct}..."))
                 page.goto(linkedin_account_url(acct), wait_until="domcontentloaded", timeout=45000)

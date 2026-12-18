@@ -4,8 +4,49 @@
   "tags": [
     "Chuck E. Cheese's"
   ],
-  "pageThumbnailFile": "",
+  "pageThumbnailFile": "9f73mshp87rkj3jy",
   "startDate": "1998-09-00",
-  "endDate": "0000-00-00",
-  "contributors": []
+  "endDate": "2005-03-00",
+  "contributors": [
+    "Sonim07"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "credits": [
+    {
+      "role": "Voice of Chuck E. Cheese, Voice of Mr. Munch",
+      "n": "Duncan Brannan"
+    },
+    {
+      "role": "Voice of Helen Henny",
+      "n": "Annagrey Wiechman"
+    },
+    {
+      "role": "Voice of Jasper T. Jowls, Voice of Pasqually",
+      "n": "Bob West"
+    },
+    {
+      "role": "Show Announcer",
+      "n": "Jeremy Blaido"
+    }
+  ],
+  "mediaDuration": "10:01",
+  "showtapeFormats": [
+    "3-Stage SVHS (Post-93)",
+    "R12 SVHS (Post-93)"
+  ],
+  "downloadLinks": [
+    {
+      "url": "https://archive.org/download/give-my-regards-to-broadway_202611/Give%20My%20Regards%20to%20Broadway.iso",
+      "label": "SVHS rip (no signals)"
+    }
+  ],
+  "citations": [
+    "https://archive.org/download/give-my-regards-to-broadway_202611/Give%20My%20Regards%20to%20Broadway.iso",
+    "https://www.youtube.com/watch?v=Zx5rf3H5M_Y",
+    "https://archive.org/download/studio_c_showtape_dvds/August%201999%20Studio%20C.iso",
+    "https://www.youtube.com/watch?v=c33cWQLUc4A"
+  ]
 }

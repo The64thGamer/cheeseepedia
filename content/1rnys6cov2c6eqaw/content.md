@@ -33,7 +33,7 @@ The **April 2009 Show** was a show released in April of 2009 which featured eigh
 8. **Intermission 4**
     1. CEC TV ID - 'Jawbreaker'
     2. Coke Spot
-    3. It's Time For The Bluescreen: Break Out The Longboards!!!
+    3. Bluescreen Time
     4. Chillout (Landscapes)
     5. CEC TV ID - 'Marquee'
 
@@ -76,7 +76,7 @@ The **April 2009 Show** was a show released in April of 2009 which featured eigh
 
 ## Live Shows:
 
-*All live shows except 'Dancin' All Night Long' were on a separate DVD from the main show on Studio C.*
+*All live shows except 'Dancin' All Night Long' were on a separate DVD from the main show.*
 
 * Dancin' All Night Long
 * Birthday Star Extravaganza (2min)
