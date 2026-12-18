@@ -1,0 +1,1 @@
+The ***Chuck E. Cheese Ultimate Action Figure*** (also called the 50th Anniversary Chuck E-Cheese Action Figure) is an upcoming [50 Years of Fun] figure from Bull-Air's Sneak-Attack Toys division.
