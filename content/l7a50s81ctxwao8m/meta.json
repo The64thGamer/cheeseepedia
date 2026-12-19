@@ -1,18 +1,18 @@
 {
   "title": "El Monte, CA (4567 Peck Rd)",
   "storeNumber": "",
-  "startDate": "1982-08-00",
+  "startDate": "1982-09-00",
   "endDate": "2020-06-17",
   "remodels": [
     {
       "n": "PTT Standard Layout",
-      "s": "1982-08-00"
+      "s": "1982-09-00"
     }
   ],
   "stages": [
     {
       "n": "Balcony Stage",
-      "s": "1982-08-00",
+      "s": "1982-09-00",
       "e": "0000-00-00",
       "desc": "One of many installed in California."
     },
@@ -117,7 +117,7 @@
       "desc": "Unknown/Destroyed"
     },
     {
-      "n": "Wink (Animatronic)",
+      "n": "Wink (Cyberamic)",
       "s": "0000-00-00",
       "e": "0000-00-00",
       "l": "Unknown",

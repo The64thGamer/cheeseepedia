@@ -68,6 +68,7 @@
 
 ### File Dates
 
+* CEC Stage DVD: 3/8/2005
 * Studio C DVD: 3/8/2005
 * Studio C Floppy: 3/24/2005
 

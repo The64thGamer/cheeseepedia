@@ -1,709 +1,5 @@
 [
   {
-    "username": "Getretrofit",
-    "title": "Shreveport, LA (1724 E 70th St)",
-    "submittedAt": "2026-12-14T06:44:55Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 8,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Raleigh, NC (4339 Falls of the Neuse Rd)",
-    "submittedAt": "2026-12-14T07:02:32Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 3,
-        "del": 5
-      }
-    ]
-  },
-  {
-    "username": "bluefaceproductions",
-    "title": "Niles, OH (5555 Youngstown Warren Rd)",
-    "submittedAt": "2026-12-14T16:15:24Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 7,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 46,
-        "del": 0
-      }
-    ]
-  },
-  {
-    "username": "bluefaceproductions",
-    "title": "8idziqus38d01wd0",
-    "submittedAt": "2026-12-14T17:02:29Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "bluefaceproductions",
-    "title": "Wyomissing, PA (1665 State Hill Rd)",
-    "submittedAt": "2026-12-14T17:02:29Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 7,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 38,
-        "del": 0
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "8ig96mi85gq0zvhn.avif",
-    "submittedAt": "2026-12-14T18:20:59Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 10,
-        "del": 2
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "8ig96mi85gq0zvhn.avif",
-    "submittedAt": "2026-12-14T18:20:59Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "PRVYMM",
-    "title": "38zkzzq8j30rukj4",
-    "submittedAt": "2026-12-14T19:07:29Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "TheEntireShrekScript",
-    "title": "kQTcKc3Llo73MlOcuyhT.avif",
-    "submittedAt": "2026-12-14T20:53:54Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 8,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "TheEntireShrekScript",
-    "title": "kQTcKc3Llo73MlOcuyhT.avif",
-    "submittedAt": "2026-12-14T20:53:54Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "TheEntireShrekScript",
-    "title": "XHq3wd8Vw6_Ryip_E0AD.avif",
-    "submittedAt": "2026-12-14T20:54:26Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 8,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "TheEntireShrekScript",
-    "title": "XHq3wd8Vw6_Ryip_E0AD.avif",
-    "submittedAt": "2026-12-14T20:54:26Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "CyberSnout",
-    "title": "Cincinnati, OH (8801 Colerain Ave)",
-    "submittedAt": "2026-12-14T21:51:10Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 6,
-        "del": 6
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 30,
-        "del": 29
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "c91mq9275libjr96.avif",
-    "submittedAt": "2026-12-14T23:53:27Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "c91mq9275libjr96.avif",
-    "submittedAt": "2026-12-14T23:53:27Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "on2faj52zb00kz0d.avif",
-    "submittedAt": "2026-12-14T23:53:39Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "on2faj52zb00kz0d.avif",
-    "submittedAt": "2026-12-14T23:53:39Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "pzdegwzsskbfabl6.avif",
-    "submittedAt": "2026-12-14T23:53:48Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "pzdegwzsskbfabl6.avif",
-    "submittedAt": "2026-12-14T23:53:48Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "skycu6d4rthbc98j.avif",
-    "submittedAt": "2026-12-14T23:53:59Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "skycu6d4rthbc98j.avif",
-    "submittedAt": "2026-12-14T23:53:59Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "CyberSnout",
-    "title": "ndbfjug6t3gvc3n9",
-    "submittedAt": "2026-12-15T00:15:53Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "CyberSnout",
-    "title": "Dance To The Music",
-    "submittedAt": "2026-12-15T00:15:54Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 21,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 11,
-        "del": 2
-      }
-    ]
-  },
-  {
-    "username": "CyberSnout",
-    "title": "Havin' A Party",
-    "submittedAt": "2026-12-15T00:28:32Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 15,
-        "del": 15
-      }
-    ]
-  },
-  {
-    "username": "CyberSnout",
-    "title": "7vv071x2r0oig4bd",
-    "submittedAt": "2026-12-15T00:50:15Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "CyberSnout",
-    "title": "Robot Banana Christmas Dance",
-    "submittedAt": "2026-12-15T00:50:15Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 20,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 35,
-        "del": 0
-      }
-    ]
-  },
-  {
-    "username": "Cade32X",
-    "title": "ioqrq07hxsb6y7b9",
-    "submittedAt": "2026-12-15T02:57:34Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Ceclife13",
-    "title": "Summer 2008 Show",
-    "submittedAt": "2026-12-15T03:25:12Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 46,
-        "del": 44
-      }
-    ]
-  },
-  {
-    "username": "Ceclife13",
-    "title": "April 2009 Show",
-    "submittedAt": "2026-12-15T03:30:31Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 89,
-        "del": 92
-      }
-    ]
-  },
-  {
-    "username": "Ceclife13",
-    "title": "January 2009 Show",
-    "submittedAt": "2026-12-15T03:39:04Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 31,
-        "del": 30
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "San Ramon, CA (1901 San Ramon Valley Blvd)",
-    "submittedAt": "2026-12-15T08:58:24Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 44,
-        "del": 34
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "t0canov4v3u7cqtr.avif",
-    "submittedAt": "2026-12-15T09:01:00Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 2,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "t0canov4v3u7cqtr.avif",
-    "submittedAt": "2026-12-15T09:01:00Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "CyberSnout",
-    "title": "Cincinnati, OH (8801 Colerain Ave)",
-    "submittedAt": "2026-12-15T14:38:44Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 2,
-        "del": 2
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 5,
-        "del": 3
-      }
-    ]
-  },
-  {
-    "username": "PRVYMM",
-    "title": "0uhi3jzgrocgyfzb",
-    "submittedAt": "2026-12-15T15:36:14Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "PRVYMM",
-    "title": "Drum Cover (SPT Décor)",
-    "submittedAt": "2026-12-15T15:36:15Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 8,
-        "del": 2
-      }
-    ]
-  },
-  {
-    "username": "PRVYMM",
-    "title": "0uhi3jzgrocgyfzb",
-    "submittedAt": "2026-12-15T15:36:20Z",
-    "accepted": true
-  },
-  {
-    "username": "CyberSnout",
-    "title": "Orlando / Winter Park, FL (1300 Lee Rd)",
-    "submittedAt": "2026-12-15T17:01:45Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 11,
-        "del": 7
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "CyberSnout",
-    "title": "w39nd6a9m80q34nw",
-    "submittedAt": "2026-12-15T17:22:19Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "CyberSnout",
-    "title": "Miami, FL (19191-A S Dixie Hwy)",
-    "submittedAt": "2026-12-15T17:22:19Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 15,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 146,
-        "del": 39
-      }
-    ]
-  },
-  {
     "username": "TheEntireShrekScript",
     "title": "Houston, TX (6760 Antoine Dr)",
     "submittedAt": "2026-12-15T17:40:45Z",
@@ -6189,6 +5485,856 @@
         "name": "meta.json",
         "status": "modified",
         "add": 6,
+        "del": 2
+      }
+    ]
+  },
+  {
+    "username": "cysjunk",
+    "title": "CEC Stage Diagnostic Tape 1993",
+    "submittedAt": "2026-12-18T18:00:11Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 2,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "cysjunk",
+    "title": "CEC Stage Diagnostic Tape 1993",
+    "submittedAt": "2026-12-18T18:16:32Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "cfo9vena5uyxkd0f",
+    "submittedAt": "2026-12-18T20:40:27Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 31,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "17qsukcrmfyms70m",
+    "submittedAt": "2026-12-18T20:42:13Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 33,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "2lapx7met2nq9ms0",
+    "submittedAt": "2026-12-18T20:42:13Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 33,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "3tz5w8dhc4cg7jl6",
+    "submittedAt": "2026-12-18T20:42:13Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 33,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "b0lth75gnj71u91d",
+    "submittedAt": "2026-12-18T20:42:13Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 33,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "kla8yuhi4qk5cyx4",
+    "submittedAt": "2026-12-18T20:42:13Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 33,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "p4c597g84c50hueg",
+    "submittedAt": "2026-12-18T20:42:13Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 33,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "qn4dfk2zfiv8f3np",
+    "submittedAt": "2026-12-18T20:42:13Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 33,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "u7221ak54jw4su8n",
+    "submittedAt": "2026-12-18T20:42:13Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 33,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "w9lylhb75rl5iukg",
+    "submittedAt": "2026-12-18T20:42:13Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 33,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "xshs2iez80a3k003",
+    "submittedAt": "2026-12-18T20:42:13Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 33,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "bluefaceproductions",
+    "title": "0zwcvxm6aosdpx36",
+    "submittedAt": "2026-12-18T21:53:43Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "bluefaceproductions",
+    "title": "The Backwoods Bears Jamboree",
+    "submittedAt": "2026-12-18T21:53:43Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 15,
+        "del": 5
+      }
+    ]
+  },
+  {
+    "username": "bluefaceproductions",
+    "title": "The Backwoods Bears Jamboree",
+    "submittedAt": "2026-12-18T21:54:08Z",
+    "accepted": false
+  },
+  {
+    "username": "bluefaceproductions",
+    "title": "9d2t6uqiai0fx92e",
+    "submittedAt": "2026-12-18T22:46:46Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "bluefaceproductions",
+    "title": "The Backwoods Bears Jamboree",
+    "submittedAt": "2026-12-18T22:46:46Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 19,
+        "del": 10
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 7,
+        "del": 5
+      }
+    ]
+  },
+  {
+    "username": "bluefaceproductions",
+    "title": "dv6k04u7xdvqju6q",
+    "submittedAt": "2026-12-18T22:49:46Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "bluefaceproductions",
+    "title": "ftefemr37zjk8nd7",
+    "submittedAt": "2026-12-18T22:49:46Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "bluefaceproductions",
+    "title": "h98q2dvv9zc6gruu",
+    "submittedAt": "2026-12-18T22:49:46Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "bluefaceproductions",
+    "title": "qttc3uqfd8neun6o",
+    "submittedAt": "2026-12-18T22:49:46Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "CyberSnout",
+    "title": "CEC Legacy Locations",
+    "submittedAt": "2026-12-18T22:55:05Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 55,
+        "del": 55
+      }
+    ]
+  },
+  {
+    "username": "CyberSnout",
+    "title": "CEC TV April 2005 Show",
+    "submittedAt": "2026-12-18T22:59:04Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 1,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "Ceclife13",
+    "title": "Give My Regards To Broadway",
+    "submittedAt": "2026-12-18T23:48:18Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 7,
+        "del": 6
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 6,
+        "del": 6
+      }
+    ]
+  },
+  {
+    "username": "CyberSnout",
+    "title": "wgfkbei4wne8ep6u",
+    "submittedAt": "2026-12-19T00:06:54Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "CyberSnout",
+    "title": "KIDZ BOP Nightly Takeover 2026",
+    "submittedAt": "2026-12-19T00:06:54Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 420,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 37,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "Ceclife13",
+    "title": "Give My Regards To Broadway",
+    "submittedAt": "2026-12-19T01:53:33Z",
+    "accepted": true
+  },
+  {
+    "username": "Getretrofit",
+    "title": "kc132k7ug4wd5iv8",
+    "submittedAt": "2026-12-19T05:12:31Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "svvszi4udsll1mo3",
+    "submittedAt": "2026-12-19T05:12:38Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "cvx5ff2s205fledh",
+    "submittedAt": "2026-12-19T05:12:44Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "ilo2vj24s474zru6",
+    "submittedAt": "2026-12-19T05:12:51Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "y0a7dz1j3mg1ha60",
+    "submittedAt": "2026-12-19T05:12:57Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "a7xs4mcuq02au0io",
+    "submittedAt": "2026-12-19T05:13:02Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "5ahtesyptekifr3p",
+    "submittedAt": "2026-12-19T05:13:08Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "hypv4uo6clphfc82",
+    "submittedAt": "2026-12-19T05:13:13Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "xskrd677oqzguqma",
+    "submittedAt": "2026-12-19T05:13:18Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "Byll's Home Videos 2 1986 - 1987",
+    "submittedAt": "2026-12-19T05:14:04Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 1,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "El Monte, CA (4567 Peck Rd)",
+    "submittedAt": "2026-12-19T05:14:32Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 2,
+        "del": 2
+      }
+    ]
+  },
+  {
+    "username": "Getretrofit",
+    "title": "El Monte, CA (4567 Peck Rd)",
+    "submittedAt": "2026-12-19T05:14:45Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 2,
         "del": 2
       }
     ]

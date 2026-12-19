@@ -5,14 +5,15 @@ The ***Legacy Locations*** (previously referred to as the ***Munch's Make-Believ
 The *Legacy Locations* were created as an official response to the backlash from the destruction of animatronic shows from the [CEC 2.0 Remodel Program] by having in 2023 the [Northridge, CA (8425 Reseda Blvd)] store keep its [2-Stage] past its remodel, later in 2024 adding 4 additional stores to the program, and the final one in 2025. Showtapes at the locations play the same main segments and advertisements on the [Video Wall] as other stores, but only select content and live shows released before 2023 contain programming. Stores have the ability to load up additional programmed segments as they would live shows. The Nanuet location does not feature any animatronic programming.
 
 ## Stages
-| Location                                                              | Stage Type                                      | Grand Reopening |
-|-----------------------------------------------------------------------|-------------------------------------------------|-----------------|
-| [Northridge, CA (8425 Reseda Blvd)]                 | [2-Stage]                     | November 10, 2023   |
-| [Nanuet, NY (250 West Route 59)]                    | [Studio C Beta]               | July 18, 2024   |
-| [Springfield, IL (2369 McArthur Ave)]               | [Concept Unification 1-Stage] | July 25, 2024   |
-| [Charlotte, NC (7701 Pineville-Matthews Rd)]        | [Concept Unification Stage (3-Stage)]   | July 26, 2024   |
-| [Hicksville, NY (Delco Plaza 11-15 Hanover Place)]  | [1-Stage]                     | July 19, 2024   |
-| [Willowdale, Ontario, Canada (2452 Sheppard Ave)]   | [Road Stage]                  | July 24, 2025   |
+
+| Location | Stage Type | Grand Reopening |
+| -------- | ---------- | --------------- |
+| [Northridge, CA (8425 Reseda Blvd)] | [2-Stage] | November 10, 2023 |
+| [Nanuet, NY (250 West Route 59)] | [Studio C Beta] | July 18, 2024 |
+| [Hicksville, NY (Delco Plaza 11-15 Hanover Place)] | [1-Stage] | July 19, 2024 |
+| [Springfield, IL (2369 McArthur Ave)] | [Concept Unification 1-Stage] | July 25, 2024 |
+| [Charlotte, NC (7701 Pineville-Matthews Rd)] | [Concept Unification Stage (3-Stage)] | July 26, 2024 |
+| [Willowdale, Ontario, Canada (2452 Sheppard Ave)] | [2-Stage] | July 24, 2025 |
 
 ## History & Original Concepts
 
@@ -26,39 +27,39 @@ At an unknown time prior to mid-2022, CEC Corporate began discussions of a possi
 
 Around the time of these discussions, certain stores that were closing or going through a remodel were selected to have their items sent to the [ShowBiz Pizza Time Distribution Center (Topeka, KS)] or [Chuck E. Cheese's Corporate Office] for possible use.
 
-- Slidell, LA (124 North Shore Blvd)
-  - October 22, 2020 - Art taken during closure.
-- Stuart, FL (2400 NW Federal Hwy)
-  - March 2022 - Studio C Alpha taken during remodel.
-- [Laurel, MD (936 Fairlawn Ave)]
-  - June 8, 2022 - 3-Stage taken during 2.0 along with store and stage carpet. [Looney Bird (Animatronic)] later relocated to [Charlotte, NC (7701 Pineville-Matthews Rd)] on June 18, 2024.
-- [Rockford, IL (3600 E State St)]
-  - June 13, 2022 - Entire Rocker Stage with animatronics taken during 2.0 remodel.
-- [Springfield, OH (2345 Valley Loop Rd)]
-  - July 25, 2022 - Art taken.
-- Murfreesboro, TN (1720 Old Fort Pkwy)
-  - June 2023 - Art taken during refresh remodel.
-- [Chesapeake, VA (1528 Sam's Circle)]
-  - July 11, 2023 - 2-Stage taken.
-- [Whitehall, PA (1000 Lehigh Valley Mall)]
-  - July 12th, 2023 - [Concept Unification 1-Stage] during 2.0
-- [Lynnwood, WA (3717 196th St Suite 100)]
-  - July 23rd, 2023 - Animatronics, games, and posters taken
-- In Fall of 2023, around 2 or more sets of [Cyberamics] animatronics were taken, but the exact stores are unconfirmed.
-- [Tinley Park, IL (16090 S Harlem Ave)]
-  - November 24, 2023 - Animatronics taken.
-- [Fargo, ND (1202 Nodak Dr)]
-  - March 18th, 2024 - Art taken.
-- [Tallahassee, FL (2810 Sharer Rd)]
-  - May 5, 2024 - Curtains taken, later relocated to [Charlotte, NC (7701 Pineville-Matthews Rd)] on July 2024.
-- [Mentor, OH (8000 Plaza Blvd)]
-  - May 13, 2024 - Animatronics taken (besides [Wink (Animatronic)]).
-- [Altoona, PA (3415 Pleasant Valley Blvd)]
-  - May 13, 2024 - Animatronics taken.
-- [Charlotte, NC (5612 Albemarle Rd)]
-  - June 2, 2024 - Animatronics taken.
-- [Billings, MT (100 24th St)]
-  - July 28, 2024 - Animatronics taken.
+* Slidell, LA (124 North Shore Blvd)
+    * October 22, 2020 - Art taken during closure.
+* Stuart, FL (2400 NW Federal Hwy)
+    * March 2022 - Studio C Alpha taken during remodel.
+* [Laurel, MD (936 Fairlawn Ave)]
+    * June 8, 2022 - 3-Stage taken during 2.0 along with store and stage carpet. [Looney Bird (Animatronic)] later relocated to [Charlotte, NC (7701 Pineville-Matthews Rd)] on June 18, 2024.
+* [Rockford, IL (3600 E State St)]
+    * June 13, 2022 - Entire Rocker Stage with animatronics taken during 2.0 remodel.
+* [Springfield, OH (2345 Valley Loop Rd)]
+    * July 25, 2022 - Art taken.
+* Murfreesboro, TN (1720 Old Fort Pkwy)
+    * June 2023 - Art taken during refresh remodel.
+* [Chesapeake, VA (1528 Sam's Circle)]
+    * July 11, 2023 - 2-Stage taken.
+* [Whitehall, PA (1000 Lehigh Valley Mall)]
+    * July 12th, 2023 - [Concept Unification 1-Stage] during 2.0
+* [Lynnwood, WA (3717 196th St Suite 100)]
+    * July 23rd, 2023 - Animatronics, games, and posters taken
+* In Fall of 2023, around 2 or more sets of [Cyberamics] animatronics were taken, but the exact stores are unconfirmed.
+* [Tinley Park, IL (16090 S Harlem Ave)]
+    * November 24, 2023 - Animatronics taken.
+* [Fargo, ND (1202 Nodak Dr)]
+    * March 18th, 2024 - Art taken.
+* [Tallahassee, FL (2810 Sharer Rd)]
+    * May 5, 2024 - Curtains taken, later relocated to [Charlotte, NC (7701 Pineville-Matthews Rd)] on July 2024.
+* [Mentor, OH (8000 Plaza Blvd)]
+    * May 13, 2024 - Animatronics taken (besides [Wink (Animatronic)]).
+* [Altoona, PA (3415 Pleasant Valley Blvd)]
+    * May 13, 2024 - Animatronics taken.
+* [Charlotte, NC (5612 Albemarle Rd)]
+    * June 2, 2024 - Animatronics taken.
+* [Billings, MT (100 24th St)]
+    * July 28, 2024 - Animatronics taken.
 
 ### Legacy Location Concept
 
@@ -79,18 +80,18 @@ The *Retro Store* concept would return later in the survey detailing uniquely th
 
 The choices for what would go in the restaurant are also similar to what was proposed prior.
 
-> - 'Retro décor & memorabilia
-> - 80s/90s music & karaoke nights
-> - Retro costume nights
-> - 80s & 90s candy
-> - Nostalgic merchandise
-> - Interactive history exhibit
-> - Retro arcade zone
-> - Adult dance parties
-> - Classic menu items
-> - Themed birthday party packages
-> - Retro game competitions
-> - Vintage photo booth'
+> * 'Retro décor & memorabilia
+> * 80s/90s music & karaoke nights
+> * Retro costume nights
+> * 80s & 90s candy
+> * Nostalgic merchandise
+> * Interactive history exhibit
+> * Retro arcade zone
+> * Adult dance parties
+> * Classic menu items
+> * Themed birthday party packages
+> * Retro game competitions
+> * Vintage photo booth'
 
 These concepts also bleed into the section of the survey on the Chuck E. Fan Club.
 
@@ -107,4 +108,3 @@ Shortly after the decision to keep the Nanuet Studio C stage was released, CEC a
 On February 8th, 2025, David Mckillips and Mark Kupferman would confirm that the Mississauga, Ontario, Canada (4141 Dixie Rd) store would be made as the sixth of the CEC Legacy Locations . The store had hosted the Road Stage, rounding out the legacy lineup with another stage type. Kupferman commented on the store stating that they wanted to keep a stage in Canada, and given it was the last Road Stage in existence it was a good fit. Additionally, another Canadian store, Willowdale, Ontario, Canada (2452 Sheppard Ave), would be set to keep its special Pizza Time Theatre Chuck E. statue through its remodel, though it would not be keeping its 2-Stage.[4][5][6]
 
 On May 27th, 2025, it was announced that Mississauga's stage would be moved to [Willowdale, Ontario, Canada (2452 Sheppard Ave)] after corporate deemed Mississauga's bots to be unsalvageable. It was taken out on June 15th, 2025. Willowdale would have its grand reopening on July 24th, 2025, which coincided with an auction of its artwork.[9][10]
-

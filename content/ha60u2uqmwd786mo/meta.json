@@ -6,9 +6,10 @@
   ],
   "pageThumbnailFile": "9f73mshp87rkj3jy",
   "startDate": "1998-09-00",
-  "endDate": "2005-03-00",
+  "endDate": "0000-00-00",
   "contributors": [
-    "Sonim07"
+    "Sonim07",
+    "Ceclife13"
   ],
   "latitudeLongitude": [
     "",
@@ -16,7 +17,7 @@
   ],
   "credits": [
     {
-      "role": "Voice of Chuck E. Cheese, Voice of Mr. Munch",
+      "role": "Voice of Chuck E. Cheese, Mr. Munch",
       "n": "Duncan Brannan"
     },
     {
@@ -24,7 +25,7 @@
       "n": "Annagrey Wiechman"
     },
     {
-      "role": "Voice of Jasper T. Jowls, Voice of Pasqually",
+      "role": "Voice of Jasper T. Jowls, Pasqually the Chef",
       "n": "Bob West"
     },
     {
@@ -46,7 +47,6 @@
   "citations": [
     "https://archive.org/download/give-my-regards-to-broadway_202611/Give%20My%20Regards%20to%20Broadway.iso",
     "https://www.youtube.com/watch?v=Zx5rf3H5M_Y",
-    "https://archive.org/download/studio_c_showtape_dvds/August%201999%20Studio%20C.iso",
-    "https://www.youtube.com/watch?v=c33cWQLUc4A"
+    "https://showbizpizza.com/info/documents/cec/cec_dept18-2005-01.pdf"
   ]
 }
