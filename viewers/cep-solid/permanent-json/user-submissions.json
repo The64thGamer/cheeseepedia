@@ -1,149 +1,5 @@
 [
   {
-    "username": "TheEntireShrekScript",
-    "title": "Houston, TX (6760 Antoine Dr)",
-    "submittedAt": "2026-12-15T17:40:45Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 2,
-        "del": 2
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 92,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Raleigh, NC (4339 Falls of the Neuse Rd)",
-    "submittedAt": "2026-12-15T20:34:16Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 73,
-        "del": 5
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "Westminster, CO (7121 N. Sheridan Blvd)",
-    "submittedAt": "2026-12-15T20:46:33Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 6,
-        "del": 0
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "kmgb0ool8x4ubtxk",
-    "submittedAt": "2026-12-15T22:48:56Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "3roa3ti3hczjkae3",
-    "submittedAt": "2026-12-15T22:49:04Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "tbt2wn9stl6r8xpr",
-    "submittedAt": "2026-12-15T22:49:10Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Getretrofit",
-    "title": "hwpa1huv9e6w7n8p",
-    "submittedAt": "2026-12-15T22:49:15Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
     "username": "Getretrofit",
     "title": "is8n4uati6tqdved",
     "submittedAt": "2026-12-15T22:49:20Z",
@@ -6338,5 +6194,125 @@
         "del": 2
       }
     ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "SPP Concept Unification Premiere",
+    "submittedAt": "2026-12-19T12:08:14Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 61,
+        "del": 62
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 7,
+        "del": 3
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Billy Bob's Newsblast",
+    "submittedAt": "2026-12-19T15:14:47Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 31,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Kansas City, MO (334 E 31st St)",
+    "submittedAt": "2026-12-19T15:22:09Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 11,
+        "del": 2
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Rock-afire Bar Stage",
+    "submittedAt": "2026-12-19T15:22:29Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 28,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Jumeirah, U.A.E. (Town Centre Jumeirah, Jumeira St)",
+    "submittedAt": "2026-12-19T15:55:37Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 37,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Orlando, FL (14500 Continental Gateway)",
+    "submittedAt": "2026-12-19T16:00:19Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Orlando, FL (14500 Continental Gateway)",
+    "submittedAt": "2026-12-19T16:00:31Z",
+    "accepted": false
   }
 ]

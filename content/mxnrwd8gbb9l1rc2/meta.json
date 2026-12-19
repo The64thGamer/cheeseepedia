@@ -7,7 +7,9 @@
   "citations": [
     "https://www.arcade-museum.com/location/Missouri/Rockafire-Arcade-Bar-Kansas-City-1976"
   ],
-  "tags": [],
+  "tags": [
+    "Creative Engineering"
+  ],
   "startDate": "2018-05-00",
   "endDate": "2019-03-00",
   "recommend": false,
@@ -16,7 +18,14 @@
     "-94.5802579"
   ],
   "credits": [],
-  "stages": [],
+  "stages": [
+    {
+      "n": "Rock-afire Bar Stage",
+      "desc": "",
+      "s": "2018-05-00",
+      "e": "2019-03-00"
+    }
+  ],
   "remodels": [],
   "franchisees": [],
   "animatronics": [],

@@ -1,0 +1,37 @@
+{
+  "title": "Jumeirah, U.A.E. (Town Centre Jumeirah, Jumeira St)",
+  "type": "Locations",
+  "pageThumbnailFile": "",
+  "pageThumbnailVideo": "",
+  "downloadLinks": [],
+  "citations": [],
+  "tags": [
+    "Creative Engineering"
+  ],
+  "startDate": "2003-00-00",
+  "endDate": "0000-00-00",
+  "recommend": false,
+  "latitudeLongitude": [
+    "25.20795",
+    "55.24969"
+  ],
+  "credits": [],
+  "stages": [
+    {
+      "n": "Classic Stage",
+      "desc": "",
+      "s": "2003-00-00",
+      "e": "0000-00-00"
+    }
+  ],
+  "remodels": [],
+  "franchisees": [],
+  "animatronics": [],
+  "fixtures": [],
+  "walkarounds": [],
+  "attractions": [],
+  "showtapeFormats": [],
+  "contributors": [
+    "sudo-trans-pony"
+  ]
+}
