@@ -7,7 +7,8 @@
     "DerekCat",
     "CyberSnout",
     "Luigigamin212",
-    "Ceclife13"
+    "Ceclife13",
+    "Sonim07"
   ],
   "citations": [
     "https://archive.org/details/aps-blue-case"
@@ -21,5 +22,27 @@
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "credits": [
+    {
+      "role": "Show Programmer",
+      "n": "David Robinson"
+    },
+    {
+      "role": "Voice of Chuck E. Cheese, Voice of Mr. Munch",
+      "n": "Scott Wilson"
+    },
+    {
+      "role": "Voice of Helen Henny",
+      "n": "Karlisa Burleson"
+    },
+    {
+      "role": "Voice of Jasper T. Jowls, Voice of Pasqually",
+      "n": "Bob West"
+    }
   ]
 }

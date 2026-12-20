@@ -1,12 +1,12 @@
 {
   "title": "Topeka, KS (2215 SW Wanamaker Rd)",
   "storeNumber": "",
-  "startDate": "1990-12-00",
-  "endDate": "",
+  "startDate": "1990-11-26",
+  "endDate": "2026-04-04",
   "remodels": [
     {
       "n": "SPT 1980's Remodel Program",
-      "s": "1990-12-00"
+      "s": "1990-11-26"
     },
     {
       "n": "CEC 2.0 Remodel Program",
@@ -26,7 +26,13 @@
       "desc": "2021 Model"
     }
   ],
-  "franchisees": [],
+  "franchisees": [
+    {
+      "n": "McBiz Corporation",
+      "s": "1990-11-26",
+      "e": "0000-00-00"
+    }
+  ],
   "attractions": [],
   "sqft": "",
   "latitudeLongitude": [
@@ -34,9 +40,11 @@
     "-95.76423118"
   ],
   "citations": [],
-  "contributors": [],
+  "contributors": [
+    "Getretrofit"
+  ],
   "downloadLinks": [],
-  "pageThumbnailFile": "",
+  "pageThumbnailFile": "ihp4w17cp560hfrh",
   "type": "Locations",
   "tags": [
     "Chuck E. Cheese's"

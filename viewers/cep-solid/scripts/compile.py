@@ -512,6 +512,8 @@ def main():
         dedupe_videos()
         dedupe_photos()
         dedupe_linkedin_posts()
+    if ask("Tag video articles by title"):
+        tag_videos_by_title()
 
     step("Loading articles", 0)
     search_db = new_search_db()
@@ -577,6 +579,138 @@ def file_time(path):
         return os.stat(path).st_mtime
     except OSError:
         return 0
+
+def ask_video_tags(session, completer, tag_lookup):
+    selected = []
+    while True:
+        clear_bar()
+        text = session.prompt(
+            ANSI(yellow(f"tag {len(selected) + 1}> ")),
+            completer=completer,
+            complete_while_typing=True,
+        ).strip()
+        if not text:
+            return selected
+        if text == "/undo":
+            if selected:
+                print(dim(f"  Removed: {selected.pop()}"))
+            continue
+        if text == "/cancel":
+            return []
+        tag = text[1:].strip() if text.startswith("!") else tag_lookup.get(text.lower())
+        if not tag:
+            print(red("  No matching title. Pick a suggestion, or prefix with ! to force it."))
+            continue
+        if any(t.lower() == tag.lower() for t in selected):
+            print(yellow("  Already queued."))
+            continue
+        selected.append(tag)
+        print(green("  Queued: " + " | ".join(selected)))
+
+
+def tag_videos_by_title():
+    if not Path(CONTENT_DIR).is_dir():
+        print(red(f"Content dir '{CONTENT_DIR}' not found"), file=sys.stderr)
+        return
+
+    videos = []
+    for folder in sorted(Path(CONTENT_DIR).iterdir()):
+        meta_path = folder / "meta.json"
+        if not folder.is_dir() or not meta_path.exists():
+            continue
+        meta = read_meta(folder)
+        if not meta or (meta.get("type") or "").strip().lower() != "videos":
+            continue
+        raw = meta_path.read_text(encoding="utf-8-sig")
+        indent = 2 if "\n" in raw.strip() else None
+        title = meta.get("title") if isinstance(meta.get("title"), str) else ""
+        videos.append({
+            "id": folder.name,
+            "folder": folder,
+            "meta": meta,
+            "indent": indent,
+            "mtime": file_time(meta_path),
+            "title": title,
+        })
+
+    print(f"{green('Loaded'.ljust(10))} {tally((len(videos), 'video articles'))}")
+
+    site_titles, _, media_titles, site_dates = load_site_data()
+    tag_titles = sorted(
+        t for t in site_titles
+        if not re.match(r"https?://", t, re.I)
+        and not t.lower().endswith(".avif")
+        and t not in media_titles
+    )
+    tag_lookup = {t.lower(): t for t in tag_titles}
+    completer = TagCompleter(tag_titles, site_dates)
+    session = PromptSession()
+    session_updated = []
+
+    while True:
+        clear_bar()
+        try:
+            query = session.prompt(
+                ANSI(yellow("\nTitle search (e.g. September 2012, empty or /quit to exit)> "))
+            ).strip()
+        except (KeyboardInterrupt, EOFError):
+            print(yellow("\nExiting."))
+            break
+
+        if not query or query.lower() in ("/quit", "/exit"):
+            break
+
+        q = query.lower()
+        matches = [v for v in videos if q in v["title"].lower()]
+        if not matches:
+            print(yellow(f"No video articles matched '{query}'."))
+            continue
+
+        print(f"\n{bold('Matches')}  {tally((len(matches), 'articles'))}")
+        for v in matches:
+            cur_tags = v["meta"].get("tags") or []
+            tag_str = dim(f"[{', '.join(str(t) for t in cur_tags)}]") if cur_tags else dim("[no tags]")
+            print(f"  {cyan(v['id'])}  {v['title']}  {tag_str}")
+
+        print(dim("\nEnter tags to add (empty line = apply, /undo, /cancel, !TagName = force):"))
+        try:
+            tags_to_add = ask_video_tags(session, completer, tag_lookup)
+        except (KeyboardInterrupt, EOFError):
+            print(yellow("\nCancelled current search."))
+            continue
+
+        if not tags_to_add:
+            print(yellow("No tags selected, nothing updated."))
+            continue
+
+        updated = []
+        for v in matches:
+            meta = v["meta"]
+            tags = meta.get("tags")
+            if not isinstance(tags, list):
+                tags = []
+            seen = {str(t).strip().lower() for t in tags}
+            added = []
+            for t in tags_to_add:
+                if t.strip().lower() not in seen:
+                    tags.append(t)
+                    seen.add(t.strip().lower())
+                    added.append(t)
+            if not added:
+                continue
+            meta["tags"] = tags
+            write_meta(v)
+            updated.append((v["id"], v["title"], added))
+            change("Tagged", v["id"], f"{v['title']}  {green('+ ' + ', '.join(added))}")
+
+        session_updated.extend(updated)
+        print(f"\n{green('Updated'.ljust(10))} {tally((len(updated), 'articles'))}")
+        for folder_id, title, added in updated:
+            print(f"  {cyan(folder_id)}  {bold(title)}  {dim('(' + ', '.join(added) + ')')}")
+
+    print(f"\n{green('Session'.ljust(10))} {tally((len(session_updated), 'articles updated'))}")
+    for folder_id, title, added in session_updated:
+        print(f"  {cyan(folder_id)}  {bold(title)}  {dim('(' + ', '.join(added) + ')')}")
 
 
 def read_article(name):

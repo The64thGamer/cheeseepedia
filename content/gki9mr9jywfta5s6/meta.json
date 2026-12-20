@@ -47,6 +47,18 @@
       "s": "1979-12-20",
       "e": "0000-00-00",
       "desc": "Mentioned during the opening."
+    },
+    {
+      "n": "Skeeball",
+      "desc": "",
+      "s": "1979-12-20",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Asteroids",
+      "desc": "",
+      "s": "1979-12-20",
+      "e": "0000-00-00"
     }
   ],
   "animatronics": [
@@ -154,7 +166,8 @@
     "https://www.newspapers.com/article/reno-gazette-journal-pizza-time-openeing/11194879/"
   ],
   "contributors": [
-    "sudo-trans-pony"
+    "sudo-trans-pony",
+    "Getretrofit"
   ],
   "downloadLinks": [
     {

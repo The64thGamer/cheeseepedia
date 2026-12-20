@@ -1,0 +1,1 @@
+Nolan Bushnell attended the Sparks Grand Opening, and playing Asteroids.

@@ -1,0 +1,1 @@
+Nolan Bushnell and Robert Brock, president of the "Topeka Inn Management", outside the Sparks location.
