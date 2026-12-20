@@ -1,7 +1,21 @@
 {
   "title": "okgymb7rvsv3h8yq.avif",
   "type": "Photos",
-  "tags": ["Mobile, AL (4685 Airport Blvd)"],
-  "startDate": "0000-00-00",
-  "citations": ["https://archive.org/search?query=creator%3A%22PTT1977%22"]
+  "tags": [
+    "Mobile, AL (4685 Airport Blvd)",
+    "Balcony Stage",
+    "Pizza Time Theatre",
+    "Cyberamics"
+  ],
+  "startDate": "1981-08-02",
+  "citations": [
+    "https://archive.org/search?query=creator%3A%22PTT1977%22"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Getretrofit"
+  ]
 }

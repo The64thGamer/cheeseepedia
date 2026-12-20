@@ -1,1 +1,1 @@
-The store's Balcony Stage.
+Arlington's Balcony Stage

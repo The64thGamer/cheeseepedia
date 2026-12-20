@@ -56,6 +56,7 @@ FAN_CHANNELS = [
     "@FreddyTrap",
     "@Park_Relics",
     "@spcom",
+    "@RyderReviewsEverything",
     "@SmittysSuperService",
     "@CircusShowplace",
     "@NativeNew_Yorker",
