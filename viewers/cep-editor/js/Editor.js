@@ -57,7 +57,7 @@ const META_MAP = {
     fields: [
       { key: 'n', label: 'Name',  type: 'line', suggestions: 'franchisees' },
       { key: 's', label: 'Start', type: 'date', break: true },
-      { key: 'e', label: 'End',   type: 'date' },
+      { key: 'e',    label: 'End',   type: 'date' },
     ],
   },
   animatronics: {
@@ -195,11 +195,11 @@ async function showEdit() {
     const Editor = await loadToast();
     toastEditor = new Editor({
       el: document.getElementById('ToastUI'),
-      initialEditType: 'wysiwyg',
-      previewStyle: 'tab',
-      height: '50em',
-      initialValue: scratch['content.md'] || '',
-      events: { change: () => { scratch['content.md'] = toastEditor.getMarkdown(); } },
+                             initialEditType: 'wysiwyg',
+                             previewStyle: 'tab',
+                             height: '50em',
+                             initialValue: scratch['content.md'] || '',
+                             events: { change: () => { scratch['content.md'] = toastEditor.getMarkdown(); } },
     });
   } else {
     toastEditor.setMarkdown(scratch['content.md'] || '');
@@ -214,10 +214,20 @@ function updateAuthUI() {
   const loggedIn = hasSession();
   document.getElementById('ButtonLogin').style.display = loggedIn ? 'none' : '';
   document.getElementById('ButtonSubmit').style.display = loggedIn ? '' : 'none';
+  if (loggedIn) document.getElementById('ButtonRelogin').style.display = 'none';
 }
 
 function openLogin() {
   window.open(LOGIN_URL, 'cepLogin', 'width=420,height=520');
+}
+
+function relogin() {
+  localStorage.removeItem('discourse_user_api_key');
+  localStorage.removeItem('discourse_client_id');
+  document.getElementById('ButtonRelogin').style.display = 'none';
+  document.getElementById('SubmitStatus').textContent = '';
+  updateAuthUI();
+  openLogin();
 }
 
 window.addEventListener('storage', e => {
@@ -332,6 +342,7 @@ export async function loadFolder(articleId) {
     }
   }
   document.getElementById('ButtonLogin').onclick = openLogin;
+  document.getElementById('ButtonRelogin').onclick = relogin;
   updateAuthUI();
   document.getElementById('ButtonSubmit').onclick = submitZip;
   document.getElementById('ButtonEdit').onclick = showEdit;
@@ -421,32 +432,32 @@ function initMetaFields() {
   loadMetaData();
 
   if ((metaData.type || '').toLowerCase() === 'videos' && !metaData.pageThumbnailVideo
-      && /^https?:\/\//i.test((metaData.title || '').trim())) {
+    && /^https?:\/\//i.test((metaData.title || '').trim())) {
     metaData.pageThumbnailVideo = metaData.title.trim();
-    metaData.title = '';
-    saveMetaData();
-  }
-  for (const [key, cfg] of Object.entries(META_MAP)) {
-    RENDERERS[cfg.type](key, cfg);
-    if (cfg.break) applyBreak(document.getElementById(cfg.el));
-  }
+  metaData.title = '';
+  saveMetaData();
+    }
+    for (const [key, cfg] of Object.entries(META_MAP)) {
+      RENDERERS[cfg.type](key, cfg);
+      if (cfg.break) applyBreak(document.getElementById(cfg.el));
+    }
 
-  applyTypeVisibility();
-  const typeEl = document.getElementById('MetaType');
-  if (typeEl && !typeEl.dataset.visBound) {
-    typeEl.dataset.visBound = '1';
-    typeEl.addEventListener('change', applyTypeVisibility);
-  }
+    applyTypeVisibility();
+    const typeEl = document.getElementById('MetaType');
+    if (typeEl && !typeEl.dataset.visBound) {
+      typeEl.dataset.visBound = '1';
+      typeEl.addEventListener('change', applyTypeVisibility);
+    }
 
-  const thumbEl = document.getElementById('MetaThumbnail');
-  if (thumbEl && !thumbEl.dataset.previewBound) {
-    thumbEl.dataset.previewBound = '1';
-    thumbEl.addEventListener('input', updateThumbnailPreview);
-    document.getElementById('ButtonThumbUpload').onclick = pickThumbImage;
-    document.getElementById('ButtonThumbRemove').onclick = removeThumbImage;
-  }
-  refreshThumbUpload();
-  updateThumbnailPreview();
+    const thumbEl = document.getElementById('MetaThumbnail');
+    if (thumbEl && !thumbEl.dataset.previewBound) {
+      thumbEl.dataset.previewBound = '1';
+      thumbEl.addEventListener('input', updateThumbnailPreview);
+      document.getElementById('ButtonThumbUpload').onclick = pickThumbImage;
+      document.getElementById('ButtonThumbRemove').onclick = removeThumbImage;
+    }
+    refreshThumbUpload();
+    updateThumbnailPreview();
 }
 
 function refreshThumbUpload() {
@@ -627,14 +638,14 @@ function buildDateField(container, value, onChange) {
   const [y, m, d] = (isPresent ? '0000-00-00' : (value || '0000-00-00')).split('-');
   const currentYear = new Date().getFullYear();
 
-const years = [['PRESENT', 'Present'], ['0000', 'Unknown']];
-for (let yr = 1900; yr <= currentYear + 1; yr++) years.push([String(yr), yr]);
+  const years = [['PRESENT', 'Present'], ['0000', 'Unknown']];
+  for (let yr = 1900; yr <= currentYear + 1; yr++) years.push([String(yr), yr]);
 
-const months = [['00', 'Unknown']];
-MONTHS.forEach((name, i) => months.push([String(i + 1).padStart(2, '0'), name]));
+  const months = [['00', 'Unknown']];
+  MONTHS.forEach((name, i) => months.push([String(i + 1).padStart(2, '0'), name]));
 
-const days = [['00', 'Unknown']];
-for (let dd = 1; dd <= 31; dd++) days.push([String(dd).padStart(2, '0'), dd]);
+  const days = [['00', 'Unknown']];
+  for (let dd = 1; dd <= 31; dd++) days.push([String(dd).padStart(2, '0'), dd]);
 
   const yearSel = makeSelect(years, isPresent ? 'PRESENT' : y);
   const monthSel = makeSelect(months, m);
@@ -840,11 +851,11 @@ const RENDERERS = {
     bindLine(el, metaData[key], v => { metaData[key] = v; saveMetaData(); }, sugg(cfg.suggestions));
   },
   dropdown: makeSimpleRenderer(bindExistingDropdown),
-  date: makeSimpleRenderer(buildDateField),
-  boolean: makeSimpleRenderer(bindCheckbox),
-  pair: renderPairField,
-  list: renderListField,
-  objectList: renderObjectListField,
+                                                                                                                                                                                                                                      date: makeSimpleRenderer(buildDateField),
+                                                                                                                                                                                                                                      boolean: makeSimpleRenderer(bindCheckbox),
+                                                                                                                                                                                                                                      pair: renderPairField,
+                                                                                                                                                                                                                                      list: renderListField,
+                                                                                                                                                                                                                                      objectList: renderObjectListField,
 };
 
 function refreshPhotoButtons() {
@@ -922,8 +933,6 @@ function addGalleryImages() {
   input.onchange = () => {
     for (const file of input.files) {
       if (!IMAGE_EXT.test(file.name)) continue;
-      // photo.avif / lowphoto.avif are reserved for the article's own single
-      // photo - gallery images always keep their real, original filename.
       if (file.name in FILE_MAP) continue;
 
       scratch[file.name] = file;
@@ -953,6 +962,12 @@ async function submitZip() {
   const key = localStorage.getItem('discourse_user_api_key');
   const clientId = localStorage.getItem('discourse_client_id');
   const msg = document.getElementById('SubmitStatus');
+  const reloginBtn = document.getElementById('ButtonRelogin');
+  const showSubmitError = text => {
+    msg.textContent = `${text} Download your edits and then re-login.`;
+    reloginBtn.style.display = '';
+  };
+
   if (!key || !clientId) { msg.textContent = 'Log in first.'; return; }
 
   await loadJSZip();
@@ -966,10 +981,14 @@ async function submitZip() {
     currentFolder = randomId();
   }
 
+  reloginBtn.style.display = 'none';
   msg.textContent = 'Submitting...';
 
   if (thumbUpload && !thumbUpload.sent) {
-    if (!(await submitThumbUpload(key, clientId))) { msg.textContent = 'Thumbnail image submit failed.'; return; }
+    if (!(await submitThumbUpload(key, clientId))) {
+      showSubmitError('Thumbnail image submit failed.');
+      return;
+    }
     thumbUpload.sent = true;
   }
 
@@ -984,7 +1003,12 @@ async function submitZip() {
     body: blob,
   });
 
-  msg.textContent = res.ok ? 'Submitted for review.' : `Submit failed: ${(await res.json().catch(() => ({}))).error || res.status}`;
+  if (res.ok) {
+    msg.textContent = 'Submitted for review.';
+  } else {
+    const err = (await res.json().catch(() => ({}))).error || res.status;
+    showSubmitError(`Submit failed: ${err}`);
+  }
 }
 
 function reuploadZip() {
@@ -1008,8 +1032,6 @@ function reuploadZip() {
       document.getElementById(`Button${cfg.name}`).style.display = '';
     }
 
-    // Any .avif files in the zip beyond the known FILE_MAP entries are
-    // gallery images saved under their own filenames - restore those too.
     galleryFiles = [];
     for (const entry of Object.values(zip.files)) {
       if (entry.dir || entry.name in FILE_MAP || !IMAGE_EXT.test(entry.name)) continue;
@@ -1023,12 +1045,12 @@ function reuploadZip() {
     if (toastEditor) toastEditor.setMarkdown(scratch['content.md'] || '');
   };
 
-  input.click();
+    input.click();
 }
 
 function randomId(len = 16) {
   return Array.from(crypto.getRandomValues(new Uint8Array(len)))
-    .map(b => 'abcdefghijklmnopqrstuvwxyz0123456789'[b % 36]).join('');
+  .map(b => 'abcdefghijklmnopqrstuvwxyz0123456789'[b % 36]).join('');
 }
 
 async function pageExists(folder) {
@@ -1041,9 +1063,6 @@ async function pageExists(folder) {
   }
 }
 
-// Resolves a folder id (as passed via ?tag=) to that article's real title,
-// so a link can reference a page by its folder id without the author needing
-// to know or type out its display title.
 async function lookupTitle(folder) {
   if (!folder) return null;
   try {
@@ -1056,15 +1075,12 @@ async function lookupTitle(folder) {
   }
 }
 
-// Matches a ?type= URL param against the MetaType dropdown's option values.
-// Tries an exact case-insensitive match first, then tolerates a missing
-// trailing "s" (e.g. "Review" -> "Reviews"), then falls back to a prefix match.
 function matchTypeOption(typeEl, typeParam) {
   if (!typeEl || !typeParam) return null;
   const wanted = typeParam.trim().toLowerCase();
   const options = Array.from(typeEl.options).map(o => o.value);
   return options.find(v => v.toLowerCase() === wanted)
-    || options.find(v => v.toLowerCase() === `${wanted}s`)
-    || options.find(v => v.toLowerCase().startsWith(wanted))
-    || null;
+  || options.find(v => v.toLowerCase() === `${wanted}s`)
+  || options.find(v => v.toLowerCase().startsWith(wanted))
+  || null;
 }
