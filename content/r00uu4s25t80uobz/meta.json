@@ -1,5 +1,5 @@
 {
-  "title": "The Chuck E. Cheese Show",
+  "title": "The Chuck E. Cheese Show (2014)",
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
@@ -70,5 +70,9 @@
     "Studio C USB + MicroSD",
     "3-Stage DVD",
     "Cyberamics DVD"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

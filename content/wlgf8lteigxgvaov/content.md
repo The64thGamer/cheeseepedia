@@ -9,7 +9,7 @@ Without prior knowledge of the event, the only way to guess before the end that 
 ## Summary
 
 The ***Save The Colander Telethon* is a simulated telethon that pretends to be gathering pledges from ShowBiz Pizza Place stores across the country live for their support to make the [Crazy Colander Head Night (Event)] event a reality.
-In actuality, the event was already confirmed to be happening, and stores that received this tape also received all promo items needed for the event. The tape's true purpose is to hype up stores for the event by showcasing the Colander-head movement, alongside demonstrations of the upcoming [Crazy Colander Head Night] showtape songs, and demonstrations of the [3 Birthday Shows - Colander History - Indoctrination Skit] that employees will perform with guests.
+In actuality, the event was already confirmed to be happening, and stores that received this tape also received all promo items needed for the event. The tape's true purpose is to hype up stores for the event by showcasing the Colander-head movement, alongside demonstrations of the upcoming [Crazy Colander Head Night] showtape songs, and demonstrations of the [3 Birthday, Colander History/Indoctrination] that employees will perform with guests.
 The event would physically take place in Creative Engineering, with the audience comprising entirely of Creative Engineering employees. All of them would receive a signed character photo after the event.**
 
 ### Contents Summary

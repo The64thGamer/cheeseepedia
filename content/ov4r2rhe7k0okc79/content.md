@@ -27,7 +27,8 @@ The company is most well known for its creation of the [Rock-afire Explosion] fo
 ### 1977
 
 * At an Unknown Date, the first Friendly Freddy is produced by CEI.[8]
-* At an Unknown Date, multiple Head only animatronics and a Dracula Animatronic are produced. These Bots and Friendly Freddy would appear at the 1977 IAAPA Expo.[9] [10]
+* At an Unknown Date, the first Wolfman is produced by CEI.
+* At an Unknown Date, multiple Head only animatronics and a Dracula Animatronic are produced. These Bots, Wolfman, and Friendly Freddy would appear at the 1977 IAAPA Expo.[9] [10]
 * Creative Engineering is tasked by Santa's Village in New Hampshire to produce a Show. The show is later called the 'Santa Clause Revue'.[8]
 * Creative Engineering begins work on the [Bear Country Jubilee].[8]
 * At an Unknown Date, CEI creates a Promotional Pamphlet to Sell and Showcase Shows produced, featuring the first use of 'Electronimation'.[8]
@@ -38,8 +39,15 @@ The company is most well known for its creation of the [Rock-afire Explosion] fo
 
 * At an Unknown Date, CEI sells a Friendly Freddy to Magic World in Tennessee.[15]
 * At an Unknown Date, CEI builds the First Bear Country Jubilee.
-* At an Unknown Date, CEI builds the 78' Wolf Pack 5.
+* At an Unknown Date, CEI builds the 78' Wolf Pack 5, reusing the Wolfman bot from 77'.
 * At the 1978 IAAPA Expo, CEI showcases the Wolf Pack 5.[12]
+* At the IAAPA, CEI sells the 78' Wolf Pack 5 to a Theme Park in Japan.[15]
+* At the IAAPA, CEI sells a Wolf Pack 5 to King's Dominion in Virginia for their Lost World Area.[14] [15]
+* At the IAAPA, CEI sells a Wolf Pack 5 to La Ronde in Montreal Canada for their 'Man and His World' Exhibition.[15]
+* At the IAAPA, CEI sells a Wolf Pack 5 to Italpark in Bueno Aires, Argentina.[15]
+* At the IAAPA, CEI sells a Wolf Pack 5 to Pyramid Place in Toronto Canada.[15]
+* A Wolf Pack 5 is sold as a travelling show in Europe.[15]
+* CEI begins building five Wolf Pack 5 shows for the customers from the 78' IAAPA.
 
 ### 1979
 
@@ -49,23 +57,16 @@ The company is most well known for its creation of the [Rock-afire Explosion] fo
 
 #### Unknown
 
-* At an Unknown Date, CEI builds the First Hard Luck Bears and 79' Wolf Pack 5.
-* At an Unknown Date, CEI sells a Wolf Pack 5 to King's Dominion in Virginia for their Lost World Area.[14] [15]
-* At an Unknown Date, CEI sells a Wolf Pack 5 to La Ronde in Montreal Canada for their 'Man and His World' Exhibition.[15]
+* At an Unknown Date, CEI builds the First Hard Luck Bears and the 79' Wolf Pack 5
 * At an Unknown Date, CEI sells a Custom Show containing The Wolfman, Fats, and Friendly Freddy to Gaslight Village in New York.[15]
-* At an Unknown Date, CEI sells a Wolf Pack 5 to Italpark in Bueno Aires, Argentina.[15]
-* At an Unknown Date, CEI sells a Wolf Pack 5 to Pyramid Place in Toronto Canada.[15]
 * At an Unknown Date, CEI begins to Host a Traveling Show in Europe.[15]
 * At an Unknown Date, CEI sells a Hard Luck Bears to Carowinds in Charlotte, North Carolina.[15]
-* At an Unknown Date, CEI sells an Unknown Show to Americana in Middletown Ohio.[15]
 
 ### Unknown 1970's
 
-* At an Unknown Date, CEI produces Lazlo The Great and creates a Promo Pamphlet. [7]
-* In either the 77 & 78 IAAPA Expos or 78 & 79 IAAPA Expos, Nolan Bushnell attempts to buy Animatronics from CEI but is rejected by Aaron's fears Atari would reengineer His animatronics.
+* In either the 77 & 78 IAAPA Expos or 78 & 79 IAAPA Expos, Nolan Bushnell attempts to buy Animatronics from CEI, but is rejected by Aaron because he feared Atari would reverse engineer his animatronics.
 * At an Unknown Date, CEI retrofits Magic World's Show into the 'Confederate Critter Show'.
 * At an Unknown Date, CEI sells a Bear Country Jubilee to Morey's Pier in New Jersey.[15]
-* At an Unknown Date, CEI sells the 78' Wolf Pack 5 to a Theme Park in Japan.[15]
 
 ### 1980
 
@@ -83,6 +84,10 @@ The company is most well known for its creation of the [Rock-afire Explosion] fo
 ### 1983
 
 * on July 7th 1983, MundoMágico in Santiago Chile Premiers their Hard Luck Bears, sold by CEI at an unknown time.[16]
+
+#### 1984
+
+* CEI produces Lazlo The Great and creates a Promo Pamphlet. [7]
 
 ### Unknown 1980's
 

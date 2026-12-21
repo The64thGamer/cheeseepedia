@@ -11,7 +11,7 @@ When comparing to the alternate [C&R SVHS (Pre-93)] released at the time, both f
 
 This format was only produced for 3 years before it was replaced with R12 SVHS (Post-93).
 
-- [CEC Christmas '90]
+- [CEC Christmas 90]
 - [CEC Jan '91]
 - CEC Live
 - [CEC Future]
@@ -19,7 +19,7 @@ This format was only produced for 3 years before it was replaced with R12 SVHS (
 - CEC TV Classics '91
 - [CEC Games]
 - [Land Of 1,000 Dances]
-- [CEC September 1991 Show]
+- [CU September 91/Wave]
 - [CEC Xmas 1991 Show]
 - [CEC Rock It Into Space]
 - Taking Care of Business, Rhyming Rap

@@ -24,8 +24,8 @@ The Studio C version of this live show does not include the intro and outro with
 | 1999         | [April 1999] | Studio C 4X Laserdisc + Files|
 | 1999         | [August 1999] | Studio C 3X DVD + Floppy|
 | 1999         | [Chuck E's Holiday Party 1999] | Studio C 3X DVD + Floppy|
-| 2000         | [Chuck E's Variety Show - Best of 1999] | Studio C 3X DVD + Floppy|
-| 2001         | [Chuck E's Holiday Party 2001] | Studio C 3X DVD + Floppy|
+| 2000         | [Chuck E's Variety Show (Best of 1999)] | Studio C 3X DVD + Floppy|
+| 2001         | [Chuck E's Holiday Party (Holiday 2001 Show)] | Studio C 3X DVD + Floppy|
 
 
 

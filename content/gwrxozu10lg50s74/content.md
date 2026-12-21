@@ -14,7 +14,7 @@ This format was only produced for 5 years before being replaced with C&R SVHS (P
 - [CEC Summertime]
 - CEC Grammy Awards
 - [CEC Dance Showtape]
-- [CEC Home for the Holidays]
+- [Home for Holidays Showtape]
 - CEC Fractured Classics
 - CEC Kiddie Songs
 - [Chuck E. Cheese Shows (CEC Best of 1988)]
@@ -25,9 +25,9 @@ This format was only produced for 5 years before being replaced with C&R SVHS (P
 - CEC Kids / American Pride
 - [CEC TV Classics]
 - [CEC Summer 1990 (3 Skits)]
-- [CEC September 1990 Show]
+- [CEC September 90]
 - CEC Cyberstar Diagnostics Tape
-- [CEC Christmas '90]
+- [CEC Christmas 90]
 - [CEC Jan '91]
 - CEC Live
 - [CEC Future]
@@ -35,7 +35,7 @@ This format was only produced for 5 years before being replaced with C&R SVHS (P
 - CEC TV Classics '91
 - [CEC Games]
 - [Land Of 1,000 Dances]
-- [CEC September 1991 Show]
+- [CU September 91/Wave]
 - [CEC Xmas 1991 Show]
 - [CEC Rock It Into Space]
 - Taking Care of Business, Rhyming Rap

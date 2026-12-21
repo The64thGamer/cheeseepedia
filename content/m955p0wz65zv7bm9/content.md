@@ -7,9 +7,9 @@ The event started with Colander Night packages being sent to participating resta
 
 - Customized Colanders for [Billy Bob (Animatronic)], [Mitzi Mozzarella (Animatronic)], [Fatz Geronimo (Animatronic)], [Rolfe Dewolfe & Earl Schmerle (Animatronic)], [Dook Larue (Animatronic)], and [Beach Bear (Animatronic)].
 - The [Crazy Colander Head Night] showtape.
-- The [3 Birthday Shows - Colander History - Indoctrination Skit] showtape.
+- The [3 Birthday, Colander History/Indoctrination] showtape.
 - The [Save The Colander Telethon (1983)] video tape.
-- A set of 8 large cue cards drawn by Dave Thomas, used for the [3 Birthday Shows - Colander History - Indoctrination Skit] skit.
+- A set of 8 large cue cards drawn by Dave Thomas, used for the [3 Birthday, Colander History/Indoctrination] skit.
 - Colander Installation Print-Outs
 - Unknown amount of Laugh Your Shoe Off on Colander Head Night Posters
 - Unknown amount of 'The Colander Gazette - Vol 1. No. 1'
@@ -17,11 +17,11 @@ The event started with Colander Night packages being sent to participating resta
 - Unknown amount of Rock-afire Explosion Record 7 (1983)
 - Unknown amount of signed Billy Bob, Mitzi Mozzarella, Fatz, Beach Bear, and Dook Larue Colander Photographs.
 
-Employees would watch the [Save The Colander Telethon (1983)], which was designed to hype up stores for the promotion by pretending to be a live telethon that stores could call in to confirm their approval of the event. A section during the telethon also trained employees on how to properly perform during the [3 Birthday Shows - Colander History - Indoctrination Skit] segment of the event. The end of the tape would include a 10 minute instruction video on installing the character's colanders.
+Employees would watch the [Save The Colander Telethon (1983)], which was designed to hype up stores for the promotion by pretending to be a live telethon that stores could call in to confirm their approval of the event. A section during the telethon also trained employees on how to properly perform during the [3 Birthday, Colander History/Indoctrination] segment of the event. The end of the tape would include a 10 minute instruction video on installing the character's colanders.
 
 ### Showtapes
 
-Employees would then replace the standard tape with the [Crazy Colander Head Night] tape, and the Birthday reel with the new [3 Birthday Shows - Colander History - Indoctrination Skit] reel. This birthday reel would function like the standard [3-Birthday Reel], but had two additional shows, 'History of the Colander' and 'Indoctrination Skit' on it that could be requested by any customer to be played at any time.[1] Customers could find out about these shows through the standard tape, or by reading the freely offered Colander Gazette, which was also referenced by the show. The main characters were also dressed in custom colanders throughout the month.
+Employees would then replace the standard tape with the [Crazy Colander Head Night] tape, and the Birthday reel with the new [3 Birthday, Colander History/Indoctrination] reel. This birthday reel would function like the standard [3-Birthday Reel], but had two additional shows, 'History of the Colander' and 'Indoctrination Skit' on it that could be requested by any customer to be played at any time.[1] Customers could find out about these shows through the standard tape, or by reading the freely offered Colander Gazette, which was also referenced by the show. The main characters were also dressed in custom colanders throughout the month.
 'History of the Colander' would need to be additionally performed with an employee, whom would come out as 'Johnny DeJockimo' (official spelling unknown) to hold up cue cards and interact with Fatz. 'Indoctrination Skit' would need to have at least one patron wearing a colander who was not part of the Colander Head club yet, and likely one employee watching to confirm the patron would take on the oath to receive their prizes. During Wednesday nights where many patrons would be showing up in colanders, it is inferred that the store would schedule indoctrinations for each group as needed.
 The Crazy Colander Head Night tape had an accompanying record for patrons to purchase, being Rock-afire Explosion Record 7 (1983)|Rock-afire Explosion Record 7, which came with 'Strain Your Brain' and 'Born to Run' from the tape.
 
@@ -31,12 +31,12 @@ The main point of the event was to encourage customers to go home after their vi
 
 ### Prizes
 
-Once a patron has gone through the [3 Birthday Shows - Colander History - Indoctrination Skit] at any time throughout March, they receive a [Colander Head Club Membership Card (1983)]. On Wednesday nights, if they wear their colander and bring their membership card, they receive 6 free tokens, 1 free Coke, and a signed photo of one of the Rock-afire cast. Stores would give out the same character to everyone on a given night, but there was no exact order told to stores.[1] This means going to different stores on the same night could allow patrons to collect all the photos early, or receive duplicates.
+Once a patron has gone through the [3 Birthday, Colander History/Indoctrination] at any time throughout March, they receive a [Colander Head Club Membership Card (1983)]. On Wednesday nights, if they wear their colander and bring their membership card, they receive 6 free tokens, 1 free Coke, and a signed photo of one of the Rock-afire cast. Stores would give out the same character to everyone on a given night, but there was no exact order told to stores.[1] This means going to different stores on the same night could allow patrons to collect all the photos early, or receive duplicates.
 
 ### Crazy Colander Contest
 
 During Wednesday Nights, a contest would be held to determine who had the most crazily decorated colander. This contest was dubbed the 'Crazy Colander Contest', though one store was noted as it being referred to as the 'Super Grand National First Annual ShowBiz Pizza Place Colander Head Contest'.[5]  Winners would receive 'crazy prizes' that aren't detailed specifically. Photos of the winners would be taken and entered into a national contest. The grand prize winner of this contest would get a '...crazy all expense paid vacation, FANTASY DESIGNED especially for you and your family'. This is not to be confused with the trip to Disney World prize given out at a similar contest held during the [ShowBiz's Fabulous Fall Festival (Event)].[1]
-Each person entered in the contest would get a picture taken of their colander. This photo would then have the person's name, phone number, and address written on the back, and the store number written on the front. These would be sent to Creative Engineering for them to hold in a set of 9 massive scrapbooks.[2] These photos would be then featured in the The Colander Gazette - Fall Edition later in September of 1983. During the [3 Birthday Shows - Colander History - Indoctrination Skit], it is mentioned for patrons to bring in photos of them wearing their colanders outside of ShowBiz Pizza Places, which would be taken and posted on a bulletin board in the restaurant.
+Each person entered in the contest would get a picture taken of their colander. This photo would then have the person's name, phone number, and address written on the back, and the store number written on the front. These would be sent to Creative Engineering for them to hold in a set of 9 massive scrapbooks.[2] These photos would be then featured in the The Colander Gazette - Fall Edition later in September of 1983. During the [3 Birthday, Colander History/Indoctrination], it is mentioned for patrons to bring in photos of them wearing their colanders outside of ShowBiz Pizza Places, which would be taken and posted on a bulletin board in the restaurant.
 
 ### Colander Head Parties
 

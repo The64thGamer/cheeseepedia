@@ -1,12 +1,12 @@
 ***ShowBiz's Fabulous Fall Festival* was a 3 month long event spanning from September 5 - November 24, 1983.
 The event would host special nights with deals and free prizes every Monday - Thursday, with the weekend nights having
-just the new [Beatles White Album] show played.**
+just the new [White Album Showtape] show played.**
 
 ## Event
 
 Some time before September 5th, participating stores would recieve a package containing:
 
-- The [Beatles White Album] showtape.
+- The [White Album Showtape] showtape.
 - The [4 Birthday Skits] showtape.
 - For stores who had not gone through the [The Amazing Uncle Klunk Traveling Show (Event)], a [Fatz Showtape (Uncle Klunk Install 2 Stg)].
 - An unknown amount of [Billy Bob Deputy Badge (1983)]
@@ -19,7 +19,7 @@ Some time before September 5th, participating stores would recieve a package con
 - An unknown amount of [Signed Fatz Colander Photograph (1983)], reused from the March 1983 [Crazy Colander Head Night (Event)]
 - An unknown amount of The Colander Gazette - Fall Edition (September 1983)|The Colander Gazette - Fall Edition
 
-The [Crazy Colander Head Night], [3 Birthday Shows - Colander History - Indoctrination Skit], and [Country Night] showtapes would also be reused from the backroom.
+The [Crazy Colander Head Night], [3 Birthday, Colander History/Indoctrination], and [Country Showtape] showtapes would also be reused from the backroom.
 
 ### Little Paws Fan Club
 
@@ -35,7 +35,7 @@ $3.50, having all you can eat Pizza and Salad Bar. Patrons also recieved free pr
 
 ### Country & Western Night (Tuesdays & Thursdays)
 
-From 5pm to closing on these nights, the reused [Country Night] showtape
+From 5pm to closing on these nights, the reused [Country Showtape] showtape
 would be played. The Rock-afire cast would be adorned with full country outfits during this time as well.[2]
 Patrons would receive free balloons and a free Billy Bob Deputy Badge (1983)|Billy Bob Deputy Badge.[1] For
 patrons wearing 'western duds', they would receive 5 game tokens upon entry. If patrons have a Billy Bob's Official
@@ -57,7 +57,7 @@ cash.[1]
 
 ### New Stage Shows (Fridays, Saturdays, & Sundays)
 
-From 5pm to closing on these nights, the [Beatles White Album] tape would exclusively be played.[1]
+From 5pm to closing on these nights, the [White Album Showtape] tape would exclusively be played.[1]
 
 ### ShowBiz Halloween Party
 

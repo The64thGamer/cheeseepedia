@@ -1,10 +1,10 @@
 {
-  "title": "CEC Home for the Holidays",
+  "title": "Home for Holidays Showtape",
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
   ],
-  "startDate": "1987-12-00",
+  "startDate": "1987-11-24",
   "endDate": "1987-12-00",
   "contributors": [
     "sudo-trans-pony",
@@ -26,5 +26,9 @@
       "n": "Connie Nelson",
       "role": "Voice of Helen Henny"
     }
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

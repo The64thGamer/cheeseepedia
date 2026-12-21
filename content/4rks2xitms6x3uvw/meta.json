@@ -1,5 +1,5 @@
 {
-  "title": "Summertime 2001",
+  "title": "Summer 2001/2002",
   "startDate": "2001-07-00",
   "endDate": "2001-08-00",
   "pageThumbnailFile": "Ow2_Rl6uPT7cXdfhFzOv.avif",
@@ -70,5 +70,9 @@
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

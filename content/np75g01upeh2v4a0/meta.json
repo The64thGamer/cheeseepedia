@@ -1,5 +1,5 @@
 {
-  "title": "Country Night",
+  "title": "Country Showtape",
   "startDate": "1983-06-00",
   "endDate": "0000-00-00",
   "pageThumbnailFile": "AxfGbd5_6eFdnQNDIk3J.avif",
@@ -20,5 +20,9 @@
   "type": "Showtapes",
   "tags": [
     "ShowBiz Pizza Place"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

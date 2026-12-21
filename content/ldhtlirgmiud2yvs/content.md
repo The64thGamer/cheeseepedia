@@ -9,8 +9,8 @@ These cases would stay in storage at the [ShowBiz Pizza Time Corporate Office] u
 
 The shows on the discs are from October 10, 1990 to August 20, 1992, covering full showtapes for 3-Stage, Cyberamics and Cabaret, Live Shows, Birthday Shows, and Random Movements.
 
-- [CEC September 1990 Show] (October)
-- [CEC Christmas '90] (November 9)
+- [CEC September 90] (October)
+- [CEC Christmas 90] (November 9)
 - [CEC Jan '91] (December 10)
 - [Chuck E. Cheese's Live 90] (December 31)
 - [CEC Beach Bowzers Showtape] (March 11)
@@ -19,7 +19,7 @@ The shows on the discs are from October 10, 1990 to August 20, 1992, covering fu
 - CEC TV Classics '91 (June)
 - [CEC Games] (July 9)
 - [Land Of 1,000 Dances] (September)
-- [CEC September 1991 Show] (September 10)
+- [CU September 91/Wave] (September 10)
 - [CEC Xmas 1991 Show] (December 6)
 - [CEC Rock It Into Space] (December 11)
 - Taking Care of Business, Rhyming Rap (January)

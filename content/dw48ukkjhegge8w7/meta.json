@@ -1,5 +1,5 @@
 {
-  "title": "September 2000 Show",
+  "title": "The Chuck E. Cheese Show (2000)",
   "startDate": "2000-09-01",
   "endDate": "2000-11-26",
   "pageThumbnailFile": "II_jNqmGA1F7FlfiC2f2.avif",
@@ -67,5 +67,9 @@
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

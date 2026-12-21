@@ -1,4 +1,4 @@
-***60 Minute Emergency Back-Up*** was a shortened emergency backup version of the [Best of CEC TV 1993], lasting from May 1993 to the [Chuck E's Variety Show - Best of 1999] in January 2000.
+***60 Minute Emergency Back-Up*** was a shortened emergency backup version of the [Best of CEC TV 1993], lasting from May 1993 to the [Chuck E's Variety Show (Best of 1999)] in January 2000.
 The tape is only 60 minutes compared to the full tape's 84 minutes. It cuts off just before the 1 minute countdown into Segment 5.[1]
 
 ## Show List

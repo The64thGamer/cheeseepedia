@@ -27,10 +27,10 @@ Before Chuck E. Cheese Live, Chuck E. Cheese starts calling all the kids, lettin
 | 1990         | [CEC American Pride / Neighbors]        | Cyberamics Reel                   |
 | 1990         | [CEC Kids / American Pride]             | Cyberamics Reel                   |
 | 1990         | [CEC Summer 1990 (3 Skits)]             | Cyberamics Reel                   |
-| 1990         | [CEC September 1990 Show]               | Cyberamics Reel    |
-| 1990         | [CEC Christmas '90]                     | Cyberamics Reel    |
+| 1990         | [CEC September 90]               | Cyberamics Reel    |
+| 1990         | [CEC Christmas 90]                     | Cyberamics Reel    |
 
 ## Trivia:
 1. The [Cyberamics Betamax] version of the show would be tested at [Arlington, TX (2216 S Fielder Rd)]. It would be converted to the standard [C&R SVHS (Pre-93)] in 1988.
 2. When originally released, it was a separate reel independent from the main show. 
-3. Starting with [Chuck E. Cheese Shows (Best of 1988)], Chuck E. Cheese Live would be available to be played as a "Special" from the Cyberstar Panel. It was available as late as [CEC Christmas '90].
+3. Starting with [Chuck E. Cheese Shows (Best of 1988)], Chuck E. Cheese Live would be available to be played as a "Special" from the Cyberstar Panel. It was available as late as [CEC Christmas 90].

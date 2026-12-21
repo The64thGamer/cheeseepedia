@@ -69,11 +69,11 @@ This show is made up of songs and intermissions reused from various 2000 - 2002 
 ## Trivia:
 
 - Most of the songs and intermissions in this show are reused.
-  - 'The Muffin Man' is reused from [Just for Kids Show 2000].
-  - 'Wildlife' is reused from [Summertime 2000].
-  - 'Chuck E.', 'Drinkin' A Coca-Cola', 'Jump', and 'Closing Time?' are reused from [September 2000 Show].
+  - 'The Muffin Man' is reused from [Just for Kids Show (April 2000)].
+  - 'Wildlife' is reused from [''Summertime'' 2000 (Summer Show 2000)].
+  - 'Chuck E.', 'Drinkin' A Coca-Cola', 'Jump', and 'Closing Time?' are reused from [The Chuck E. Cheese Show (2000)].
   - 'Larger Than Life', 'Baking With Betty', and 'WFW Babysitter' are reused from [January 2001 Show].
-  - 'Humpty Dumpty' and 'Super Jasper' are reused from [Chuck E's Rockin' Rhymes].
+  - 'Humpty Dumpty' and 'Super Jasper' are reused from [Chuck E's Rockin' Rhymes (April 2001 Show)].
   - 'Paper or Plastic', 'Amphicar', and 'Eddie Coker' are reused from [September 2001 Show]. Also featured are bloopers of the 'Sing-along Guys' intermission from that show.
   - 'Tube Explorer' and 'Pasqually's Polka Minute' are reused from January 2002.
   - 'CEC Chuck E. Cheese', 'That's A Deal' and 'Monkey Ninjas' are reused from [April 2002 Show].

@@ -58,8 +58,8 @@ APS files for showtapes exist for all shows starting sometime in 1990, all the w
 
 | Show Type  | APS Show                                  | Showtape / Live Show                                  | Earliest File Date              | Latest File Date               | Format     |
 |------------|-------------------------------------------|-------------------------------------------------------|---------------------------------|--------------------------------|------------|
-| 3-Stage    | CEC September '90 3-Stage APS             | [CEC September 1990 Show]     | October 10, 1990, 8:43:02 AM    | October 10, 1990, 9:33:00 AM   | .sho       |
-| Cyberamics | CEC Christmas '90 Road Stage APS          | [CEC Christmas '90] | October 26, 1990, 9:57:28 AM    | October 27, 1990, 2:09:08 PM   | .roa       |
+| 3-Stage    | CEC September '90 3-Stage APS             | [CEC September 90]     | October 10, 1990, 8:43:02 AM    | October 10, 1990, 9:33:00 AM   | .sho       |
+| Cyberamics | CEC Christmas '90 Road Stage APS          | [CEC Christmas 90] | October 26, 1990, 9:57:28 AM    | October 27, 1990, 2:09:08 PM   | .roa       |
 | Cyberamics | CEC Jan '91 C-Stage APS                   | [CEC Jan '91]                 | October 26, 1990, 4:23:30 PM    | November 14, 1990, 12:35:12 PM | .sho       |
 | Cyberamics | CEC Birthday Wave Road Stage APS          | ---                                                  | October 28, 1990, 9:35:34 AM    | ---                           | .roa       |
 | Cyberamics | CEC Jan '91 Road Stage APS                | [CEC Jan '91]                 | October 31, 1990, 3:08:24 PM    | November 4, 1990, 3:23:34 PM   | .roa       |
@@ -81,11 +81,11 @@ APS files for showtapes exist for all shows starting sometime in 1990, all the w
 | Cyberamics | CEC Games C&amp;R APS                     | [CEC Games]                   | June 9, 1991, 6:05:36 PM        | June 9, 1991, 6:51:28 PM       | .c&amp;r   |
 | 3-Stage    | CEC Games 3-Stage APS                     | [CEC Games]                   | June 17, 1991, 5:04:40 PM       | July 3, 1991, 1:50:36PM        | .3st       |
 | ???        | TV Intro HLF APS                          | ---                                                  | June 23, 1991, 12:03:02 PM      | ---                           | .hlf       |
-| 3-Stage    | September '91 3-Stage APS                 | [CEC September 1991 Show]     | June 23, 1991, 5:07:14 PM       | September 10, 1991, 2:06:04 PM | .3st       |
+| 3-Stage    | September '91 3-Stage APS                 | [CU September 91/Wave]     | June 23, 1991, 5:07:14 PM       | September 10, 1991, 2:06:04 PM | .3st       |
 | 3-Stage    | TV Intro 3-Stage APS                      | ---                                                  | June 24, 1991, 3:34:22 PM       | ---                           | .3st       |
 | Cyberamics | CEC Xmas '91 C&amp;R APS                  | [CEC Xmas 1991 Show]          | August 10, 1991, 11:26:16 AM    | August 14, 1991, 2:26:52 PM    | .c&amp;r   |
-| Cyberamics | September '91 C&amp;R APS                 | [CEC September 1991 Show]     | August 26, 1991, 10:30:42 AM    | September 6, 1991, 9:38:02 AM  | .c&amp;r   |
-| Cyberamics | September '91 Road Stage APS              | [CEC September 1991 Show]     | September 6, 1991, 3:16:36 PM   | September 6, 1991, 12:23:12 PM | .roa       |
+| Cyberamics | September '91 C&amp;R APS                 | [CU September 91/Wave]     | August 26, 1991, 10:30:42 AM    | September 6, 1991, 9:38:02 AM  | .c&amp;r   |
+| Cyberamics | September '91 Road Stage APS              | [CU September 91/Wave]     | September 6, 1991, 3:16:36 PM   | September 6, 1991, 12:23:12 PM | .roa       |
 | Cyberamics | Land Of 1,000 Dances Road Stage APS       | [Land Of 1,000 Dances]        | September 13, 1991, 10:56:48 AM | ---                           | .roa       |
 | Cyberamics | Land Of 1,000 Dances C&amp;R APS          | [Land Of 1,000 Dances]        | September 13, 1991, 2:00:20 PM  | ---                           | .c&amp;r   |
 | 3-Stage    | Land Of 1,000 Dances 3-Stage APS          | [Land Of 1,000 Dances]        | September 17, 1991, 4:09:34 PM  | ---                           | .3st       |

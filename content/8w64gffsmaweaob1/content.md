@@ -88,7 +88,7 @@ REMOVE FLOPPY DISK AND RESET (REBOOT) THE COMPUTER."
     * The music in countdown 7 first appeared in [January 1995].
     * Countdown 2 reuses footage from [April 1999].
     * Countdowns 3 and 5 reuse footage from [January 2001 Show].
-    * Super Jasper - 'Resist The Temptation' is reused from [Chuck E's Rockin' Rhymes].
+    * Super Jasper - 'Resist The Temptation' is reused from [Chuck E's Rockin' Rhymes (April 2001 Show)].
     * Countdowns 1 and 6 reuse footage from [September 2001 Show].
     * 'Pasqually's Polka Minute' is reused from January 2002.
     * 'Pizza Survivor' is reused from [September 2002 Show].

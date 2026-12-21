@@ -1,5 +1,5 @@
 {
-  "title": "Beatles White Album",
+  "title": "White Album Showtape",
   "type": "Showtapes",
   "tags": [
     "ShowBiz Pizza Place"
@@ -26,5 +26,9 @@
     "CREATIVE ENGINEERING WST110-082583 WHITE ALBUM SHOWTAPE LOW SPEED TAILWOUND 082583",
     "CREATIVE ENGINEERING RWST1401-91983 WHITE ALBUM SHOWTAPE REVISED LOW SPEED TAILWOUND 091983",
     "CREATIVE ENGINEERING WST1505 WHITE ALBUM SHOWTAPE LOW SPEED TAILWOUND 082583"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

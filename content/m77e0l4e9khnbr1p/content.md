@@ -1,5 +1,5 @@
 ***3-Stage Sixteen Tons*** was a segment programmed at CEC Corporate by *Brian Hagan* for fun.
-The segment's audio was ripped from the original *ShowBiz Pizza Place* [Country Night] reel that CEC Corporate owned, and programmed by Brian on the 3-Stage using [Animation Programming System]. Due to the segment not ever being produced for stores, the only format it was left on was the Format: APS|APS format, in the form of a floppy disk.
+The segment's audio was ripped from the original *ShowBiz Pizza Place* [Country Showtape] reel that CEC Corporate owned, and programmed by Brian on the 3-Stage using [Animation Programming System]. Due to the segment not ever being produced for stores, the only format it was left on was the Format: APS|APS format, in the form of a floppy disk.
 Corporate would later destroy the original ShowBiz reels in 2000, with *Matt Daniel* ripping the audio off them beforehand.[1]
 
 ## Creation

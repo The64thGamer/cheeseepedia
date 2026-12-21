@@ -1,4 +1,4 @@
-***CEC Home for the Holidays* was released for *Chuck E. Cheese's* locations in December 1987 and was the final Betamax Cyberstar tape released for Cyberamics
+*CEC Home for the Holidays* was released for *Chuck E. Cheese's* locations in November of 1987 and was the final Betamax Cyberstar tape released for Cyberamics
 
 ## 1987 Version
 

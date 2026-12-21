@@ -115,7 +115,7 @@ The footage for Tune Machine and Summertime would be reused with rereleased segm
 * [CEC Personal Favorites Showtape] - CEC Faves 2 lost, Faves 1 video remade in 1989
 * [CEC Rock-N-Roll Classics Showtape] - Lost Entirely
 * [CEC Faves / House Showtape] - CEC Faves 2 lost, Faves 1 video remade in 1989
-* [CEC Home for the Holidays] - Video remade in 1988/1989
+* [Home for Holidays Showtape] - Video remade in 1988/1989
 * [CEC Country / Faves] - CEC Faves 2 & Country 2 lost, Faves 1 and Country 1 video remade in 1989
 * [CEC Tune Machine / Country] - Tune Machine rereleased, Country 2 lost, Country 1 video remade in 1989
 * [CEC Summertime] - Summertime 88 rereleased

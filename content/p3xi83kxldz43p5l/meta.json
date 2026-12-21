@@ -1,5 +1,5 @@
 {
-  "title": "Chuck E's Holiday Party 2001",
+  "title": "Chuck E's Holiday Party (Holiday 2001 Show)",
   "startDate": "2001-12-00",
   "endDate": "2001-12-00",
   "pageThumbnailFile": "J6XWHPOYJ_ciVKSfwCIt.avif",
@@ -40,5 +40,9 @@
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

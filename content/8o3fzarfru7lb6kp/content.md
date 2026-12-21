@@ -14,7 +14,7 @@ Birthday Star 2001 is a modernized update of Birthday Star '95 and builds on the
 | ------------ | --------------------------------------------------------- | ---------------------------------------------------- |
 | 2001         | [January 2001 Show]                     | Studio C 3X DVD + Floppy                             |
 | 2001         | [Chuck E's Rockin’ Rhymes]              | Studio C 3X DVD + Floppy                             |
-| 2001         | [Summertime 2001]                       | Studio C 3X DVD + Floppy                             |
+| 2001         | [Summer 2001/2002]                       | Studio C 3X DVD + Floppy                             |
 | 2001         | [September 2001 Show]                   | Studio C 3X DVD + Floppy                             |
 | 2002         | [January 2002 Show]                     | Studio C 3X DVD + Floppy                             |
 | 2002         | [April 2002 Show]                       | Studio C 3X DVD + Floppy                             |

@@ -1,5 +1,5 @@
 {
-  "title": "Summertime 2000",
+  "title": "''Summertime'' 2000 (Summer Show 2000)",
   "startDate": "2000-07-00",
   "endDate": "2000-08-31",
   "pageThumbnailFile": "xtTy7iCQBlJJCf40JMlv.avif",
@@ -48,5 +48,9 @@
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

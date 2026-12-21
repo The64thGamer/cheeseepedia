@@ -75,7 +75,7 @@ The hardware potentially had minor changes near the end of its life to accommoda
 
 ## Final Showtapes
 
-The first recorded showtape for the [Animation Programming System] was the [CEC September 1990 Show], meaning the presumed last tapes made for the SongCode Control System were:
+The first recorded showtape for the [Animation Programming System] was the [CEC September 90], meaning the presumed last tapes made for the SongCode Control System were:
 
 - CEC Kids / American Pride
   - The last Cyberamics tape.

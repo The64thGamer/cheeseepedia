@@ -1,4 +1,4 @@
-**January 2010** is the first and only show to use the AM and PM Schedule for Studio C. The AM show reuses the [Just for Kids Show 2000] segments and the PM / Existing Stage shows reuse the [CEC TV April 2005 Show] segments.
+**January 2010** is the first and only show to use the AM and PM Schedule for Studio C. The AM show reuses the [Just for Kids Show (April 2000)] segments and the PM / Existing Stage shows reuse the [CEC TV April 2005 Show] segments.
 This played from January to April 2010.
 
 ## Cyberstar 2.00 Update for Studio C

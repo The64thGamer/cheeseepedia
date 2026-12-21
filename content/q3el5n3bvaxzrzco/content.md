@@ -1,5 +1,4 @@
-***3 Birthday Shows - Colander History - Indoctrination Skit* is a Rock-afire Explosion showtape released in
-ShowBiz Pizza Place locations on February 7th 1983.[1]**
+***3 Birthday Shows - Colander History - Indoctrination Skit*** is a Rock-afire Explosion showtape released in ShowBiz Pizza Place locations on February 7th 1983.[1]
 
 ## Special Shows
 
@@ -17,12 +16,12 @@ with Aaron Fechter as the stand-in for Johnny.
 ## Show List
 
 1. **Segment 1**
-    1.  Birthday
+    1. Birthday
 2. **Segment 2**
-    1.  Happy Birthday Medley
+    1. Happy Birthday Medley
 3. **Segment 3**
-    1.  Sal's Birthday
+    1. Sal's Birthday
 4. **Segment 4**
-    1.  Indoctrination
+    1. Indoctrination
 5. **Segment 5**
-    1.  History of the Colander
+    1. History of the Colander

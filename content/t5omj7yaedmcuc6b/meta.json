@@ -1,5 +1,5 @@
 {
-  "title": "CEC September 1991 Show",
+  "title": "CU September 91/Wave",
   "startDate": "1991-09-10",
   "endDate": "1991-12-05",
   "pageThumbnailFile": "n02eKh04LQEEbI5q3DMs.avif",
@@ -49,5 +49,9 @@
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

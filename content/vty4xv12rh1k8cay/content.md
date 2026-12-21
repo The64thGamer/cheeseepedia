@@ -68,7 +68,7 @@ REMOVE FLOPPY DISK AND RESET (REBOOT) THE COMPUTER."
 
 ## Trivia
 
-* This show uses songs from previous shows as countdowns. 'Clementine' and 'Oh Susanna' are from [Just For Kids Show 2000] and 'Jack & Jill' is from [Chuck E's Rockin' Rhymes].
+* This show uses songs from previous shows as countdowns. 'Clementine' and 'Oh Susanna' are from [Just For Kids Show 2000] and 'Jack & Jill' is from [Chuck E's Rockin' Rhymes (April 2001 Show)].
 * The swirl background shown when the band goes through time first appeared in the [August 1996 Show] during 'Turn The Beat Around'.
 * 'I Love A Piano' and 'Italian Street Song' are programmed on all stages and have puppet footage for Studio C.
 * All of the songs in this show are covers.

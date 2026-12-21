@@ -21,12 +21,12 @@ The initial Studio C release of this live show featured no changes from its orig
 | 1999 | [April 1999] | Studio C 4X Laserdisc + Files |
 | 1999 | [August 1999] | Studio C 3X DVD + Floppy |
 | 1999 | [Chuck E's Holiday Party 1999] | Studio C 3X DVD + Floppy |
-| 2000 | [Chuck E's Variety Show - Best of 1999] | Studio C 3X DVD + Floppy |
-| 2000 | [Just for Kids Show 2000] | Studio C 3X DVD + Floppy |
-| 2000 | [Summertime 2000] | Studio C 3X DVD + Floppy |
-| 2000 | [September 2000 Show] | Studio C 3X DVD + Floppy |
+| 2000 | [Chuck E's Variety Show (Best of 1999)] | Studio C 3X DVD + Floppy |
+| 2000 | [Just for Kids Show (April 2000)] | Studio C 3X DVD + Floppy |
+| 2000 | [''Summertime'' 2000 (Summer Show 2000)] | Studio C 3X DVD + Floppy |
+| 2000 | [The Chuck E. Cheese Show (2000)] | Studio C 3X DVD + Floppy |
 | 2000 | [Chuck E's Holiday Party 2000] | Studio C 3X DVD + Floppy |
-| 2001 | [Chuck E's Holiday Party 2001] | Studio C 3X DVD + Floppy |
+| 2001 | [Chuck E's Holiday Party (Holiday 2001 Show)] | Studio C 3X DVD + Floppy |
 
 ## APS Files
 
@@ -43,4 +43,4 @@ All three segments’ files were last updated between March 20, 1992, and March 
 * The instrumental for 'Havin' A Party' is reused from 'Treat ‘Em Like You Wanna Be Treated' from Friends 91.
 * Chuck E.'s Place first debuted in Friends 91, and would also be reused as part of "Land of 1000 Dances" in 1991.
 * This live show's footage is reused from "Land of 1000 Dances", with the only additions being "Havin' a Party" text during the clapping portion and text showing the dictionary definitions for "fun". The footage for the "Chuck E.'s Place" portion is reused with no edits. 
-* [Chuck E's Holiday Party 2001] included the original version of ‘Havin' a Party’ instead of the 2001 remake due to reusing the show DVD from 1999.
+* [Chuck E's Holiday Party (Holiday 2001 Show)] included the original version of ‘Havin' a Party’ instead of the 2001 remake due to reusing the show DVD from 1999.

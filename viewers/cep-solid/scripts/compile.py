@@ -38,6 +38,7 @@ FAN_CHANNELS = [
     "@showbizcec4985",
     "@Big_Chuck_Official",
     "@christhrash9124",
+    "@linkgabo1",
     "@chuckaround",
     "@odysseyofanimatronics",
     "@CECPineville",

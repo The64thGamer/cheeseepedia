@@ -1,5 +1,5 @@
 {
-  "title": "Chuck E's Rockin' Rhymes",
+  "title": "Chuck E's Rockin' Rhymes (April 2001 Show)",
   "startDate": "2001-04-00",
   "endDate": "2001-06-00",
   "pageThumbnailFile": "hzwqBS_ykHsQIyUQG1hA.avif",
@@ -67,5 +67,9 @@
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

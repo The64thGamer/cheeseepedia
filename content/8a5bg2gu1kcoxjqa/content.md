@@ -23,7 +23,7 @@ The potential tapes that debuted on this format include:
 * [CEC Personal Favorites Showtape]
 * [CEC Faves / House Showtape]
 * [CEC Rock-N-Roll Classics Showtape]
-* [CEC Home for the Holidays]
+* [Home for Holidays Showtape]
 * [CEC Country / Faves]
 * [CEC Tune Machine / Country]
 * [CEC Summertime]
@@ -34,4 +34,4 @@ Given the earliest Cybervision showtape was Tune Machine / Country, and that the
 
 ### Reused & Updated Footage
 
-Eventually, Cybervision would swap its footage style from filming at [White Settlement, TX (7750 Scott St)], and instead filmed at the CEC Corporate offices with a bluescreen. The last showtape to film at White Settlement was [CEC Dance Showtape] in September of 1988, and the first at corporate was [CEC Fractured Classics] in January of 1989. The segments from 1987's [CEC Home for the Holidays] would be used again in 1988, though no video would be shown for them. [Chuck E. Cheese Shows (CEC Best of 1988)] would reuse segments from Country, Faves, and Tune Machine. The Tune Machine video is of White Settlement, but the videos for Faves and Country were newly recorded at Corporate. The 1987 Holiday segments would also have new video recorded at Corporate for [CEC Christmas '89 / Wave Bday], and three songs from [CEC TV Westerns] would have new footage recorded for [CEC TV Classics].
+Eventually, Cybervision would swap its footage style from filming at [White Settlement, TX (7750 Scott St)], and instead filmed at the CEC Corporate offices with a bluescreen. The last showtape to film at White Settlement was [CEC Dance Showtape] in September of 1988, and the first at corporate was [CEC Fractured Classics] in January of 1989. The segments from 1987's [Home for Holidays Showtape] would be used again in 1988, though no video would be shown for them. [Chuck E. Cheese Shows (CEC Best of 1988)] would reuse segments from Country, Faves, and Tune Machine. The Tune Machine video is of White Settlement, but the videos for Faves and Country were newly recorded at Corporate. The 1987 Holiday segments would also have new video recorded at Corporate for [CEC Christmas '89 / Wave Bday], and three songs from [CEC TV Westerns] would have new footage recorded for [CEC TV Classics].

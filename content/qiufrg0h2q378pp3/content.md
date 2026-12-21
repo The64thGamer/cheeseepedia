@@ -18,13 +18,13 @@ The performance ends with all of the Pizza Time Players shouting "HAPPY BIRTHDAY
 | 1990         | [CEC Kids / American Pride]             | Cyberamics Reel, C&R SVHS (Pre-93)                   |
 | 1990         | [CEC Summer 1990 (3 Skits)]             | Cyberamics Reel, C&R SVHS (Pre-93)                   |
 | 1990         | [SPP Concept Unification Premiere]      | 3-Stage SVHS (Pre-93)                                |
-| 1990         | [CEC September 1990 Show]               | Cyberamics Reel, C&R SVHS (Pre-93), 3-Stage SVHS (Pre-93)    |
-| 1990         | [CEC Christmas '90]                     | Cyberamics Reel, C&R SVHS (Pre-93), R12 SVHS (Pre-93)    |
+| 1990         | [CEC September 90]               | Cyberamics Reel, C&R SVHS (Pre-93), 3-Stage SVHS (Pre-93)    |
+| 1990         | [CEC Christmas 90]                     | Cyberamics Reel, C&R SVHS (Pre-93), R12 SVHS (Pre-93)    |
 | 1991         | [CEC Jan '91]                           | C&R SVHS (Pre-93), R12 SVHS (Pre-93), 3-Stage SVHS (Pre-93)     |
 | 1991         | [CEC Future]                            | C&R SVHS (Pre-93), R12 SVHS (Pre-93), 3-Stage SVHS (Pre-93)     |
 | 1991         | [CEC American Pride]                    | C&R SVHS (Pre-93), R12 SVHS (Pre-93), 3-Stage SVHS (Pre-93)     |
 | 1991         | [CEC Games]                             | C&R SVHS (Pre-93), R12 SVHS (Pre-93), 3-Stage SVHS (Pre-93)     |
-| 1991         | [CEC September 1991 Show]               | C&R SVHS (Pre-93), R12 SVHS (Pre-93), 3-Stage SVHS (Pre-93)     |
+| 1991         | [CU September 91/Wave]               | C&R SVHS (Pre-93), R12 SVHS (Pre-93), 3-Stage SVHS (Pre-93)     |
 | 1991         | [CEC Xmas 1991 Show]                    | C&R SVHS (Pre-93), R12 SVHS (Pre-93), 3-Stage SVHS (Pre-93)     |
 | 1992         | [CEC Rock It Into Space]                | C&R SVHS (Pre-93), R12 SVHS (Pre-93), 3-Stage SVHS (Pre-93)     |
 

@@ -24,16 +24,16 @@ The Studio C version of this live show does not include the intro with the Chuck
 | 1999         | [April 1999] | Studio C 4X Laserdisc + Files|
 | 1999         | [August 1999] | Studio C 3X DVD + Floppy|
 | 1999         | [Chuck E's Holiday Party 1999] | Studio C 3X DVD + Floppy|
-| 2000         | [Chuck E's Variety Show - Best of 1999] | Studio C 3X DVD + Floppy|
+| 2000         | [Chuck E's Variety Show (Best of 1999)] | Studio C 3X DVD + Floppy|
 | 2000         | [Just For Kids Show 2000] | Studio C 3X DVD + Floppy|
-| 2000         | [Summertime 2000] | Studio C 3X DVD + Floppy|
-| 2000         | [September 2000 Show] | Studio C 3X DVD + Floppy|
+| 2000         | [''Summertime'' 2000 (Summer Show 2000)] | Studio C 3X DVD + Floppy|
+| 2000         | [The Chuck E. Cheese Show (2000)] | Studio C 3X DVD + Floppy|
 | 2000         | [Chuck E's Holiday Party 2000] | Studio C 3X DVD + Floppy|
 | 2001         | [January 2001 Show] | Studio C 3X DVD + Floppy|
-| 2001         | [Chuck E's Rockin' Rhymes] | Studio C 3X DVD + Floppy|
-| 2001         | [Summertime 2001] | Studio C 3X DVD + Floppy|
+| 2001         | [Chuck E's Rockin' Rhymes (April 2001 Show)] | Studio C 3X DVD + Floppy|
+| 2001         | [Summer 2001/2002] | Studio C 3X DVD + Floppy|
 | 2001         | [September 2001 Show] | Studio C 3X DVD + Floppy|
-| 2001         | [Chuck E's Holiday Party 2001] | Studio C 3X DVD + Floppy|
+| 2001         | [Chuck E's Holiday Party (Holiday 2001 Show)] | Studio C 3X DVD + Floppy|
 | 2002         | [Summer 2002 Show] | Studio C 3X DVD + Floppy|
 
 

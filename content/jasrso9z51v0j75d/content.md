@@ -16,7 +16,7 @@ The live show is a rock and roll song themed to Christmas Eve. In the middle of 
 | ------------ | --------------------------------------------------------- | ---------------------------------------------------- |
 | 1999         | [Chuck E's Holiday Party 1999]          | Studio C 3X DVD + Floppy                             |
 | 2000         | [Chuck E's Holiday Party 2000]                   | Studio C 3X DVD + Floppy                             |
-| 2001         | [Chuck E's Holiday Party 2001]                   | Studio C 3X DVD + Floppy                             |
+| 2001         | [Chuck E's Holiday Party (Holiday 2001 Show)]                   | Studio C 3X DVD + Floppy                             |
 | 2010       | [Holiday Party 2010 Show]                      | Studio C 3X DVD + Floppy, 3-Stage DVD, CEC-Stage DVD |
 | 2011         | [Happy Holidays 2011]                   | Studio C 3X DVD + Floppy, 3-Stage DVD, CEC-Stage DVD |
 

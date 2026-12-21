@@ -8,7 +8,7 @@ event, the showtape was only played every Friday, Saturday, and Sunday of its ru
 The 'Tribute to Frank Sinatra' segment would need to be performed with an employee, whom would come out as 'Johnny
 DeJockimo' (official spelling unknown) to interact with Rolfe & Earl.
 https://www.showbizpizza.com/review/rae/1983_beatleswhite.html
-This is directly tied to the [ShowBiz's Fabulous Fall Festival (Event)] reusing the [3 Birthday Shows - Colander History - Indoctrination Skit] on Wednesday nights, which also has the same employee
+This is directly tied to the [ShowBiz's Fabulous Fall Festival (Event)] reusing the [3 Birthday, Colander History/Indoctrination] on Wednesday nights, which also has the same employee
 performance dynamic.
 
 ## Production
@@ -40,9 +40,9 @@ showtape, but may have been what was on the revised/original tape.
 
 The tape was exclusively part of [ShowBiz's Fabulous Fall Festival (Event)] as the 'New Stage Shows' portion of the event. The tape would play every Friday,
 Saturday, and Sunday, with [Fatz Showtape (Uncle Klunk Install 2 Stg)]
-playing on Mondays, [Country Night] playing on Tuesdays and Thursdays, and
+playing on Mondays, [Country Showtape] playing on Tuesdays and Thursdays, and
 [Crazy Colander Head Night] playing on Wednesdays.
-After this, the store would move onto playing [Christmas 1983], meaning
+After this, the store would move onto playing [Christmas 1983 Showtape], meaning
 Beatles White Album never played for a continuous amount of time like all other showtape releases, and was playing
 alongside previously released shows.
 

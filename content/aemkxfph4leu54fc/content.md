@@ -14,15 +14,15 @@ The show begins with the cast singing and Madame Oink asking Chuck E. whose birt
 | 1999         | [April 1999]                            | Studio C 4X Laserdisc + Files                        |
 | 1999         | [August 1999]                           | Studio C 3X DVD + Floppy                             |
 | 1999         | [Chuck E's Holiday Party 1999]          | Studio C 3X DVD + Floppy                             |
-| 2000         | [Chuck E's Variety Show - Best of 1999] | Studio C 3X DVD + Floppy                             |
-| 2000         | [Just for Kids Show 2000]               | Studio C 3X DVD + Floppy                             |
-| 2000         | [Summertime 2000]                       | Studio C 3X DVD + Floppy                             |
-| 2000         | [September 2000 Show]                   | Studio C 3X DVD + Floppy                             |
+| 2000         | [Chuck E's Variety Show (Best of 1999)] | Studio C 3X DVD + Floppy                             |
+| 2000         | [Just for Kids Show (April 2000)]               | Studio C 3X DVD + Floppy                             |
+| 2000         | [''Summertime'' 2000 (Summer Show 2000)]                       | Studio C 3X DVD + Floppy                             |
+| 2000         | [The Chuck E. Cheese Show (2000)]                   | Studio C 3X DVD + Floppy                             |
 | 2000         | [Chuck E's Holiday Party 2000]          | Studio C 3X DVD + Floppy                             |
 | 2001         | [January 2001 Show]                     | Studio C 3X DVD + Floppy                             |
-| 2001         | [Chuck E's Rockin' Rhymes]              | Studio C 3X DVD + Floppy                             |
-| 2001         | [Summertime 2001]                       | Studio C 3X DVD + Floppy                             |
-| 2001         | [Chuck E's Holiday Party 2001]          | Studio C 3X DVD + Floppy                             |
+| 2001         | [Chuck E's Rockin' Rhymes (April 2001 Show)]              | Studio C 3X DVD + Floppy                             |
+| 2001         | [Summer 2001/2002]                       | Studio C 3X DVD + Floppy                             |
+| 2001         | [Chuck E's Holiday Party (Holiday 2001 Show)]          | Studio C 3X DVD + Floppy                             |
 | 2002         | [Summer 2002 Show]                      | Studio C 3X DVD + Floppy                             |
 
 
@@ -30,7 +30,7 @@ The show begins with the cast singing and Madame Oink asking Chuck E. whose birt
 ## Live Show Trivia:
 - Due to this show being reused from a Pizza Time Theatre showtape, Madame Oink is featured instead of Helen Henny.
 - - This showtape was programmed for [Cantagallo / Lo Barnechea, Chile] and later on [Guatemala City, Guatemala (Ave La Reforma 7-62, Zona 9)] and [Mall Plaza Vespucio, Chile]. It's currently unknown if any United States or Canada Munch's Make Believe Band locations ever received this live show. 
-- Studio C would receive Spanish Birthday from its creation until [September 2001 Show] when it would be replaced by [Spanish Birthday 2001]. It would return for the Studio C versions of [Chuck E's Holiday Party 2001] and [Summer 2002 Show] due to those shows reusing DVDs.
+- Studio C would receive Spanish Birthday from its creation until [September 2001 Show] when it would be replaced by [Spanish Birthday 2001]. It would return for the Studio C versions of [Chuck E's Holiday Party (Holiday 2001 Show)] and [Summer 2002 Show] due to those shows reusing DVDs.
 
 
 

@@ -1,4 +1,4 @@
-***Celebration 2000*** is a re-edit of [Celebration], which was released alongside [Chuck E's Variety Show - Best of 1999].
+***Celebration 2000*** is a re-edit of [Celebration], which was released alongside [Chuck E's Variety Show (Best of 1999)].
 
 ## Summary
 
@@ -15,7 +15,7 @@ The live show starts with a five-minute countdown featuring Larry the Technician
 
 | Release Year | Showtape                             | Format            |
 |--------------|--------------------------------------|-------------------|
-| 2000         | [Chuck E's Variety Show - Best of 1999] | Studio C 3X DVD + Floppy|
+| 2000         | [Chuck E's Variety Show (Best of 1999)] | Studio C 3X DVD + Floppy|
 
 ## Live Trivia:
 

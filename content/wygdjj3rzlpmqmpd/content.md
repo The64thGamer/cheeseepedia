@@ -17,5 +17,5 @@ The performance ends with all of the Pizza Time Players shouting "HAPPY BIRTHDAY
 | 1990         | [CEC American Pride / Neighbors]        | Cyberamics Reel                   |
 | 1990         | [CEC Kids / American Pride]             | Cyberamics Reel                   |
 | 1990         | [CEC Summer 1990 (3 Skits)]             | Cyberamics Reel                   |
-| 1990         | [CEC September 1990 Show]               | Cyberamics Reel    |
-| 1990         | [CEC Christmas '90]                     | Cyberamics Reel    |
+| 1990         | [CEC September 90]               | Cyberamics Reel    |
+| 1990         | [CEC Christmas 90]                     | Cyberamics Reel    |

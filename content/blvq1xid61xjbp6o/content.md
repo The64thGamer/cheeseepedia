@@ -80,7 +80,7 @@ REMOVE FLOPPY DISK AND RESET (REBOOT) THE COMPUTER"
 
 ## Trivia
 
-* Eddie Coker's 'Woo Woo Dance' was reused from the [Just for Kids Show 2000] and 'Time to Fly' was reused from [Summertime 2000].
+* Eddie Coker's 'Woo Woo Dance' was reused from the [Just for Kids Show (April 2000)] and 'Time to Fly' was reused from [''Summertime'' 2000 (Summer Show 2000)].
 * In 'Go to Chuck E. Cheese', Chuck E. yells, 'Come on Rob!' This is a reference to Robert Gotcher.
 * Chuck E's curtains close during 'Everywhere' on all versions of the show.
 * ‘Rockin’ Christmas Eve’ and ‘Patriotic Live 2000’ both appear on the Studio C DVDs, but could not be played.

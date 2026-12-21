@@ -1,715 +1,5 @@
 [
   {
-    "username": "sudo-trans-pony",
-    "title": "Show317p2cecstage.avif",
-    "submittedAt": "2026-12-17T10:23:57Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "sudo-trans-pony",
-    "title": "Pizza Time Theatre Showtape",
-    "submittedAt": "2026-12-17T11:16:38Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 63,
-        "del": 64
-      }
-    ]
-  },
-  {
-    "username": "CECmodesto81",
-    "title": "The Chuck E. Cheese That’s NOT In A Park | Walnut Park, CA",
-    "submittedAt": "2026-12-17T15:37:37Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 8,
-        "del": 3
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "CECmodesto81",
-    "title": "The Chuck E. Cheese That’s NOT In A Park | Walnut Park, CA",
-    "submittedAt": "2026-12-17T15:37:37Z",
-    "accepted": false
-  },
-  {
-    "username": "Sonim07",
-    "title": "gjtk6h8hsnrnfaj8",
-    "submittedAt": "2026-12-17T18:41:41Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "6qzw3jc0zi32s3ty",
-    "submittedAt": "2026-12-17T18:46:27Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "k8xat1duethoj1wn",
-    "submittedAt": "2026-12-17T18:47:32Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "0cbhna99c4lqlolq",
-    "submittedAt": "2026-12-17T18:48:45Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "ohe1y3ttn6skcjrm",
-    "submittedAt": "2026-12-17T18:57:25Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "v5y0husqm1loz9iy",
-    "submittedAt": "2026-12-17T19:01:36Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "dchcu0cuq2cipkkh",
-    "submittedAt": "2026-12-17T19:06:40Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "d0aa4cseypiiu4n3",
-    "submittedAt": "2026-12-17T19:09:33Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "7g8pg6302ws5twcq",
-    "submittedAt": "2026-12-17T19:15:43Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "bl0qp3iy1sc2rat1",
-    "submittedAt": "2026-12-17T19:18:42Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "tas40p32el0i8pb8",
-    "submittedAt": "2026-12-17T19:20:14Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "3r67m6mtkzpvtpbz",
-    "submittedAt": "2026-12-17T19:30:50Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "n23rn5ie6ra2vig0",
-    "submittedAt": "2026-12-17T19:31:56Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "CEC TV April 2005 Show",
-    "submittedAt": "2026-12-17T19:38:54Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 76,
-        "del": 77
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 11,
-        "del": 3
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "rilp4h8u6r2one90",
-    "submittedAt": "2026-12-17T19:39:49Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "Super Chuck Summer Show 2005",
-    "submittedAt": "2026-12-17T19:40:54Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 7,
-        "del": 7
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 2,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "09u3r0j203r.avif",
-    "submittedAt": "2026-12-17T19:52:50Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 11,
-        "del": 2
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "09u3r0j203r.avif",
-    "submittedAt": "2026-12-17T19:52:50Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "09u3r0j203r.avif",
-    "submittedAt": "2026-12-17T19:54:37Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 1,
-        "del": 1
-      },
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "09u3r0j203r.avif",
-    "submittedAt": "2026-12-17T19:54:37Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "photo.avif",
-        "status": "modified"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "4iu6cmt1hivijimr",
-    "submittedAt": "2026-12-17T20:24:58Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 1,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "CyberSnout",
-    "title": "Chuck E. Cheese Show 1 2026 International Spanish",
-    "submittedAt": "2026-12-17T22:17:46Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 24,
-        "del": 23
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 5,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "CyberSnout",
-    "title": "Chuck E. Cheese Show 1 2026 International English",
-    "submittedAt": "2026-12-17T22:18:03Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 6,
-        "del": 2
-      }
-    ]
-  },
-  {
-    "username": "CyberSnout",
-    "title": "Chuck E. Cheese Summer 2026 Show",
-    "submittedAt": "2026-12-17T22:18:47Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 3,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "cysjunk",
-    "title": "Spanish Birthday",
-    "submittedAt": "2026-12-17T22:54:58Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 2,
-        "del": 3
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 2,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "cysjunk",
-    "title": "Madame Oink III - 'Tunnel of Love' Spanish Version",
-    "submittedAt": "2026-12-17T22:56:57Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 2,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 2,
-        "del": 1
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "9f73mshp87rkj3jy",
-    "submittedAt": "2026-12-17T23:26:06Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "added",
-        "add": 0,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "added",
-        "add": 30,
-        "del": 0
-      },
-      {
-        "name": "photo.avif",
-        "status": "added"
-      }
-    ]
-  },
-  {
-    "username": "Sonim07",
-    "title": "Give My Regards To Broadway",
-    "submittedAt": "2026-12-17T23:26:07Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 23,
-        "del": 0
-      },
-      {
-        "name": "meta.json",
-        "status": "modified",
-        "add": 44,
-        "del": 3
-      }
-    ]
-  },
-  {
-    "username": "Ceclife13",
-    "title": "Summer 2013 Show",
-    "submittedAt": "2026-12-18T01:36:12Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 41,
-        "del": 38
-      }
-    ]
-  },
-  {
-    "username": "Ceclife13",
-    "title": "September 2010 Show",
-    "submittedAt": "2026-12-18T02:03:58Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 30,
-        "del": 30
-      }
-    ]
-  },
-  {
-    "username": "Ceclife13",
-    "title": "Summer 2010 Show",
-    "submittedAt": "2026-12-18T02:04:06Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 6,
-        "del": 6
-      }
-    ]
-  },
-  {
-    "username": "Ceclife13",
-    "title": "April 2009 Show",
-    "submittedAt": "2026-12-18T02:04:11Z",
-    "accepted": true,
-    "files": [
-      {
-        "name": "content.md",
-        "status": "modified",
-        "add": 2,
-        "del": 2
-      }
-    ]
-  },
-  {
     "username": "Ceclife13",
     "title": "January 2010 Show",
     "submittedAt": "2026-12-18T02:04:15Z",
@@ -5952,6 +5242,674 @@
       {
         "name": "photo.avif",
         "status": "modified"
+      }
+    ]
+  },
+  {
+    "username": "GallaRM",
+    "title": "Creative Engineering",
+    "submittedAt": "2026-12-21T09:05:08Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 16,
+        "del": 11
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 3,
+        "del": 2
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "4baaee55tg3dytb6",
+    "submittedAt": "2026-12-21T15:26:20Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "sipon764541a93ln",
+    "submittedAt": "2026-12-21T15:26:20Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 32,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Home for Holidays Showtape",
+    "submittedAt": "2026-12-21T15:27:31Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 6,
+        "del": 2
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "CEC Christmas 90",
+    "submittedAt": "2026-12-21T15:31:09Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 6,
+        "del": 2
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "37b5w6vuwj9nk2v3",
+    "submittedAt": "2026-12-21T15:31:21Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "1982 Misc. Songs",
+    "submittedAt": "2026-12-21T15:37:34Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 8,
+        "del": 2
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Show Select Tape 2",
+    "submittedAt": "2026-12-21T15:38:02Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 33,
+        "del": 33
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "RAE Christmas '82",
+    "submittedAt": "2026-12-21T15:38:16Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 16,
+        "del": 17
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "After Christmas Tape 1982",
+    "submittedAt": "2026-12-21T15:38:29Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 13,
+        "del": 13
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "New Years Eve Countdown ''82'' Showtape",
+    "submittedAt": "2026-12-21T15:39:20Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 26,
+        "del": 26
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 6,
+        "del": 2
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "White Album Showtape",
+    "submittedAt": "2026-12-21T15:43:23Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "3 Birthday, Colander History/Indoctrination",
+    "submittedAt": "2026-12-21T15:44:15Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 6,
+        "del": 7
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Best of the Rock-afire Explosion 1983 Part 2",
+    "submittedAt": "2026-12-21T15:45:23Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 18,
+        "del": 19
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Crazy Colander Head Night",
+    "submittedAt": "2026-12-21T15:46:09Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 27,
+        "del": 27
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Country Showtape",
+    "submittedAt": "2026-12-21T15:47:53Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 26,
+        "del": 26
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "CEI Uncle Klunk Showtape (Jeff Howell)",
+    "submittedAt": "2026-12-21T15:48:45Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 11,
+        "del": 11
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Fatz Showtape (Uncle Klunk Install 2 Stg)",
+    "submittedAt": "2026-12-21T15:49:08Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 11,
+        "del": 11
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Christmas 1983 Showtape",
+    "submittedAt": "2026-12-21T15:49:38Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 27,
+        "del": 28
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "After Christmas Tape 1983",
+    "submittedAt": "2026-12-21T15:49:58Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 2,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "New Years Eve 1983, 1984 Showtape",
+    "submittedAt": "2026-12-21T15:50:41Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 27,
+        "del": 27
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Magic Showtape With Michael Jackson Medley",
+    "submittedAt": "2026-12-21T15:56:40Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 29,
+        "del": 37
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 7,
+        "del": 3
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Magic Showtape",
+    "submittedAt": "2026-12-21T16:00:05Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 36,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 27,
+        "del": 0
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "CEC September 90",
+    "submittedAt": "2026-12-21T16:01:11Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Chuck E's Rockin' Rhymes (April 2001 Show)",
+    "submittedAt": "2026-12-21T16:04:52Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 44,
+        "del": 44
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "CU September 91/Wave",
+    "submittedAt": "2026-12-21T16:06:31Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 1,
+        "del": 1
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "koei8zixydihdxj1",
+    "submittedAt": "2026-12-21T16:09:37Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "pzs62wi5qkimdwxx",
+    "submittedAt": "2026-12-21T16:09:37Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "added",
+        "add": 0,
+        "del": 0
+      },
+      {
+        "name": "meta.json",
+        "status": "added",
+        "add": 30,
+        "del": 0
+      },
+      {
+        "name": "photo.avif",
+        "status": "added"
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Chuck E's Variety Show (Best of 1999)",
+    "submittedAt": "2026-12-21T16:10:12Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 64,
+        "del": 65
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "''Summertime'' 2000 (Summer Show 2000)",
+    "submittedAt": "2026-12-21T16:11:38Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 42,
+        "del": 44
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Just for Kids Show (April 2000)",
+    "submittedAt": "2026-12-21T16:12:59Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 59,
+        "del": 59
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "The Chuck E. Cheese Show (2014)",
+    "submittedAt": "2026-12-21T16:14:44Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "The Chuck E. Cheese Show (2014)",
+    "submittedAt": "2026-12-21T16:15:33Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 38,
+        "del": 39
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "The Chuck E. Cheese Show (2000)",
+    "submittedAt": "2026-12-21T16:16:20Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 57,
+        "del": 57
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Summer 2001/2002",
+    "submittedAt": "2026-12-21T16:20:47Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "content.md",
+        "status": "modified",
+        "add": 2,
+        "del": 2
+      },
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
+      }
+    ]
+  },
+  {
+    "username": "sudo-trans-pony",
+    "title": "Chuck E's Holiday Party (Holiday 2001 Show)",
+    "submittedAt": "2026-12-21T16:21:43Z",
+    "accepted": true,
+    "files": [
+      {
+        "name": "meta.json",
+        "status": "modified",
+        "add": 5,
+        "del": 1
       }
     ]
   }

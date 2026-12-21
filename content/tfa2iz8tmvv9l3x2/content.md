@@ -19,10 +19,10 @@ Stores would receive the following items with their initial road show package:
 
 | Road Show CD                                              | Showtape Released Alongside                               | Day | Month     | Year |
 | --------------------------------------------------------- | --------------------------------------------------------- | --- | --------- | ---- |
-| [Chuck E. Cheese's Portable Live Show]  | [Just for Kids Show 2000]               |     | April     | 2000 |
+| [Chuck E. Cheese's Portable Live Show]  | [Just for Kids Show (April 2000)]               |     | April     | 2000 |
 | [CEC Roadshow January 2001]             | [January 2001 Show]                     |     | January   | 2001 |
-| [CEC Roadshow April 2001]               | [Chuck E's Rockin' Rhymes]              |     | April     | 2001 |
-| [CEC Roadshow July 2001]                | [Summertime 2001]                       |     | July      | 2001 |
+| [CEC Roadshow April 2001]               | [Chuck E's Rockin' Rhymes (April 2001 Show)]              |     | April     | 2001 |
+| [CEC Roadshow July 2001]                | [Summer 2001/2002]                       |     | July      | 2001 |
 | [CEC Roadshow January 2002]             | [January 2002 Show]                     |     | January   | 2002 |
 | [CEC Roadshow April 2002]               | [April 2002 Show]                       |     | April     | 2002 |
 | [Road Show 2004]                        | [Chuck E. Cheese April 2004 Show]       |     | April     | 2004 |

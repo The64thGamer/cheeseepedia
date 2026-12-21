@@ -1,5 +1,5 @@
 {
-  "title": "Chuck E's Variety Show - Best of 1999",
+  "title": "Chuck E's Variety Show (Best of 1999)",
   "startDate": "2000-01-00",
   "endDate": "2002-12-00",
   "pageThumbnailFile": "uDsVmoVLrg1XCX13a2WP.avif",
@@ -70,5 +70,9 @@
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }
