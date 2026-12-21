@@ -46,6 +46,10 @@
     {
       "n": "Sammy Davenport",
       "role": "Music Director"
+    },
+    {
+      "role": "CEC TV ID Vocals",
+      "n": "D-MAC McCampbell"
     }
   ],
   "mediaDuration": "1:01:51",
@@ -71,5 +75,9 @@
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

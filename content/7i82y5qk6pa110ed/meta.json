@@ -1,12 +1,12 @@
 {
   "title": "St. Petersburg, FL (1024 58th St)",
   "storeNumber": "",
-  "startDate": "1983-03-00",
+  "startDate": "1983-03-19",
   "endDate": "",
   "remodels": [
     {
       "n": "PTT Standard Layout",
-      "s": "1983-03-00"
+      "s": "1983-03-19"
     },
     {
       "n": "SPT 1980's Remodel Program",
@@ -32,7 +32,7 @@
   "stages": [
     {
       "n": "Balcony Stage",
-      "s": "1983-03-00",
+      "s": "1983-03-19",
       "e": "1988-00-00",
       "desc": "20th Pizza Time Theatre Store to open in Florida"
     },

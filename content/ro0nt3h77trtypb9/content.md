@@ -1,1 +1,1 @@
-Antioch's Mini Bot, 1980
+Dublin's Mini Bot, 1982

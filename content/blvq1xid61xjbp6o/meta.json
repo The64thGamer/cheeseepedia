@@ -45,6 +45,10 @@
     {
       "n": "Ryan Hollingsworth",
       "role": "Hank Howdy"
+    },
+    {
+      "role": "CEC TV ID Vocals",
+      "n": "D-MAC McCampbell"
     }
   ],
   "mediaDuration": "53:47",
@@ -66,5 +70,9 @@
   "type": "Showtapes",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
   ]
 }

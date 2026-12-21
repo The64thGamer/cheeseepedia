@@ -1,1 +1,1 @@
-Antioch's Wolfman Bot, 1980
+Dublin's Wolfman Bot, 1982

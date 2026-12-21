@@ -1,1 +1,1 @@
-the Store's Dingo Star, 1980.
+Dublin's Dingo Star, 1982.

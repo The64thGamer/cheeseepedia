@@ -2,10 +2,23 @@
   "title": "The Great Texas Longhorn Revue",
   "type": "Animatronic Shows",
   "tags": [
-    "Advanced Animations"
+    "Advanced Animations",
+    "Six Flags AstroWorld",
+    "1981"
   ],
-  "pageThumbnailFile": "",
-  "startDate": "",
+  "pageThumbnailFile": "b6mmmcyw1f7cdwru",
+  "startDate": "1981-00-00",
   "endDate": "",
-  "contributors": []
+  "contributors": [
+    "bluefaceproductions"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "citations": [
+    "https://sixflags.fandom.com/wiki/The_Great_Texas_Longhorn_Revue",
+    "https://www.youtube.com/watch?v=ymCqaj3lLvc",
+    "https://www.youtube.com/watch?v=tZaYX2kCUY0"
+  ]
 }
