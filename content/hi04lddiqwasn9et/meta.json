@@ -1,10 +1,12 @@
 {
-  "title": "Evergreen July 2026",
+  "title": "Chuck E. Cheese Evergreen Show 2026 July Update",
   "type": "Showtapes",
-  "pageThumbnailFile": "ngdbqnmdp3odlttx",
+  "pageThumbnailFile": "jpigtqdxdozmktdj",
   "pageThumbnailVideo": "",
   "downloadLinks": [],
-  "citations": [],
+  "citations": [
+    "1. Dameaun / CEC Navori Player"
+  ],
   "tags": [],
   "startDate": "2026-07-27",
   "endDate": "2026-09-27",
@@ -21,8 +23,10 @@
   "fixtures": [],
   "walkarounds": [],
   "attractions": [],
-  "showtapeFormats": [],
+  "showtapeFormats": [
+    "Media Navori"
+  ],
   "contributors": [
-    "dame0824"
+    "CyberSnout"
   ]
 }

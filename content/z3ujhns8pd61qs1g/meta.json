@@ -3,7 +3,15 @@
   "type": "Photos",
   "tags": [
     "ShowBiz Pizza Place",
-    "Irving, TX (4441 W Airport Fwy Ste 215)"
+    "Irving, TX (4441 W Airport Fwy Ste 215)",
+    "'Titan of Tokens' (CEC Décor)"
   ],
-  "startDate": ""
+  "startDate": "",
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "sudo-trans-pony"
+  ]
 }

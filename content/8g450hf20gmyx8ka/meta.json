@@ -4,7 +4,8 @@
   "endDate": "1995-07-00",
   "pageThumbnailFile": "cecshout1995mouth.avif",
   "contributors": [
-    "Ceclife13"
+    "Ceclife13",
+    "sudo-trans-pony"
   ],
   "credits": [
     "Duncan Brannan - Voice of Chuck E. Cheese",
@@ -17,5 +18,12 @@
   "type": "Live Shows",
   "tags": [
     "Chuck E. Cheese's"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "citations": [
+    "https://youtu.be/S4_kkGrfsuQ"
   ]
 }

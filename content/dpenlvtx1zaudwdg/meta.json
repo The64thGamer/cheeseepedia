@@ -2,10 +2,27 @@
   "title": "The Electric Mice Orchestra",
   "type": "Animatronic Shows",
   "tags": [
-    "Advanced Animations"
+    "Advanced Animations",
+    "Pixar",
+    "1982",
+    "The Electric Mice Orchestra",
+    "The Super Star All Electric Band-Band"
   ],
   "pageThumbnailFile": "",
-  "startDate": "",
+  "startDate": "1982-00-00",
   "endDate": "",
-  "contributors": []
+  "contributors": [
+    "bluefaceproductions"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "citations": [
+    "https://docs.google.com/spreadsheets/d/1JgSskwR4lyL_GcrlmelRL-zz3VvMgJbjM-ZydsmFuX8/htmlview",
+    "https://www.instagram.com/p/CLuoXx4HDJ1/",
+    "https://www.facebook.com/FantasyIslandMemories/posts/the-electric-mice-orchestra-performing-in-the-1990s-marshal-dan-shared-that-this/1364158965501705/",
+    "https://www.facebook.com/groups/237558065875429/posts/249832687981300/",
+    "https://www.youtube.com/watch?v=ooFNYQGAVpY"
+  ]
 }

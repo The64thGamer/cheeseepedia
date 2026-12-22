@@ -1,13 +1,12 @@
-**KIDZ BOP Nightly Takeover 2026** ran from July 6, 2026 till September 8, 2026, and was sponsored by Kidz Bop
+**KIDZ BOP Nightly Takeover 2026** ran from July 6, 2026 till September 8, 2026, from 6 PM to Closing, and was sponsored by Kidz Bop
 
-<br>
 ## Showlist 08/28 Update:
 
 1. Spot It! #3
 2. Chuck E. Cheese Adventures - 'Jumpin' Jungle Animal Adventure!' (Chuck E. Cheese Adventure World Only)
 3. KIDZ BOP - 'Pink Pony Club'
 4. KIDZ BOP - 'Lil Boo Thang'
-5. Kidzbop Spot 1 
+5. Kidzbop Spot 1
 6. Chuck E. Cheese - 'Let's Have a Party' (DJ Munch Remix)
 7. Dippin' Dots - 'I Want My Dippin' Dots' (2024)
 8. KIDZ BOP - 'greedy'
@@ -63,7 +62,7 @@
 2. Chuck E. Cheese Adventures - 'Jumpin' Jungle Animal Adventure!' (Chuck E. Cheese Adventure World Only)
 3. KIDZ BOP - 'Pink Pony Club'
 4. KIDZ BOP - 'Lil Boo Thang'
-5. Kidzbop Spot 1 
+5. Kidzbop Spot 1
 6. Chuck E. Cheese - 'Let's Have a Party' (DJ Munch Remix)
 7. Dippin' Dots - 'I Want My Dippin' Dots' (2024)
 8. KIDZ BOP - 'Abracadabra' (ASL)
@@ -119,7 +118,7 @@
 2. Chuck E. Cheese Adventures - 'Jumpin' Jungle Animal Adventure!' (Chuck E. Cheese Adventure World Only)
 3. KIDZ BOP - 'Pink Pony Club'
 4. KIDZ BOP - 'Lil Boo Thang'
-5. Kidzbop Spot 1 
+5. Kidzbop Spot 1
 6. Chuck E. Cheese - 'Let's Have a Party' (DJ Munch Remix)
 7. Dippin' Dots - 'I Want My Dippin' Dots' (2024)
 8. KIDZ BOP - 'Abracadabra' (ASL)
@@ -176,7 +175,7 @@
 2. Chuck E. Cheese Adventures - 'Jumpin' Jungle Animal Adventure!' (Chuck E. Cheese Adventure World Only)
 3. KIDZ BOP - 'Pink Pony Club'
 4. KIDZ BOP - 'Lil Boo Thang'
-5. Kidzbop Spot 1 
+5. Kidzbop Spot 1
 6. Chuck E. Cheese - 'Let's Have a Party' (DJ Munch Remix)
 7. Dippin' Dots - 'I Want My Dippin' Dots' (2024)
 8. KIDZ BOP - 'Abracadabra' (ASL)
@@ -231,10 +230,10 @@
 1. Spot It! #3
 2. Chuck E. Cheese Adventures - 'Jumpin' Jungle Animal Adventure!' (Chuck E. Cheese Adventure World Only)
 3. Paris & Pups Episode 22 - 'Sister vs. Brother'
-4. A Chuck E. Cheese Christmas in July Trailer 
+4. A Chuck E. Cheese Christmas in July Trailer
 5. KIDZ BOP - 'Pink Pony Club'
 6. KIDZ BOP - 'Lil Boo Thang'
-7. Kidzbop Spot 1 
+7. Kidzbop Spot 1
 8. Chuck E. Cheese - 'Let's Have a Party' (DJ Munch Remix)
 9. A Chuck E. Cheese Christmas Clip 1 - 'Mrs. Claus Call'
 10. Dippin' Dots - 'I Want My Dippin' Dots' (2024)
@@ -297,7 +296,7 @@
 3. Paris & Pups Episode 22 - 'Sister vs. Brother'
 4. KIDZ BOP - 'Pink Pony Club'
 5. KIDZ BOP - 'Lil Boo Thang'
-6. Kidzbop Spot 1 
+6. Kidzbop Spot 1
 7. Chuck E. Cheese - 'Let's Have a Party' (DJ Munch Remix)
 8. Dippin' Dots - 'I Want My Dippin' Dots' (2024)
 9. KIDZ BOP - 'Abracadabra' (ASL)
@@ -356,7 +355,7 @@
 3. Paris & Pups Episode 22 - 'Sister vs. Brother'
 4. KIDZ BOP - 'Pink Pony Club'
 5. KIDZ BOP - 'Lil Boo Thang'
-6. Kidzbop Spot 1 
+6. Kidzbop Spot 1
 7. Chuck E. Cheese - 'Let's Have a Party' (DJ Munch Remix)
 8. Dippin' Dots - 'I Want My Dippin' Dots' (2024)
 9. KIDZ BOP - 'Abracadabra' (ASL)
@@ -411,10 +410,8 @@
 ## Trivia:
 
 1. 07/17 Update - KIDZ BOP - 'Summer Starts Now' and Chuck E. Cheese - 'Song of Summer' (DJ Munch Remix) are removed.
-2. 07/18 Update - A Chuck E. Cheese Christmas + Chuck E. Cheese Partymobile Sing-Along - 'Me & My Friends' content is added.
+2. 07/18 Update - A Chuck E. Cheese Christmas content is added.
 3. 07/26 Update - Paris & Pups Episode 22 - 'Sister vs. Brother' + A Chuck E. Cheese Christmas content is removed.
 4. 07/31 Update - KIDZ BOP - 'Summer Starts Now' is added.
 5. 08/12 Update - The first Chuck E. Cheese - 'Let's Have a Party' (DJ Munch Remix) is removed.
 6. 08/28 Update - KIDZ BOP - 'Abracadabra' (ASL) and KIDZ BOP - 'greedy' are swapped.
-
-

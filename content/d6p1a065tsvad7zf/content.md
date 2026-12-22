@@ -1,0 +1,1 @@
+Harold Goldbrandsen with The First Beagles and most likely The King Prototype in the corner (Mentioned in Newspaper article)

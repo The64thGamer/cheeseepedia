@@ -3,7 +3,15 @@
   "type": "Photos",
   "tags": [
     "Chuck E. Cheese's",
-    "Chuck E. Cheese Evergreen Show 2023"
+    "Chuck E. Cheese Evergreen Show 2023",
+    "Navori System"
   ],
-  "startDate": ""
+  "startDate": "",
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "sudo-trans-pony"
+  ]
 }
