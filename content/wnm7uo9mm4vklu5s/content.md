@@ -1,0 +1,1 @@
+Floorplan of the Exterior

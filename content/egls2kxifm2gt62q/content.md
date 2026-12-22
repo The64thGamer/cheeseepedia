@@ -18,5 +18,5 @@ After [Concept Unification], Creative Engineering wanted to find a new way to br
 
 | Types                                                 | Years Produced | Notes                                                             | Status                                |
 |-------------------------------------------------------|----------------|-------------------------------------------------------------------|---------------------------------------|
-| [Fatz Geronimo (Animatronic)] | 1980-1983      | Retrofitted during [Concept Unification]. | Several publicly and privately owned. |
+| [Fatz Geronimo / Mr. Munch (Animatronic)] | 1980-1983      | Retrofitted during [Concept Unification]. | Several publicly and privately owned. |
 | [Fatz Geronimo (Mijjin)]      | 1992-1993      | The most advanced Fatz animatronic to date.                       | None public as of 2024.               |

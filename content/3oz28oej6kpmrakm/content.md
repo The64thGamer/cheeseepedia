@@ -1,1 +1,1 @@
-Prop Characters ([[Sun (Animatronic)
+Prop Characters ([[Sun / Building (Animatronic)

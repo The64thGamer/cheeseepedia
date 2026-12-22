@@ -5,7 +5,7 @@ The event had many things to do throughout March, but the main events were each 
 
 The event started with Colander Night packages being sent to participating restaurants in late February.
 
-- Customized Colanders for [Billy Bob (Animatronic)], [Mitzi Mozzarella (Animatronic)], [Fatz Geronimo (Animatronic)], [Rolfe Dewolfe & Earl Schmerle (Animatronic)], [Dook Larue (Animatronic)], and [Beach Bear (Animatronic)].
+- Customized Colanders for [Billy Bob (Animatronic)], [Mitzi Mozzarella / Helen Henny (Animatronic)], [Fatz Geronimo / Mr. Munch (Animatronic)], [Rolfe Dewolfe & Earl Schmerle / Chuck E. Cheese (Animatronic)], [Dook Larue / Pasqually (Animatronic)], and [Beach Bear / Jasper T. Jowls (Animatronic)].
 - The [Crazy Colander Head Night] showtape.
 - The [3 Birthday, Colander History/Indoctrination] showtape.
 - The [Save The Colander Telethon (1983)] video tape.

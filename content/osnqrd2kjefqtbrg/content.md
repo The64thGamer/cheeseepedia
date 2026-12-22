@@ -8,7 +8,7 @@ Looney Bird was based off of the character Gooney Bird from the [Hard Luck Bears
 
 ### ShowBiz Pizza Place
 
-During the early years of ShowBiz Pizza, Looney Bird was portrayed as a drunken and unintelligent bird who worked alongside [Billy Bob] at Smitty's Super Service Station. He was later portrayed as a smarter character, who made various gadgets to help the band throughout various shows. During [Concept Unification], several Looney Birds would be retrofitted into [Looney Bird (Animatronic)]. Pizzacam was a character used for backing vocals, and would eventually be removed from several stages over the years.
+During the early years of ShowBiz Pizza, Looney Bird was portrayed as a drunken and unintelligent bird who worked alongside [Billy Bob] at Smitty's Super Service Station. He was later portrayed as a smarter character, who made various gadgets to help the band throughout various shows. During [Concept Unification], several Looney Birds would be retrofitted into [Looney Bird / Pizzacam (Animatronic)]. Pizzacam was a character used for backing vocals, and would eventually be removed from several stages over the years.
 
 ### The New Rock-afire Explosion &amp; Present Day
 
@@ -18,7 +18,7 @@ After Concept Unification, Creative Engineering wanted to find a new way to brin
 
 | Types                                                      | Years Produced | Notes                                                             | Status                                |
 |------------------------------------------------------------|----------------|-------------------------------------------------------------------|---------------------------------------|
-| [Looney Bird (Animatronic)]        | 1980-1983      | Retrofitted during [Concept Unification]. | Several publicly and privately owned. |
+| [Looney Bird / Pizzacam (Animatronic)]        | 1980-1983      | Retrofitted during [Concept Unification]. | Several publicly and privately owned. |
 | [Looney Bird Window (Mijjin)]      | 1992-1993      |                                                                   | None public as of 2024.               |
 | [Looney Bird Labratory (Mijjin)]   | 1993-1995      |                                                                   | None public as of 2024.               |
 | [Looney Bird Interactive (Mijjin)] | 1998           | 2 produced.                                                       | None public as of 2024.               |

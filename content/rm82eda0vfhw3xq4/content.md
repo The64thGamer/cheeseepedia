@@ -12,7 +12,7 @@ The bot is a large gorilla in formal attire. He has a golden tuxedo with a black
 
 ### Movements
 
-The bot features sixteen movements in total, all of which are located on the top drawer of the [rock-afire-explosion-control-system] No movements were removed during Concept Unification, unlike [Rolfe Dewolfe &amp; Earl Schmerle (Animatronic)] and [Dook Larue (Animatronic)].
+The bot features sixteen movements in total, all of which are located on the top drawer of the [rock-afire-explosion-control-system] No movements were removed during Concept Unification, unlike [Rolfe Dewolfe &amp; Earl Schmerle (Animatronic)] and [Dook Larue / Pasqually (Animatronic)].
 
 | Pin | Bit | Movement     |
 |-----|-----|--------------|

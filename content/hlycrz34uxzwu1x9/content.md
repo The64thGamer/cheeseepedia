@@ -14,4 +14,4 @@ Original parts for Sun would start to be reproduced by Creative Engineering's ne
 
 | Types                                       | Years Produced | Notes                                                             | Status                                |
 |---------------------------------------------|----------------|-------------------------------------------------------------------|---------------------------------------|
-| [Sun (Animatronic)] | 1980-1983      | Retrofitted during [Concept Unification]. | Several publicly and privately owned. |
+| [Sun / Building (Animatronic)] | 1980-1983      | Retrofitted during [Concept Unification]. | Several publicly and privately owned. |

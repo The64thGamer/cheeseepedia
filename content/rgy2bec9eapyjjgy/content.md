@@ -1,1 +1,1 @@
-The Beach Bear (Animatronic) animatronic at [Jacksonville, FL (9820 Atlantic Blvd)].
+The Beach Bear / Jasper T. Jowls (Animatronic) animatronic at [Jacksonville, FL (9820 Atlantic Blvd)].

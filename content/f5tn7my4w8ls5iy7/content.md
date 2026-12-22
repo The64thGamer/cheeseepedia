@@ -8,7 +8,7 @@ Mitzi Mozzarella was based off of the character Mini Mozzarella from the [Wolf P
 
 ### ShowBiz Pizza Place
 
-Initially, Mitzi Mozzarella was voiced by Aaron Fechter. This version of the character was short lived, and had a much higher pitched voice. Mitzi soon got her permanent voice actor, Shalisa Sloan James. Mitzi would be portrayed as a stereotypical teenage girl, and would describe herself as liking boys, cars, and more. She is the only character to have canonically aged, with her birthday being January 1st, 1971. The last time her age was ever mentioned was in the [SPP New Years '88] show, where she turned 17. Her and [Dook Larue (Animatronic)] would almost receive second generation animatronics in 1983, with hers focusing on better movements for dancing and a new red/white outfit, but they were never mass produced.
+Initially, Mitzi Mozzarella was voiced by Aaron Fechter. This version of the character was short lived, and had a much higher pitched voice. Mitzi soon got her permanent voice actor, Shalisa Sloan James. Mitzi would be portrayed as a stereotypical teenage girl, and would describe herself as liking boys, cars, and more. She is the only character to have canonically aged, with her birthday being January 1st, 1971. The last time her age was ever mentioned was in the [SPP New Years '88] show, where she turned 17. Her and [Dook Larue / Pasqually (Animatronic)] would almost receive second generation animatronics in 1983, with hers focusing on better movements for dancing and a new red/white outfit, but they were never mass produced.
 
 ### The New Rock-afire Explosion
 
@@ -22,6 +22,6 @@ Mitzi's voice actor returned throughout the 21st century to make new songs. In t
 
 | Types                                                    | Years Produced | Notes                                                             | Status                                                                               |
 |----------------------------------------------------------|----------------|-------------------------------------------------------------------|--------------------------------------------------------------------------------------|
-| [Mitzi Mozzarella (Animatronic)] | 1980-1983      | Retrofitted during [Concept Unification]. | Several publicly and privately owned.                                                |
-| Second Generation Mitzi Mozzarella (Animatronic)         | 1983           | One produced.                                                     | Mechanism owned by [Creative Engineering], cosmetics stolen. |
+| [Mitzi Mozzarella / Helen Henny (Animatronic)] | 1980-1983      | Retrofitted during [Concept Unification]. | Several publicly and privately owned.                                                |
+| 2nd Generation Mitzi Mozzarella (Animatronic)         | 1983           | One produced.                                                     | Mechanism owned by [Creative Engineering], cosmetics stolen. |
 | Mitzi Mozzarella (Mijjin)                                | 1992-1993      | The most advanced Mitzi animatronic to date.                      | None public as of 2024.                                                              |

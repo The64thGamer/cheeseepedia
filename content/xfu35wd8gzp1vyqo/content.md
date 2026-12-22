@@ -12,7 +12,7 @@ The bot is a grey mouse in cheerleading attire, holding green pom-poms. She has 
 
 ### Movements
 
-The bot features nineteen movements in total. No movements were removed during Concept Unification, unlike [Rolfe Dewolfe &amp; Earl Schmerle (Animatronic)] and [Dook Larue (Animatronic)] because the ear mechanism was used for Helen pigtails
+The bot features nineteen movements in total. No movements were removed during Concept Unification, unlike [Rolfe Dewolfe &amp; Earl Schmerle (Animatronic)] and [Dook Larue / Pasqually (Animatronic)] because the ear mechanism was used for Helen pigtails
 
 | Movement         |
 |------------------|

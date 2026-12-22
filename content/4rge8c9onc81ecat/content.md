@@ -1,8 +1,8 @@
-The ***Mitzi Mozzarella (Mijjin)*** was an animatronic produced by [Creative Engineering] for the [New Rock-afire Explosion] show in 1993 [1] She is a Mijjin style version of the [Mitzi Mozzarella (Animatronic)]
+The ***Mitzi Mozzarella (Mijjin)*** was an animatronic produced by [Creative Engineering] for the [New Rock-afire Explosion] show in 1993 [1] She is a Mijjin style version of the [Mitzi Mozzarella / Helen Henny (Animatronic)]
 
 ## History
 
-The Mitzi Mozzarella Mijjin would start development and be finished in 1993 [2] The bot is a Mijjin style version of the [Mitzi Mozzarella (Animatronic)] built 13 years earlier in 1980.Mitzi was given redesigned to give her an at the time,more modern and hip look,heavily inspired by [Madonna](https://ro.wikipedia.org/wiki/Madonna).
+The Mitzi Mozzarella Mijjin would start development and be finished in 1993 [2] The bot is a Mijjin style version of the [Mitzi Mozzarella / Helen Henny (Animatronic)] built 13 years earlier in 1980.Mitzi was given redesigned to give her an at the time,more modern and hip look,heavily inspired by [Madonna](https://ro.wikipedia.org/wiki/Madonna).
 
 The first 2 [New Rock-afire Explosion] shows built known as the "beta" shows had multiple minor cosmetic and scenic differences from later shows.Mitzi would only differ on the first show with her having a huge curly blonde wig that waved around while she performed on stage.This was only used while the first show acted as the programing stage,but when it was sold and shipped to [Pleasure Island](https://en.wikipedia.org/wiki/Pleasure_Island_Family_Theme_Park) the wig was removed. [3]
 
@@ -10,7 +10,7 @@ The bot would continue to be installed at multiple Family Entertainment Centers 
 
 ## Design
 
-This bot is a standard Mijjin mech with green eye pieces.It is a smaller Mijjin style version of the Mitzi Mozzarella (Animatronic) from the [Rock-afire Explosion] sporting a new,more glamorous outfit made up of a shiny pink satin shirt,a black leather strapless dress with a Sparkly Rainbow fabric skirt with Black dots,a neck ruffle made of the same fabric,black shorts and black heeled boots.
+This bot is a standard Mijjin mech with green eye pieces.It is a smaller Mijjin style version of the Mitzi Mozzarella / Helen Henny (Animatronic) from the [Rock-afire Explosion] sporting a new,more glamorous outfit made up of a shiny pink satin shirt,a black leather strapless dress with a Sparkly Rainbow fabric skirt with Black dots,a neck ruffle made of the same fabric,black shorts and black heeled boots.
 
 ## Outfit variants
 

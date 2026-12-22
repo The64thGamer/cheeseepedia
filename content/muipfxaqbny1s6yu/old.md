@@ -2,7 +2,7 @@
 
 ## Stages
 
-Billings opened with the Rock afire Explosion in 1984. Unfortunately, there are hardly any photos or videos to exist of Billings with the Rock afire, or as a ShowBiz in general. But there is a photo of its original exterior. In the 1990s, Billings received [Concept Unification], converting the Rock afire into Munch’s Make-Believe Band. Billings also had one of the last [Sun (Animatronic)] animatronics and one of the last [Moon (Animatronic)] animatronics. The 3-stage was removed on July 28th, 2024 for the Dance Floor and the Video Wall. It was one of the last 2, as the final 3-Stage in existence is at the [Charlotte, NC (7701 Pineville-Matthews Rd)] location. The show was sent back to the [ShowBiz Pizza Time Distribution Center (Topeka, KS)] to be used for unknown purposes.
+Billings opened with the Rock afire Explosion in 1984. Unfortunately, there are hardly any photos or videos to exist of Billings with the Rock afire, or as a ShowBiz in general. But there is a photo of its original exterior. In the 1990s, Billings received [Concept Unification], converting the Rock afire into Munch’s Make-Believe Band. Billings also had one of the last [Sun / Building (Animatronic)] animatronics and one of the last [Moon (Animatronic)] animatronics. The 3-stage was removed on July 28th, 2024 for the Dance Floor and the Video Wall. It was one of the last 2, as the final 3-Stage in existence is at the [Charlotte, NC (7701 Pineville-Matthews Rd)] location. The show was sent back to the [ShowBiz Pizza Time Distribution Center (Topeka, KS)] to be used for unknown purposes.
 
 ## History
 

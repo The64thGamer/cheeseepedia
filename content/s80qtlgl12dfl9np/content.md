@@ -20,19 +20,19 @@ On 27 February 2022 Instagram user 'xan_rock_afire_fan' announced that he would 
 
 ### Dook Larue
 
-[Dook Larue (Animatronic)] wears a new outfit featuring a red t-shirt with yellow spots and blue overalls, his arms are furred and he wears a propeller hat, his character mask is of previous Creative Engineering character Billy Boy. His drum set has the snare and kickdrum replaced with wooden prop drums.
+[Dook Larue / Pasqually (Animatronic)] wears a new outfit featuring a red t-shirt with yellow spots and blue overalls, his arms are furred and he wears a propeller hat, his character mask is of previous Creative Engineering character Billy Boy. His drum set has the snare and kickdrum replaced with wooden prop drums.
 
 ### Fatz Geronimo
 
-[Fatz Geronimo (Animatronic)] wears a new outfit featuring a white shirt and a plad suit and bow tie, his hands and feet have been replaced with bear claws, his character mask is of previous Creative Engineering character Billy Bill. Fatz Tune Machine organ has a wooden covering with a custom logo.
+[Fatz Geronimo / Mr. Munch (Animatronic)] wears a new outfit featuring a white shirt and a plad suit and bow tie, his hands and feet have been replaced with bear claws, his character mask is of previous Creative Engineering character Billy Bill. Fatz Tune Machine organ has a wooden covering with a custom logo.
 
 ### Beach Bear
 
-[Beach Bear (Animatronic)] remains mostly unchanged compared to his Rock-afire Explosion design, instead having plad shorts and using a lighter colored Billy Bob Guitar.
+[Beach Bear / Jasper T. Jowls (Animatronic)] remains mostly unchanged compared to his Rock-afire Explosion design, instead having plad shorts and using a lighter colored Billy Bob Guitar.
 
 ### Mitzi Mozzarella
 
-[Mitzi Mozzarella (Animatronic)] wears a new outfit featuring a patterned long sleeve shirt, a plad overall dress and a straw hat, her shoes are original to the Rock-AFire Explosion design but feature blue socks, her character mask is of previous Creative Engineering character Pete Thornsberry.
+[Mitzi Mozzarella / Helen Henny (Animatronic)] wears a new outfit featuring a patterned long sleeve shirt, a plad overall dress and a straw hat, her shoes are original to the Rock-AFire Explosion design but feature blue socks, her character mask is of previous Creative Engineering character Pete Thornsberry.
 
 ### Billy Bob
 
@@ -40,11 +40,11 @@ On 27 February 2022 Instagram user 'xan_rock_afire_fan' announced that he would 
 
 ### Looney Bird
 
-[Looney Bird (Animatronic)] is unchanged from his original Rock-AFire Explosion design, his plant has been replaced as the original has went missing.
+[Looney Bird / Pizzacam (Animatronic)] is unchanged from his original Rock-AFire Explosion design, his plant has been replaced as the original has went missing.
 
 ### Prop Characters
 
-All prop characters are unchanged from the original Rock-AFire Explosion designs. ([Sun (Animatronic)], [Moon (Animatronic)], [Choo Choo (Animatronic)], Frog, Birthday Bird &amp; [Antioch (Animatronic)]).
+All prop characters are unchanged from the original Rock-AFire Explosion designs. ([Sun / Building (Animatronic)], [Moon (Animatronic)], [Choo-Choo / Munch Jr. (Animatronic)], Frog, Birthday Bird &amp; [Antioch (Animatronic)]).
 
 ## Trivia
 

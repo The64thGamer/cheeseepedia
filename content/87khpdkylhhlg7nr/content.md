@@ -6,7 +6,7 @@ Uncle Klunk performed on stage right temporary replacing [Rolfe Dewolfe &amp; Ea
 
 ### Abomination Sign
 
-A new valance would be hung reading 'The Uncle Klunk'. A sign behind the valance would drop down reading 'Abomination.' A wooden banner board would need to be mounted, which let the valance be able to be hung farther infront of the curtain. This gave enough space for the Abomination sign to rest between the curtain track and valance. The Abomination sign was constructed out of a wood frame, and would be visible when lowered down right below the valance. The mechanism to control the sign consisted of a Tol-o-Matic cylinder, an was very similar to the mechanisms that raised the [Sun (Animatronic)] and [Moon (Animatronic)]
+A new valance would be hung reading 'The Uncle Klunk'. A sign behind the valance would drop down reading 'Abomination.' A wooden banner board would need to be mounted, which let the valance be able to be hung farther infront of the curtain. This gave enough space for the Abomination sign to rest between the curtain track and valance. The Abomination sign was constructed out of a wood frame, and would be visible when lowered down right below the valance. The mechanism to control the sign consisted of a Tol-o-Matic cylinder, an was very similar to the mechanisms that raised the [Sun / Building (Animatronic)] and [Moon (Animatronic)]
 
 ### Coo-Coo Clock
 

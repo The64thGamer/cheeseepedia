@@ -18,5 +18,5 @@ After [Concept Unification], Creative Engineering wanted to find a new way to br
 
 | Types                                              | Years Produced | Notes                                                             | Status                                |
 |----------------------------------------------------|----------------|-------------------------------------------------------------------|---------------------------------------|
-| [Beach Bear (Animatronic)] | 1980-1983      | Retrofitted during [Concept Unification]. | Several publicly and privately owned. |
+| [Beach Bear / Jasper T. Jowls (Animatronic)] | 1980-1983      | Retrofitted during [Concept Unification]. | Several publicly and privately owned. |
 | [Beach Bear (Mijjin)]      | 1992-1993      | The most advanced Beach Bear animatronic to date.                 | None public as of 2024.               |

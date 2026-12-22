@@ -1,1 +1,1 @@
-The Rolfe Dewolfe & Earl Schmerle (Animatronic) & Earl Schmerle animatronic at [Jacksonville, FL (9820 Atlantic Blvd)].
+The Rolfe Dewolfe & Earl Schmerle / Chuck E. Cheese (Animatronic) & Earl Schmerle animatronic at [Jacksonville, FL (9820 Atlantic Blvd)].

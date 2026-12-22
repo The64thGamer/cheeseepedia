@@ -32,7 +32,7 @@ Around the time of these discussions, certain stores that were closing or going 
 * Stuart, FL (2400 NW Federal Hwy)
     * March 2022 - Studio C Alpha taken during remodel.
 * [Laurel, MD (936 Fairlawn Ave)]
-    * June 8, 2022 - 3-Stage taken during 2.0 along with store and stage carpet. [Looney Bird (Animatronic)] later relocated to [Charlotte, NC (7701 Pineville-Matthews Rd)] on June 18, 2024.
+    * June 8, 2022 - 3-Stage taken during 2.0 along with store and stage carpet. [Looney Bird / Pizzacam (Animatronic)] later relocated to [Charlotte, NC (7701 Pineville-Matthews Rd)] on June 18, 2024.
 * [Rockford, IL (3600 E State St)]
     * June 13, 2022 - Entire Rocker Stage with animatronics taken during 2.0 remodel.
 * [Springfield, OH (2345 Valley Loop Rd)]

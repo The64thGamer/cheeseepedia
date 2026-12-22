@@ -18,8 +18,8 @@ I'm a fan of animatronics, CEC, & more.
 - [The King / King Kat (Lounge)]
 - [Dr. Quack (Cyberamic)]
 - Ox Character (Cyberamic)
-- [Beach Bear (Animatronic)]
-- [Fatz Geronimo (Animatronic)]
+- [Beach Bear / Jasper T. Jowls (Animatronic)]
+- [Fatz Geronimo / Mr. Munch (Animatronic)]
 - [Chuck E. Cheese 32m (Animatronic)]
 - [Friendly Freddy (Animatronic)]
 - Santa Claus (Jingle Bell Jamboree Animatronic)

@@ -6,7 +6,7 @@ TODO
 
 ## Design
 
-Fats is a gorilla that plays an upright piano. He wore a sparkling tuxedo with varying colors depending on location, a bow tie, and white undershirt. His design would be reused with little changes for [Fatz Geronimo (Animatronic)]
+Fats is a gorilla that plays an upright piano. He wore a sparkling tuxedo with varying colors depending on location, a bow tie, and white undershirt. His design would be reused with little changes for [Fatz Geronimo / Mr. Munch (Animatronic)]
 
 ## Movements
 

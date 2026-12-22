@@ -15,7 +15,7 @@ It's unknown exactly what happened to the bot after these initial tests.
 
 ### ***1991***
 
-The character seems to be a middle aged man with long curly blonde hair,a sharp upwards pointing nose,a cleft chin,very large ears,brown eyebrows,and a brown mustache made of painted on or sculpted on lines.His eye color appears to be brown but the quality of the video makes it hard to tell for certain.His outfit is made up of a plain white collared open-front long sleeve shirt,blue and black striped overalls with straps that use the same fabric [3] as the later version of the shorts [4] used on the [Beach Bear (Animatronic)] and a pair of white sneakers.His hands do not have any cosmetics on.
+The character seems to be a middle aged man with long curly blonde hair,a sharp upwards pointing nose,a cleft chin,very large ears,brown eyebrows,and a brown mustache made of painted on or sculpted on lines.His eye color appears to be brown but the quality of the video makes it hard to tell for certain.His outfit is made up of a plain white collared open-front long sleeve shirt,blue and black striped overalls with straps that use the same fabric [3] as the later version of the shorts [4] used on the [Beach Bear / Jasper T. Jowls (Animatronic)] and a pair of white sneakers.His hands do not have any cosmetics on.
 
 ### ***1992***
 

@@ -6,7 +6,7 @@ TODO
 
 ## Design
 
-Beach Bear is a gray polar bear that plays an electric guitar. He wore a lei and swim trunks with varying colors depending on location. His cosmetic design would be reused with little changes for [Beach Bear (Animatronic)]
+Beach Bear is a gray polar bear that plays an electric guitar. He wore a lei and swim trunks with varying colors depending on location. His cosmetic design would be reused with little changes for [Beach Bear / Jasper T. Jowls (Animatronic)]
 
 ## Movements
 

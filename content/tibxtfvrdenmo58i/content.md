@@ -22,19 +22,19 @@ Todo: Describe outfits
 
 ### Dook Larue
 
-[Dook Larue (Animatronic)] uses the character mask is of previous Creative Engineering character Billy Boy. His drum set has the snare and kickdrum replaced with wooden prop drums.
+[Dook Larue / Pasqually (Animatronic)] uses the character mask is of previous Creative Engineering character Billy Boy. His drum set has the snare and kickdrum replaced with wooden prop drums.
 
 ### Fatz Geronimo
 
-[Fatz Geronimo (Animatronic)] has many cosmetic changes his hands and feet have been replaced with bear claws and his character mask is of previous Creative Engineering character Billy Bill. Fatz Tune Machine organ has a wooden covering with a custom logo.
+[Fatz Geronimo / Mr. Munch (Animatronic)] has many cosmetic changes his hands and feet have been replaced with bear claws and his character mask is of previous Creative Engineering character Billy Bill. Fatz Tune Machine organ has a wooden covering with a custom logo.
 
 ### Beach Bear
 
-[Beach Bear (Animatronic)] remains mostly unchanged compared to his Rock-afire Explosion design, instead having plad shorts and using a lighter colored Billy Bob Guitar.
+[Beach Bear / Jasper T. Jowls (Animatronic)] remains mostly unchanged compared to his Rock-afire Explosion design, instead having plad shorts and using a lighter colored Billy Bob Guitar.
 
 ### Mitzi Mozzarella
 
-[Mitzi Mozzarella (Animatronic)] wears the character mask is of previous Creative Engineering character Pete Thornsberry.
+[Mitzi Mozzarella / Helen Henny (Animatronic)] wears the character mask is of previous Creative Engineering character Pete Thornsberry.
 
 ### Billy Bob
 
@@ -42,11 +42,11 @@ Todo: Describe outfits
 
 ### Looney Bird
 
-[Looney Bird (Animatronic)] is unchanged from his original Rock-AFire Explosion design.
+[Looney Bird / Pizzacam (Animatronic)] is unchanged from his original Rock-AFire Explosion design.
 
 ### Prop Characters
 
-All prop characters are unchanged from the original Rock-AFire Explosion designs. ([Sun (Animatronic)], [Moon (Animatronic)], [Choo Choo (Animatronic)], Frog, Birthday Bird &amp; [Antioch (Animatronic)]).
+All prop characters are unchanged from the original Rock-AFire Explosion designs. ([Sun / Building (Animatronic)], [Moon (Animatronic)], [Choo-Choo / Munch Jr. (Animatronic)], Frog, Birthday Bird &amp; [Antioch (Animatronic)]).
 
 ## Trivia
 

@@ -14,4 +14,4 @@ Original parts for Choo Choo would start to be reproduced by Creative Engineerin
 
 | Types                                             | Years Produced | Notes                                                             | Status                                |
 |---------------------------------------------------|----------------|-------------------------------------------------------------------|---------------------------------------|
-| [Choo Choo (Animatronic)] | 1980-1983      | Retrofitted during [Concept Unification]. | Several publicly and privately owned. |
+| [Choo-Choo / Munch Jr. (Animatronic)] | 1980-1983      | Retrofitted during [Concept Unification]. | Several publicly and privately owned. |

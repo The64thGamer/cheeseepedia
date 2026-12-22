@@ -10,7 +10,7 @@ The bot would continue to be installed at multiple Family Entertainment Centers 
 
 ## Design
 
-This bot is a standard Mijjin mech with brown eye pieces.The bot is a smaller Mijjin style version of the [Fatz Geronimo (Animatronic)] from the [Rock-afire Explosion] sporting the classic Gold tuxedo.The bowtie is made with a Sparkly Rainbow fabric with Black dots. The same fabric was used for Mitzi's Dress.
+This bot is a standard Mijjin mech with brown eye pieces.The bot is a smaller Mijjin style version of the [Fatz Geronimo / Mr. Munch (Animatronic)] from the [Rock-afire Explosion] sporting the classic Gold tuxedo.The bowtie is made with a Sparkly Rainbow fabric with Black dots. The same fabric was used for Mitzi's Dress.
 
 ## Outfit variants
 

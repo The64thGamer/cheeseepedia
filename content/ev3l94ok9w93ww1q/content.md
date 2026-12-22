@@ -14,7 +14,7 @@ In 1980, Pasqually, along with all the other animatronics, were removed from the
 ### Corporate Move and Destruction
 
 In the 1990's, CEC Entertainment borrowed the Winchester bots from Jul Kamen to use in a museum dedicated to CEC's history, the plans for which would never move forward. The bots were instead used as a display piece in the [ShowBiz Pizza Time Corporate Office] until 2004.
-At an unknown time during their stay at the office, the bots would be given different clothes and cosmetics. Pasqually would have all of his original clothing replaced with [Dook Larue (Animatronic)] cosmetics, including the bot's latex hands, and the revised chef's toque.
+At an unknown time during their stay at the office, the bots would be given different clothes and cosmetics. Pasqually would have all of his original clothing replaced with [Dook Larue / Pasqually (Animatronic)] cosmetics, including the bot's latex hands, and the revised chef's toque.
 In 2004, the building would undergo a remodel. The bots were removed as a result and ordered to be destroyed (rumored to be by Gene Cramm), as per CEC's de-identification policy. Jasper and Pasqually were destroyed, but Chuck E. Cheese was rescued by employees. Jul Kamen was not compensated for their destruction.
 
 ## Design
@@ -26,7 +26,7 @@ In 1978 an additional copyright plaque labeled '© Pizza Time Theatre Inc. 1978'
 
 ### Corporate Adjustments
 
-During his stay at the [ShowBiz Pizza Time Corporate Office], most of his cosmetics would be changed to ones from the [Dook Larue (Animatronic)] animatronic. This included his scarf, his mustache, his hat (being an updated hat from the first 3-Stage hat), his latex hands, and his apron. Additionally, his pupils would be moved from looking down-left to up-right, with stars painted across their surface. It is unclear if these were the original pupils, or replacement ones after the originals potentially falling off. It is unknown what was done with the old cosmetics after this change, though they were likely thrown away during refurbishment, or later during the remodel or move of the corporate office.
+During his stay at the [ShowBiz Pizza Time Corporate Office], most of his cosmetics would be changed to ones from the [Dook Larue / Pasqually (Animatronic)] animatronic. This included his scarf, his mustache, his hat (being an updated hat from the first 3-Stage hat), his latex hands, and his apron. Additionally, his pupils would be moved from looking down-left to up-right, with stars painted across their surface. It is unclear if these were the original pupils, or replacement ones after the originals potentially falling off. It is unknown what was done with the old cosmetics after this change, though they were likely thrown away during refurbishment, or later during the remodel or move of the corporate office.
 
 ## Movements
 
