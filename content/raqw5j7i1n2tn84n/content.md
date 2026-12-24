@@ -1,0 +1,1 @@
+Promotional Imagery for the YouTooz Talking Classic Chuck E. Cheese Plush (1ft)

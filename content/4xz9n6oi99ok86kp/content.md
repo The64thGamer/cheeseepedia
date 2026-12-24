@@ -1,1 +1,1 @@
-Floorplan of the Exterior
+Tampa's (E. Fowler Ave) Floorplan 

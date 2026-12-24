@@ -1,15 +1,19 @@
 {
-  "title": "Artie Antlers (Cabaret)",
-  "type": "Animatronic Shows",
+  "title": "Artie Antlers (Cabaret Theme)",
+  "type": "Stage Variations",
   "tags": [
     "Pizza Time Theatre"
   ],
-  "startDate": "",
-  "endDate": "",
+  "startDate": "1980-00-00",
+  "endDate": "0000-00-00",
   "contributors": [
     "CECMentor",
     "sudo-trans-pony",
     "Frosty126"
   ],
-  "citations": []
+  "citations": [],
+  "latitudeLongitude": [
+    "",
+    ""
+  ]
 }

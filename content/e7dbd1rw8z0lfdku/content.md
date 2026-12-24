@@ -1,4 +1,4 @@
-***Dr. Quack***[1] was a Cyberamic Cabaret Animatronic that debuted at the [Simi Valley, CA (71 Tierra Rejada Rd)] [Pizza Time Theatre] after it's opening on October 20th, 1980. The bot was one of the first 3 Test 'Lounge' characters, alongside [The Beagles / Beach Bowzers (Lounge)] and [The King / King Kat (Lounge)].
+***Dr. Quack***[1] was a Cyberamic Cabaret Animatronic that debuted at the [Simi Valley, CA (71 Tierra Rejada Rd)] [Pizza Time Theatre] after it's opening on October 20th, 1980. The bot was one of the first 3 Test 'Lounge' characters, alongside [The Beagles (Lounge Theme)] and [The King / King Kat (Lounge)].
 The Bot was only used at Simi Valley, and was removed at an Unknown time and sent to the [Sunnyvale, CA (1213 Innsbruck Drive)] Costume Department.
 
 ## History

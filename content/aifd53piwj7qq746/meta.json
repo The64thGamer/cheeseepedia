@@ -1,5 +1,5 @@
 {
-  "title": "Condado, San Juan, Puerto Rico",
+  "title": "Condado, San Juan, 00907, Puerto Rico (1309 Ashford Ave)",
   "storeNumber": "",
   "startDate": "1983-09-00",
   "endDate": "1986-00-00",
@@ -16,7 +16,13 @@
       "e": "1986-00-00"
     }
   ],
-  "franchisees": [],
+  "franchisees": [
+    {
+      "n": "Santa Rosa Enterprises, Inc.",
+      "s": "1983-09-00",
+      "e": "1986-00-00"
+    }
+  ],
   "attractions": [],
   "sqft": "",
   "latitudeLongitude": [
@@ -24,7 +30,9 @@
     "-66.0716700"
   ],
   "citations": [],
-  "contributors": [],
+  "contributors": [
+    "Getretrofit"
+  ],
   "downloadLinks": [],
   "pageThumbnailFile": "aq4pd5pv5rqfqzh6.avif",
   "type": "Locations",

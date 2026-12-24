@@ -1,4 +1,4 @@
-***Dolly* was a retrofit of [Dolli Dimples (Cabaret)] at *Jungle Jim's International Market* in Cincinnati, Ohio. (5440 Dixie Hwy, Fairfield, OH 45014)
+***Dolly* was a retrofit of [Dolli Dimples (Cabaret Theme)] at *Jungle Jim's International Market* in Cincinnati, Ohio. (5440 Dixie Hwy, Fairfield, OH 45014)
 Dolly was first installed in 1989 and removed in 1997**
 
 ## History

@@ -13,7 +13,7 @@ The set of documents are wrapped in a folder containing PTT art from 1979, the P
 * Promo Photo of [Sacramento (Florin Mall), CA (7020 Stockton Blvd)] [Cyberamics]
 * Promo Photo of [San Jose, CA (1371 Kooser Rd)] Fantasy Forest Game Preserve
 * Promo Photo of Chuck and Jasper walkarounds posed with a motorcycle
-* Promo Photo of [Helen Henny (Lounge)] from [Huntington Beach, CA (15511 Edwards St)]
+* Promo Photo of [Helen Henny (Lounge Theme)] from [Huntington Beach, CA (15511 Edwards St)]
 * The [Pizza Time Theatre Program, North Carolina (1979)]
 * "Pizza Time Theatre Presents SHOWBOAT" flyer for Special Press Preview
 * [The Pizza Times (Vol. 2, No. 1, May 1980)]

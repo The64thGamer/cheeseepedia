@@ -1,11 +1,17 @@
 {
-  "title": "Dr. Quack (Cabaret)",
-  "type": "Animatronic Shows",
+  "title": "Dr. Quack (Cabaret Theme)",
+  "type": "Stage Variations",
   "tags": [
     "Pizza Time Theatre"
   ],
   "pageThumbnailFile": "",
-  "startDate": "",
-  "endDate": "",
-  "contributors": []
+  "startDate": "1980-00-00",
+  "endDate": "0000-00-00",
+  "contributors": [
+    "sudo-trans-pony"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ]
 }

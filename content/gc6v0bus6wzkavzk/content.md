@@ -3,7 +3,7 @@ The ***Pizza Time Theatre Games Division***, originally known as ***Pete's Woodw
 ## History
 The original company was a small business ran out of Pete Mirrione's garage selling cabinets and skee-ball machines. Pete would host a booth at a trade show sometime between 1977-1979 that Gene Landrum was also at. Gene would ask if Pete's skee-ball machines could be rebranded with Chuck E. Cheese markings, as Gene noted the larger skee-ball manufacturers were unwilling to do. Pete would agree and Gene would place a "sizable" order of machines.[10]
 
-The earliest noted thing the company worked on was the railings for the two [Helen Henny (Lounge)] stages from October to December of 1979, followed by making the [Balcony Stage] for the [San Jose, CA (1371 Kooser Rd)] in April of 1980. Pizza Time Theatre would continue collaborations with Pete's Woodworking for various signage and fixtures.[1]
+The earliest noted thing the company worked on was the railings for the two [Helen Henny (Lounge Theme)] stages from October to December of 1979, followed by making the [Balcony Stage] for the [San Jose, CA (1371 Kooser Rd)] in April of 1980. Pizza Time Theatre would continue collaborations with Pete's Woodworking for various signage and fixtures.[1]
 
 The company would be officially files as a California Stock Corporation on January 12th, 1981. It would be credited as a contributor to the [A Star is Born (Event)] in September of 1981.[2]
 
@@ -14,7 +14,7 @@ Contributions made before the company became the Games Division.
 * [Chuck E. Cheese Roll]
 * The first Balcony stage for [San Jose, CA (1371 Kooser Rd)] in April of 1980.[1]
 * Bars for Dolli Dimples (unclear which, noted after the Kooser stage was built.)[1]
-* The railing for the two [Helen Henny (Lounge)].
+* The railing for the two [Helen Henny (Lounge Theme)].
 * The railing for [The King / King Kat (Lounge)]. [1]
 * [Jasper's General Store] [1]
 * Sundae Bars (noted specifically one at [San Jose, CA (1371 Kooser Rd)]) [1][6]

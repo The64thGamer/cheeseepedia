@@ -1,15 +1,19 @@
 {
-  "title": "Dolli Dimples (Cabaret)",
-  "type": "Animatronic Shows",
+  "title": "Dolli Dimples (Cabaret Theme)",
+  "type": "Stage Variations",
   "tags": [
     "Pizza Time Theatre"
   ],
-  "startDate": "",
-  "endDate": "",
+  "startDate": "1979-00-00",
+  "endDate": "0000-00-00",
   "contributors": [
     "CECMentor",
     "sudo-trans-pony"
   ],
   "citations": [],
-  "pageThumbnailFile": "1989_-_Store_Interior_Dolly_Registers_Edit2025.avif"
+  "pageThumbnailFile": "1989_-_Store_Interior_Dolly_Registers_Edit2025.avif",
+  "latitudeLongitude": [
+    "",
+    ""
+  ]
 }

@@ -1,11 +1,11 @@
 {
-  "title": "B.B. Bubbles (Cabaret)",
-  "type": "Animatronic Shows",
+  "title": "B.B. Bubbles (Cabaret Theme)",
+  "type": "Stage Variations",
   "tags": [
     "Pizza Time Theatre"
   ],
   "startDate": "1982-00-00",
-  "endDate": "",
+  "endDate": "0000-00-00",
   "contributors": [
     "ChuckE1352",
     "JamesLemony",
@@ -18,5 +18,9 @@
     "<a href=\"https://www.showbizpizza.com/info/documents/ptt/ptt_promosheets.pdf\">https://www.showbizpizza.com/info/documents/ptt/ptt_promosheets.pdf</a>"
   ],
   "pageThumbnailFile": "KYpoNmbJvTPSKrP8P6KV.avif",
-  "manufacturer": "Pizza Time Theatre"
+  "manufacturer": "Pizza Time Theatre",
+  "latitudeLongitude": [
+    "",
+    ""
+  ]
 }

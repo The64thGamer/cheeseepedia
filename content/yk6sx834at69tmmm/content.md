@@ -1,0 +1,11 @@
+***The Beach Bowzers*** is an optional retrofit / Installation based on [The Beach Boys](https://en.wikipedia.org/wiki/The_Beach_Boys) that Pizza Time Theatre locations received for their Beagles show. There were 4 members of this band, none of which have official names. However, the one with the microphone refers to himself as 'Woodie Bowser' in the Beach Bowsers 91 showtape which could possibly be based on The Beach Boys song ' [Boogie Woodie](https://www.youtube.com/watch?v=QFE0U_Lxze8)'.
+
+## History
+
+In 1982, Pizza Time Theatre announced The Beach Bowzers as a retrofit and installation package for PTT locations with the Beagles. Pizza Time Theatre would cease all Cyberamic production in 1983 due to most of its locations doing poorly to bring in enough profits. As a result of SPP purchasing and merging with PTT, locations began to unify units by remodeling existing locations in 1986. This would cause Lounge / Cabaret acts to be relocated closer to the main showroom. The fact that The Beach Bowzers got a new showtape in 1991 suggests they were used in a fair amount of locations still at this point but were officially retired before 1996 when every remaining set of the Beagles / Beach Bowzers in any ShowBiz location would be removed as a result of a remodel. Some locations also opted to replace the act with a large monitor, later dubbed the Video Velocitier. This was a monitor that relayed the current showtape, however, these would also go extinct in 2008. As of the present day, the only accessible places to visit the Beagles are the Volo Auto Museum and Smitty's Super Service Station.
+
+## Design
+
+The Beach Bowzers originally reused the same heads and arms as The Beagles just with the addition of blonde hair, sunglasses, and new clothing. During mass production they switched from having all of the dogs look different to having them look identical just with the addition of having various different outfits, having various different patterns to be used for shirts and pants. The exact standard were likely Hawaiian shirts, necklaces, white pants, and shoes, as seen in the 1982 promotional photo. There is a noticeable shift in quality from the Beagles and Beach Bowzers which may be the result of PTT's loss in profits and the cause of these inconsistencies.
+
+### 

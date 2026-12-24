@@ -22,11 +22,11 @@ The latest known plans submitted for the building would be by September 7th, 197
 
 ### Opening
 
-Huntington Beach would open on October 6th, 1979.[9] The location would have the third set of [Cyberamics], alongside the first [Helen Henny (Lounge)]. The store would also feature a 12x18ft concrete pad with six bumper cars as an attraction.[7]
+Huntington Beach would open on October 6th, 1979.[9] The location would have the third set of [Cyberamics], alongside the first [Helen Henny (Lounge Theme)]. The store would also feature a 12x18ft concrete pad with six bumper cars as an attraction.[7]
 
 On October 9th, the C.& I. Construction Company would advertise their help in the construction of Huntington Beach.[6] On November 28th, an interview with Nolan Bushnell about Pizza Time Theatre and its new location would have him note that he "...samples all the wares and makes sure that each of his theatres is producing the best possible food...", also noting that by this point seven stores had opened (despite only 6 known to be open).[10]
 
-A survey for the coin boxes of various locations would be performed in late 1979, with PTT noticing both the [Helen Henny (Lounge)] and the [San Jose, CA (1371 Kooser Rd)] location's [Kooser Dolli Dimples (Animatronic)] having a 1:2 quarter to token ratio, unlike the usual arcades which had a 1:6 ratio. PTT believed this showed adults were activating the shows more than kids.[14] Around that time, the location would also note hosting 20 British editors of fast food and restaurant publications. The location would also already have tours by elementary schools, Cub Scout Packs, and Girl Scout Troops.[14]
+A survey for the coin boxes of various locations would be performed in late 1979, with PTT noticing both the [Helen Henny (Lounge Theme)] and the [San Jose, CA (1371 Kooser Rd)] location's [Kooser Dolli Dimples (Animatronic)] having a 1:2 quarter to token ratio, unlike the usual arcades which had a 1:6 ratio. PTT believed this showed adults were activating the shows more than kids.[14] Around that time, the location would also note hosting 20 British editors of fast food and restaurant publications. The location would also already have tours by elementary schools, Cub Scout Packs, and Girl Scout Troops.[14]
 
 ### 1980's
 

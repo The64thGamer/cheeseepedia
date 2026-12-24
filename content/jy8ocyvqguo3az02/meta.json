@@ -1,20 +1,25 @@
 {
-  "title": "Four Little Shavers (Ice Cream Emporium)",
-  "type": "Animatronic Shows",
+  "title": "Four Little Shavers (Ice Cream Emporium Theme)",
+  "type": "Stage Variations",
   "tags": [
     "Pizza Time Theatre"
   ],
-  "startDate": "",
-  "endDate": "",
+  "startDate": "1981-00-00",
+  "endDate": "0000-00-00",
   "contributors": [
     "Helly",
     "Ls2018",
     "ShowBizMidwest",
-    "CECMentor"
+    "CECMentor",
+    "sudo-trans-pony"
   ],
   "citations": [
-    "<a href=\"https://www.newspapers.com/article/tampa-bay-times/38822127/\">https://www.newspapers.com/article/tampa-bay-times/38822127/</a>",
-    "<a href=\"https://www.newspapers.com/article/the-orlando-sentinel/132950614/\">https://www.newspapers.com/article/the-orlando-sentinel/132950614/</a>"
+    "https://www.newspapers.com/article/tampa-bay-times/38822127/\">https://www.newspapers.com/article/tampa-bay-times/38822127/",
+    "https://www.newspapers.com/article/the-orlando-sentinel/132950614/\">https://www.newspapers.com/article/the-orlando-sentinel/132950614/"
   ],
-  "pageThumbnailFile": "gwjZ6rBl55konnLEaSFb.avif"
+  "pageThumbnailFile": "gwjZ6rBl55konnLEaSFb.avif",
+  "latitudeLongitude": [
+    "",
+    ""
+  ]
 }

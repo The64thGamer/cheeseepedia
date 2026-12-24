@@ -1,6 +1,6 @@
 {
-  "title": "Helen Henny (Lounge)",
-  "type": "Animatronic Shows",
+  "title": "Helen Henny (Lounge Theme)",
+  "type": "Stage Variations",
   "tags": [
     "Pizza Time Theatre"
   ],
@@ -16,5 +16,9 @@
   "citations": [],
   "pageThumbnailFile": "LXIgAqIDH5b9NErvD2yD.avif",
   "unitsProduced": "2 Currently Confirmed",
-  "manufacturer": "Pizza Time Theatre"
+  "manufacturer": "Pizza Time Theatre",
+  "latitudeLongitude": [
+    "",
+    ""
+  ]
 }

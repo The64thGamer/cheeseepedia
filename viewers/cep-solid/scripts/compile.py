@@ -20,6 +20,7 @@ OFFICIAL_CHANNELS = [
     "@animdude",
     "@SteelWoolStudios"
 ]
+
 #This list of channels is not an endorsement of any listed.
 #They are simply semi-popular channels that post mostly
 #CEC/RAE/animatronic centric videos that are worth tagging
@@ -215,7 +216,6 @@ IMPLIED_TAGS = {
     "Balcony Stage": ["Pizza Time Theatre","Cyberamics"],
     "Portrait / Shelf Stage": ["Pizza Time Theatre"],
     "Chuck E.'s House (Rocker Stage)": ["Pizza Time Theatre","Cyberamics"],
-    "Chuck E.'s House (Rocker Stage)": ["Pizza Time Theatre","Cyberamics"],
     "Classic Stage": ["Rock-afire Explosion","Creative Engineering"],
     "ShowBiz Pizza Campground": ["Rock-afire Explosion","Creative Engineering","ShowBiz Pizza Place"],
     "Mini Stage": ["Rock-afire Explosion","Creative Engineering","ShowBiz Pizza Place"],
@@ -230,58 +230,11 @@ IMPLIED_TAGS = {
     "CEC 2.0 Remodel Program": ["Chuck E. Cheese's"],
 }
 
-LINKEDIN_ACCOUNTS = [
-    ("company/chuck-e-cheese", "Chuck E. Cheese LinkedIn Account"),
-    ("company/chuckecheesecl", "Chuck E. Cheese Chile LinkedIn Account"),
-    ("company/cec-entertainment", "CEC Entertainment LinkedIn Account"),
-    ("company/chuck-e-cheese-franchising", "Chuck E. Cheese Franchising LinkedIn Account"),
-    ("company/peter-piper-inc.", "Peter Piper Pizza LinkedIn Account"),
-    ("company/chuckecheese-mexico", "Chuck E. Cheese's Mexico Old LinkedIn Account"),
-    ("company/chuckecheesemx", "Chuck E. Cheese Mexico LinkedIn Account"),
-    ("company/chuck-e-cheese-türkiye", "Chuck E. Cheese Türkiye LinkedIn Account"),
-]
-
 CHANNELS = OFFICIAL_CHANNELS + FAN_CHANNELS
 OFFICIAL_HANDLES = {h.lower() for h in OFFICIAL_CHANNELS}
 CHANNEL_TABS = ["videos"]
 OLDEST_FIRST = False
 CONTRIBUTOR = "sudo-trans-pony"
-
-LINKEDIN_PROFILE_DIR = os.path.join(os.path.expanduser("~"), ".cep-linkedin-profile")
-LINKEDIN_HEADLESS = False
-LINKEDIN_IDLE_LIMIT = 8
-LINKEDIN_SCROLL_WAIT_MS = 2000
-LINKEDIN_DELAY = (2.5, 6.0)
-LINKEDIN_POST_TYPE = "LinkedIn Post"
-LINKEDIN_PHOTO_TYPE = "Photos"
-LINKEDIN_MIN_IMAGE_PX = 200
-LINKEDIN_URN_RE = re.compile(r"urn:li:(activity|ugcPost|share):(\d+)")
-LINKEDIN_REJECT_PREFIX = "li:"
-
-TWITTER_ACCOUNTS = [
-    ("ChuckECheese", "Chuck E. Cheese Twitter Account", "2010-01-01"),
-]
-TWITTER_CHROME_PROFILE = os.path.join(os.path.expanduser("~"), ".cep-twitter-chrome")
-TWITTER_CDP_PORT = 9222
-TWITTER_CHROME_PATH = ""
-TWITTER_POST_TYPE = "Twitter Post"
-TWITTER_PHOTO_TYPE = "Photos"
-TWITTER_REJECT_PREFIX = "tw:"
-TWITTER_EPOCH_MS = 1288834974657
-TWITTER_WINDOW_DAYS = 31
-TWITTER_IDLE_LIMIT = 4
-TWITTER_SCROLL_WAIT_MS = 1800
-TWITTER_DELAY = (1.5, 3.5)
-TWITTER_USE_SEARCH = False
-TWITTER_PROFILE_SCROLL_PX = (700, 1300)
-TWITTER_PROFILE_WAIT = (3.0, 7.0)
-TWITTER_PROFILE_IDLE_LIMIT = 12
-TWITTER_PROFILE_LONG_BREAK_EVERY = 40
-TWITTER_PROFILE_LONG_BREAK = (20, 45)
-TWITTER_DETAIL_WORKERS = 4
-TWITTER_DETAIL_INTERVAL = 0.4
-TWITTER_INCLUDE_REPLIES = True
-TWITTER_STATUS_RE = re.compile(r"/([A-Za-z0-9_]{1,15})/status/(\d+)")
 
 CONTENT_DIR = "content"
 OUT_TITLE_TO_ID = os.path.join(os.path.dirname(__file__), "..", "compiled-json/titleToFolderIDMap.json")
@@ -310,7 +263,7 @@ DICT_TAG_FIELDS = ("remodels", "stages", "animatronics", "franchisees", "attract
 STRING_TAG_FIELDS = ("tags", "pages", "page")
 MEDIA = {"photos", "videos"}
 META = {"reviews", "meta", "transcriptions"}
-SOCIAL_MEDIA = {LINKEDIN_POST_TYPE.lower(), TWITTER_POST_TYPE.lower(), "steam comment"}
+SOCIAL_MEDIA = {"linkedin post", "twitter post", "steam comment"}
 NO_TITLE_TAG_TYPES = MEDIA | SOCIAL_MEDIA | {"reviews", "theories"}
 BRACKET_TAG_RE = re.compile(r"\[([^\[\]]+)\](?!\()")
 STATE_CODE_RE = re.compile(r", ([A-Z]{2})(?= \(|$)")
@@ -513,16 +466,10 @@ def ask(question):
 def main():
     if ask("Add New Fandom Videos"):
         add_fandom_videos()
-    if ask("Add LinkedIn Posts"):
-        add_linkedin_posts()
-    if ask("Add Twitter/X Posts"):
-        add_twitter_posts()
-    if ask("Scrape Video Thumbnails/Transcripts"):
         process_video_articles()
     if ask("Scan for duplicate articles"):
         dedupe_videos()
         dedupe_photos()
-        dedupe_linkedin_posts()
     if ask("Tag video articles by title"):
         tag_videos_by_title()
 
@@ -1681,8 +1628,6 @@ YT_ID_RE = re.compile(r"(?:youtu\.be/|[?&]v=|/(?:shorts|embed|live|v|e)/)([A-Za-
 
 
 def youtube_id(url):
-    """Video ID from any YouTube URL shape (watch, m., music., youtu.be, shorts, embed, live,
-    extra params, backslash-escaped, %-encoded, or HTML-escaped &amp;)."""
     if not isinstance(url, str):
         return None
     s = html.unescape(urllib.parse.unquote(url.replace("\\", "")))
@@ -1767,17 +1712,6 @@ def load_failed_thumbnails():
         return set()
 
 
-def save_failed_thumbnail(folder_id):
-    try:
-        data = set()
-        if os.path.exists(OUT_FAILED_THUMBS):
-            with open(OUT_FAILED_THUMBS, encoding="utf-8") as f:
-                data = set(json.load(f))
-        data.add(folder_id)
-        write_json(sorted(data), OUT_FAILED_THUMBS)
-    except Exception:
-        pass
-
 def load_rejected():
     rejected = set()
     for path in [OUT_REJECTED, OUT_FAILED_THUMBS]:
@@ -1824,6 +1758,27 @@ def download_thumbnail(vid, dest):
             pass
     save_failed_thumbnail(vid)
     return None
+
+def show_remote_thumbnail(vid, width=36):
+    try:
+        from PIL import Image
+    except ImportError:
+        return
+    for name in ("hqdefault", "mqdefault", "default"):
+        try:
+            req = urllib.request.Request(f"https://i.ytimg.com/vi/{vid}/{name}.jpg", headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                data = resp.read()
+            if len(data) < 1000:
+                continue
+            im = Image.open(io.BytesIO(data)).convert("RGB")
+            im.thumbnail((width, width))
+            px = im.load()
+            for y in range(0, im.height - 1, 2):
+                print("".join("\033[38;2;%d;%d;%dm\033[48;2;%d;%d;%dm▀" % (*px[x, y], *px[x, y + 1]) for x in range(im.width)) + "\033[0m")
+            return
+        except Exception:
+            pass
 
 def find_video_url(meta):
     v = meta.get(THUMB_FIELD)
@@ -2090,7 +2045,6 @@ def sanitize_title(title):
 
 
 def repair_json_text(raw):
-    """Best-effort repair of a malformed JSON document. Returns the parsed object, or None."""
     raw = raw.lstrip("\ufeff")
     try:
         return json.loads(raw, strict=False)
@@ -2103,7 +2057,6 @@ def repair_json_text(raw):
         return i
 
     def closes_string(i):
-        """raw[i] is a quote inside a string; decide whether it ends the string."""
         j = next_sig(i + 1)
         if j >= len(raw):
             return True
@@ -2131,14 +2084,14 @@ def repair_json_text(raw):
                     out.append(raw[i:i + 6])
                     i += 6
                     continue
-                i += 1 
+                i += 1
                 continue
             if c == '"':
                 if closes_string(i):
                     in_str = False
                     out.append(c)
                 else:
-                    out.append("''") 
+                    out.append("''")
                 i += 1
                 continue
             if ord(c) < 0x20:
@@ -2154,7 +2107,7 @@ def repair_json_text(raw):
         elif c == ",":
             k = next_sig(i + 1)
             if k < n and raw[k] in "}]":
-                pass 
+                pass
             else:
                 out.append(c)
         else:
@@ -2167,7 +2120,6 @@ def repair_json_text(raw):
 
 
 def repair_meta_file(folder):
-    """Repair folder/meta.json in place. Returns the parsed meta, or None if it couldn't be fixed."""
     path = folder / "meta.json"
     try:
         raw = path.read_text(encoding="utf-8-sig")
@@ -2199,7 +2151,7 @@ def load_site_data():
                 media_titles.add(title)
         sources = [meta.get(THUMB_FIELD), title]
         if (meta.get("type") or "").strip().lower() == "videos":
-            sources.append(meta) 
+            sources.append(meta)
         for source in sources:
             for text in iter_strings(source):
                 vid = youtube_id(text)
@@ -2299,7 +2251,8 @@ def ask_default_tags(session, completer, tag_lookup):
         if text == "/undo":
             if tags:
                 print(dim(f"  Removed: {tags.pop()}"))
-            continue
+                continue
+            return None
         tag = text[1:].strip() if text.startswith("!") else tag_lookup.get(text.lower())
         if not tag:
             print(red("  No article with that title. Pick a suggestion, or prefix with ! to add it anyway."))
@@ -2331,6 +2284,8 @@ def ask_tags(session, completer, tag_lookup):
         if text == "/undo":
             if tags:
                 print(dim(f"  Removed: {tags.pop()}"))
+            else:
+                return "undo", []
             continue
         if not text:
             clear_bar()
@@ -2352,6 +2307,7 @@ def show_video(index, total, d):
     print(f"{dim(f'[{index}/{total}]')} {bold(d['title'])}")
     print(cyan(f"https://www.youtube.com/watch?v={d['id']}"))
     print(f"{dim('Uploaded')} {d['date']}    {dim('Length')} {d['duration'] or 'unknown'}")
+    show_remote_thumbnail(d["id"])
     print(dim("-" * 80))
     print(d["description"].strip() or dim("(no description)"))
     print(dim("-" * 80))
@@ -2379,6 +2335,7 @@ def save_video(d, tags, site_titles, handle):
         "videoChannelHandle": handle,
     }
     (folder / "meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
+    download_thumbnail(d["id"], folder / "photo.avif")
     return folder.name
 
 
@@ -2417,10 +2374,11 @@ def add_fandom_videos():
                 pending.reverse()
             futures = {v: executor.submit(fetch_details, v) for v in pending}
             total = len(pending)
+            i = 0
 
             while pending:
                 vid = pending.pop(0)
-                i = total - len(pending)
+                i += 1
                 details = futures.pop(vid).result()
                 if "error" in details:
                     print(red(f"\n[{i}/{total}] Could not load {vid}: {details['error']}"))
@@ -2440,9 +2398,46 @@ def add_fandom_videos():
                     auto_accepted += 1
                     continue
 
-                show_video(i, total, details)
-                action, tags = ask_tags(session, completer, tag_lookup)
+                cancelled_auto = False
+                while True:
+                    show_video(i, total, details)
+                    action, tags = ask_tags(session, completer, tag_lookup)
 
+                    if action == "undo":
+                        print(dim("  Nothing to undo."))
+                        continue
+                    if action == "autoaccept":
+                        pattern = tags[0]
+                        print(cyan(f"  Default tags for '{pattern}' (empty line to finish, /undo to cancel):"))
+                        default_tags = ask_default_tags(session, completer, tag_lookup)
+                        if default_tags is None:
+                            print(yellow("  Cancelled /autoaccept."))
+                            continue
+                        accept_rules.append((pattern, default_tags))
+                        matched_vids = [v for v in pending if matches_pattern(listing[v], [pattern])]
+                        kept = [v for v in pending if v not in matched_vids]
+                        change("Saved", save_video(details, list(default_tags), site_titles, handle), dim(details["title"]))
+                        existing.add(vid)
+                        saved += 1
+                        for mv in matched_vids:
+                            md = futures.pop(mv).result()
+                            if "error" in md:
+                                print(red(f"  Could not load {mv}: {md['error']}"))
+                                continue
+                            change("Saved", save_video(md, list(default_tags), site_titles, handle), dim(md["title"]))
+                            existing.add(mv)
+                            saved += 1
+                            auto_accepted += 1
+                        pending[:] = kept
+                        total = len(pending)
+                        i = 0
+                        print(green(f"  Auto-accepted {1 + len(matched_vids)} video(s) matching '{pattern}' for {handle} only with tags: {' | '.join(default_tags) or '(none)'}"))
+                        cancelled_auto = True
+                        break
+                    break
+
+                if cancelled_auto:
+                    continue
                 if action == "quit":
                     return
                 if action == "skip":
@@ -2459,6 +2454,8 @@ def add_fandom_videos():
                             kept.append(v)
                     removed = len(pending) - len(kept) + 1
                     pending[:] = kept
+                    total = len(pending)
+                    i = 0
                     auto_rejected += removed
                     save_rejected(rejected)
                     print(yellow(f"  Auto-rejected {removed} video(s) matching '{tags[0]}' for {handle} only."))
@@ -2468,13 +2465,6 @@ def add_fandom_videos():
                     save_rejected(rejected)
                     print(yellow("  Rejected."))
                     continue
-                if action == "autoaccept":
-                    pattern = tags[0]
-                    print(cyan(f"  Default tags for '{pattern}' (empty line to finish):"))
-                    default_tags = ask_default_tags(session, completer, tag_lookup)
-                    accept_rules.append((pattern, default_tags))
-                    tags = list(default_tags)
-                    print(green(f"  Auto-accepting '{pattern}' for {handle} only with tags: {' | '.join(default_tags) or '(none)'}"))
 
                 change("Saved", save_video(details, tags, site_titles, handle), dim(details["title"]))
                 existing.add(vid)
@@ -2486,1139 +2476,6 @@ def add_fandom_videos():
         listing_pool.shutdown(wait=False, cancel_futures=True)
         print(f"{green('Videos'.ljust(10))} {tally((saved, 'created'), (auto_accepted, 'auto-accepted'), (auto_rejected, 'auto-rejected'))}")
 
-LINKEDIN_EXTRACT_JS = r"""
-() => {
-  const txt = (el) => el ? (el.innerText || '').trim() : '';
-  const abs = (u) => { try { return new URL(u, location.href).href; } catch (e) { return ''; } };
-  const unwrap = (u) => {
-    try {
-      const x = new URL(u, location.href);
-      if (x.pathname.startsWith('/safety/go')) return x.searchParams.get('url') || x.href;
-      return x.href;
-    } catch (e) { return u; }
-  };
-  const root = document.querySelector('.feed-shared-update-v2') || document.querySelector('[data-urn]') || document.querySelector('main') || document.body;
-  const RESHARE = '.update-components-mini-update-v2, .feed-shared-update-v2__reshared-content, .update-components-reshare';
-  const COMMENTS = '.comments-comment-item, .comments-comment-entity, .comments-comments-list, .feed-shared-update-v2__comments-container, .social-details-social-activity, .social-details-social-counts, .feed-shared-social-action-bar';
-  const ACTOR = '.update-components-actor, .update-components-header';
-  const PRIMARY = '.update-components-text, .feed-shared-update-v2__description, .feed-shared-text, .feed-shared-inline-show-more-text, [data-testid="expandable-text-box"]';
-  const GENERIC = '.break-words, span[dir="ltr"], div[dir="ltr"]';
-  const CARDS = '.update-components-article, .update-components-external-link, .update-components-link-preview, .feed-shared-article, .feed-shared-external-video';
-  const MEDIA_BAD = COMMENTS + ', ' + ACTOR + ', ' + CARDS + ', .update-components-text';
-  const badLink = (img) => {
-    const a = img.closest('a[href]');
-    if (!a) return false;
-    let u;
-    try { u = new URL(a.getAttribute('href'), location.href); } catch (e) { return true; }
-    if (!/(^|\.)linkedin\.com$/.test(u.hostname)) return true;
-    return /^\/(company|in|school|showcase)\//.test(u.pathname);
-  };
-  const ACTOR_NAME = '.update-components-actor__title span[aria-hidden="true"], .update-components-actor__name';
-  const ACTOR_LINK = 'a.update-components-actor__meta-link, a.update-components-actor__container-link, a.update-components-actor__image';
-  const VIDEO = 'video, .update-components-linkedin-video, .update-components-video';
-  const DOC = '.update-components-document, .document-s-container';
-  const POLL = '.update-components-poll';
-
-  const side = (el, reshare) => !!el.closest(RESHARE) === reshare;
-  const first = (scope, reshare, sel) => [...scope.querySelectorAll(sel)].find(e => side(e, reshare));
-  const flag = (scope, reshare, sel) => [...scope.querySelectorAll(sel)].some(e => side(e, reshare));
-
-  const pickEl = (scope, reshare) => {
-    for (const sel of [PRIMARY, GENERIC]) {
-      let best = null, len = 0;
-      scope.querySelectorAll(sel).forEach(el => {
-        if (el.closest(COMMENTS) || el.closest(ACTOR) || !side(el, reshare)) return;
-        const l = txt(el).length;
-        if (l > len) { best = el; len = l; }
-      });
-      if (best) return best;
-    }
-    return null;
-  };
-
-  const linksFor = (scope, reshare, textEl) => {
-    const out = new Set();
-    const cards = [...scope.querySelectorAll('.update-components-article, .update-components-external-link')].filter(c => side(c, reshare) && !c.closest(COMMENTS));
-    [textEl, ...cards].filter(Boolean).forEach(c => {
-      [c, ...c.querySelectorAll('a[href]')].filter(a => a.matches('a[href]')).forEach(a => {
-        const h = unwrap(a.getAttribute('href'));
-        if (h.startsWith('http') && !/linkedin\.com\/(feed\/hashtag|search\/results|in\/|company\/|signup|login|uas\/|authwall)/.test(h)) out.add(h);
-      });
-    });
-    return [...out];
-  };
-
-  const imagesFor = (scope, reshare) => {
-    const out = [];
-    scope.querySelectorAll('img').forEach(img => {
-      if (!side(img, reshare) || img.closest(MEDIA_BAD) || badLink(img)) return;
-      const src = img.currentSrc || img.src || img.getAttribute('data-delayed-url') || '';
-      if (!/licdn\.com/.test(src) || /profile-|company-logo|logo|ghost|avatar/i.test(src)) return;
-      if (img.getBoundingClientRect().width < %MINPX%) return;
-      if (!out.includes(src)) out.push(src);
-    });
-    return out;
-  };
-
-  const og = (p) => (document.querySelector(`meta[property="${p}"]`) || {}).content || '';
-  const ldText = () => {
-    for (const s of document.querySelectorAll('script[type="application/ld+json"]')) {
-      try {
-        const j = JSON.parse(s.textContent);
-        const t = j.articleBody || j.text || j.description;
-        if (t) return t;
-      } catch (e) {}
-    }
-    return '';
-  };
-
-  const mainEl = pickEl(root, false);
-  let text = txt(mainEl);
-  if (!text) text = (ldText() || og('og:description') || '').trim();
-  const actorLink = first(root, false, ACTOR_LINK);
-
-  let quoted = null;
-  const rs = root.querySelector(RESHARE);
-  if (rs) {
-    const qEl = pickEl(root, true);
-    const qName = first(rs, true, ACTOR_NAME);
-    const qLink = first(rs, true, ACTOR_LINK);
-    const qa = rs.querySelector('a[href*="/feed/update/"], a[href*="/posts/"]');
-    let qUrl = qa ? abs(qa.getAttribute('href')).split('?')[0] : '';
-    if (!qUrl) {
-      const holder = rs.matches('[data-urn]') ? rs : rs.querySelector('[data-urn]');
-      const urn = holder ? holder.getAttribute('data-urn') : '';
-      if (urn) qUrl = 'https://www.linkedin.com/feed/update/' + urn + '/';
-    }
-    quoted = {
-      author: txt(qName),
-      authorUrl: qLink ? abs(qLink.getAttribute('href')).split('?')[0] : '',
-      url: qUrl,
-      text: txt(qEl),
-      links: linksFor(root, true, qEl),
-      images: imagesFor(root, true),
-      hasVideo: flag(root, true, VIDEO),
-      hasDocument: flag(root, true, DOC),
-      hasPoll: flag(root, true, POLL),
-    };
-    if (!quoted.text && !quoted.images.length && !quoted.links.length && !quoted.hasVideo && !quoted.hasDocument && !quoted.hasPoll) quoted = null;
-  }
-
-  return {
-    text,
-    links: linksFor(root, false, mainEl),
-    images: imagesFor(root, false),
-    hasVideo: flag(root, false, VIDEO),
-    hasDocument: flag(root, false, DOC),
-    hasPoll: flag(root, false, POLL),
-    authorUrl: actorLink ? abs(actorLink.getAttribute('href')).split('?')[0] : '',
-    canonical: (document.querySelector('link[rel="canonical"]') || {}).href || og('og:url'),
-    quoted,
-  };
-}
-""".replace("%MINPX%", str(LINKEDIN_MIN_IMAGE_PX))
-
-
-def linkedin_account_url(acct):
-    if acct.startswith("http"):
-        return acct
-    acct = acct.strip("/")
-    if acct.startswith("in/"):
-        return f"https://www.linkedin.com/{acct}/recent-activity/all/"
-    return f"https://www.linkedin.com/{acct}/posts/"
-
-
-def linkedin_slug(acct):
-    m = re.search(r"linkedin\.com/((?:company|in|school)/[^/?#]+)", acct)
-    return (m.group(1) if m else acct.strip("/")).lower()
-
-
-def linkedin_date_from_id(num):
-    try:
-        ms = int(num) >> 22
-        return datetime.datetime.fromtimestamp(ms / 1000, datetime.timezone.utc)
-    except Exception:
-        return None
-
-
-def linkedin_pause():
-    import random
-    time.sleep(random.uniform(*LINKEDIN_DELAY))
-
-
-def linkedin_needs_login(page):
-    url = page.url.lower()
-    return any(s in url for s in ("/login", "authwall", "/checkpoint", "/uas/"))
-
-def linkedin_wait_for_user(page):
-    print(yellow("A browser window is open. Finish signing in and complete any CAPTCHA there."))
-    clear_bar()
-    input(yellow("Press Enter here once you are ready... "))
-
-
-def linkedin_ensure_login(page):
-    if linkedin_needs_login(page):
-        print(yellow("LinkedIn wants a login. Log in in the browser window (your session is saved for next time)."))
-        clear_bar()
-        input(yellow("Press Enter here once you can see the page... "))
-
-
-def known_linkedin_ids():
-    known = set()
-    for folder in Path(CONTENT_DIR).iterdir():
-        if not folder.is_dir():
-            continue
-        meta = read_meta(folder)
-        for urn in [meta.get("linkedinUrn") or ""] + list(meta.get("linkedinReblogUrns") or []) + list(meta.get("linkedinUrns") or []):
-            m = LINKEDIN_URN_RE.search(urn or "")
-            if m:
-                known.add(m.group(2))
-    return known
-
-
-def linkedin_load_more(page):
-    for sel in ('button:has-text("Show more results")', 'button:has-text("Show more")',
-                'button.scaffold-finite-scroll__load-button', 'button[aria-label*="more results" i]'):
-        try:
-            for b in page.locator(sel).all():
-                try:
-                    if b.is_visible():
-                        b.click(timeout=1500)
-                        return True
-                except Exception:
-                    pass
-        except Exception:
-            pass
-    return False
-
-
-def linkedin_collect_urns(page):
-    found = {}
-    idle = 0
-    last_height = 0
-    while True:
-        before = len(found)
-        try:
-            html = page.content()
-        except Exception:
-            html = ""
-        for kind, num in LINKEDIN_URN_RE.findall(html):
-            if num not in found or kind == "activity":
-                found[num] = kind
-        try:
-            height = page.evaluate("document.documentElement.scrollHeight")
-        except Exception:
-            height = 0
-        if len(found) == before and height == last_height:
-            idle += 1
-        else:
-            idle = 0
-        last_height = height
-        if idle >= LINKEDIN_IDLE_LIMIT:
-            break
-        print(dim(f"\r  scrolling: {len(found)} posts found"), end="", flush=True)
-        linkedin_load_more(page)
-        page.mouse.wheel(0, 4000)
-        page.keyboard.press("End")
-        page.wait_for_timeout(LINKEDIN_SCROLL_WAIT_MS)
-    print()
-    return found
-
-
-def linkedin_expand(page):
-    for sel in ('button.feed-shared-inline-show-more-text__see-more-less-toggle',
-                'button[aria-label*="see more" i]', 'button:has-text("…see more")',
-                'button:has-text("see more")'):
-        try:
-            for b in page.locator(sel).all():
-                try:
-                    b.click(timeout=1000)
-                except Exception:
-                    pass
-        except Exception:
-            pass
-    page.wait_for_timeout(500)
-
-
-def linkedin_public_url(url):
-    try:
-        u = urllib.parse.urlparse(url or "")
-    except ValueError:
-        return ""
-    host = (u.hostname or "").lower()
-    if (host == "linkedin.com" or host.endswith(".linkedin.com")) and u.path.startswith("/posts/"):
-        return f"https://www.linkedin.com{u.path}"
-    return ""
-
-
-def linkedin_scrape_post(page, num, kind):
-    url = f"https://www.linkedin.com/feed/update/urn:li:{kind}:{num}/"
-    page.goto(url, wait_until="domcontentloaded", timeout=45000)
-    linkedin_ensure_login(page)
-    try:
-        page.wait_for_selector(".feed-shared-update-v2, .update-components-text, [data-urn]", timeout=15000)
-    except Exception:
-        pass
-    page.wait_for_timeout(1200)
-    linkedin_expand(page)
-    data = page.evaluate(LINKEDIN_EXTRACT_JS)
-    if not data.get("text") and not data.get("images") and not data.get("quoted"):
-        print(red(f"  Nothing extracted for {num}"))
-    dt = linkedin_date_from_id(num)
-    data.update({
-        "id": num, "kind": kind, "url": url,
-        "publicUrl": linkedin_public_url(data.get("canonical")),
-        "urn": f"urn:li:{kind}:{num}",
-        "date": dt.strftime("%Y-%m-%d") if dt else "0000-00-00",
-        "time": dt.strftime("%Y-%m-%d %H:%M:%S UTC") if dt else "",
-    })
-    return data
-
-
-def scrape_linkedin_accounts(rejected, save):
-    try:
-        from playwright.sync_api import sync_playwright
-    except ImportError:
-        print(red("Playwright missing: pip install playwright && playwright install chromium"), file=sys.stderr)
-        return
-    known = known_linkedin_ids()
-    skip = known | {r[len(LINKEDIN_REJECT_PREFIX):] for r in rejected if r.startswith(LINKEDIN_REJECT_PREFIX)}
-    with sync_playwright() as p:
-        ctx = p.chromium.launch_persistent_context(
-            LINKEDIN_PROFILE_DIR, headless=LINKEDIN_HEADLESS,
-            viewport={"width": 1280, "height": 1000},
-        )
-        page = ctx.pages[0] if ctx.pages else ctx.new_page()
-        try:
-            page.goto("https://www.linkedin.com/feed/", wait_until="domcontentloaded", timeout=45000)
-            linkedin_wait_for_user(page)
-            for acct, tag in LINKEDIN_ACCOUNTS:
-                print(cyan(f"Listing LinkedIn {acct}..."))
-                page.goto(linkedin_account_url(acct), wait_until="domcontentloaded", timeout=45000)
-                linkedin_ensure_login(page)
-                page.wait_for_timeout(2500)
-                urns = linkedin_collect_urns(page)
-                pending = [(n, k) for n, k in urns.items() if n not in skip]
-                print(f"{bold(acct)}  {tally((len(urns), 'seen'), (len(urns) - len(pending), 'already handled'), (len(pending), 'to fetch'))}")
-                slug = linkedin_slug(acct)
-                for n, k in sorted(pending, key=lambda x: -int(x[0])):
-                    linkedin_pause()
-                    try:
-                        post = linkedin_scrape_post(page, n, k)
-                    except Exception as e:
-                        print(red(f"  Could not load {n}: {e}"))
-                        continue
-                    if post["authorUrl"] and slug.split("/")[-1] not in post["authorUrl"].lower():
-                        print(dim(f"  {n}: author {post['authorUrl']} != {slug}, skipping"))
-                        continue
-                    try:
-                        save(tag, post)
-                    except Exception as e:
-                        print(red(f"  Could not save {n}: {e}"))
-        finally:
-            ctx.close()
-
-
-def download_linkedin_image(url, dest):
-    try:
-        from PIL import Image
-    except ImportError:
-        print(red("  Pillow is not installed (pip install pillow)"), file=sys.stderr)
-        return False
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            data = resp.read()
-        Image.open(io.BytesIO(data)).convert("RGB").save(dest, "AVIF", quality=60)
-        return True
-    except Exception as e:
-        print(red(f"  image failed ({e}): {url[:90]}"), file=sys.stderr)
-        return False
-
-
-def new_content_folder():
-    while True:
-        folder = Path(CONTENT_DIR) / "".join(secrets.choice(ID_ALPHABET) for _ in range(16))
-        if not folder.exists():
-            folder.mkdir(parents=True)
-            return folder
-
-
-def save_linkedin_images(urls, label, post, tag, site_titles):
-    titles = []
-    for i, src in enumerate(urls, 1):
-        title = f"LinkedIn Post {post['id']} {label} {i}"
-        while title.lower() in {t.lower() for t in site_titles}:
-            title += " (2)"
-        folder = new_content_folder()
-        if not download_linkedin_image(src, folder / "photo.avif"):
-            shutil.rmtree(folder)
-            continue
-        site_titles.add(title)
-        photo_meta = {
-            "title": title,
-            "type": LINKEDIN_PHOTO_TYPE,
-            "tags": [tag],
-            "startDate": post["date"],
-            "citations": [post["publicUrl"]] if post["publicUrl"] else [],
-            "contributors": [CONTRIBUTOR],
-        }
-        (folder / "meta.json").write_text(json.dumps(photo_meta, indent=2, ensure_ascii=False), encoding="utf-8")
-        titles.append(title)
-    return titles
-
-
-def linkedin_markdown(post):
-    parts = []
-    text = (post.get("text") or "").strip()
-    if text:
-        parts.append(text)
-    quoted = post.get("quoted")
-    if quoted:
-        lines = []
-        if quoted["author"]:
-            lines.append(f"**{quoted['author']}**")
-        lines.extend((quoted["text"] or "").strip().splitlines())
-        if any(l.strip() for l in lines):
-            parts.append("\n".join(f"> {l}" if l.strip() else ">" for l in lines))
-    return "\n\n".join(parts)
-
-
-def save_linkedin_post(post, tag, site_titles):
-    quoted = post.get("quoted")
-    image_titles = save_linkedin_images(post["images"], "Image", post, tag, site_titles)
-    quoted_titles = save_linkedin_images(quoted["images"], "Quoted Image", post, tag, site_titles) if quoted else []
-
-    folder = new_content_folder()
-    meta = {
-        "title": folder.name,
-        "type": LINKEDIN_POST_TYPE,
-        "tags": [tag],
-        "startDate": post["date"],
-        "postTime": post["time"],
-        "postReshareText": quoted["text"] if quoted else "",
-        "postImages": image_titles,
-        "postHasVideo": post["hasVideo"],
-        "postVideoUrl": post["publicUrl"] if post["hasVideo"] else "",
-        "postHasDocument": post["hasDocument"],
-        "postHasPoll": post["hasPoll"],
-        "postLinks": post["links"],
-        "linkedinUrn": post["urn"],
-        "citations": [post["publicUrl"]] if post["publicUrl"] else [],
-        "contributors": [CONTRIBUTOR],
-        "deleted": False,
-    }
-    if quoted:
-        meta.update({
-            "postReshareAuthor": quoted["author"],
-            "postReshareAuthorUrl": quoted["authorUrl"],
-            "postReshareUrl": linkedin_public_url(quoted["url"]),
-            "postReshareImages": quoted_titles,
-            "postReshareLinks": quoted["links"],
-            "postReshareHasVideo": quoted["hasVideo"],
-            "postReshareHasDocument": quoted["hasDocument"],
-            "postReshareHasPoll": quoted["hasPoll"],
-        })
-    (folder / "meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
-    body = linkedin_markdown(post)
-    if body:
-        (folder / "content.md").write_text(body, encoding="utf-8")
-    return folder.name, len(image_titles) + len(quoted_titles)
-
-
-def linkedin_text_key(text):
-    return re.sub(r"\s+", " ", (text or "").replace("\\", "")).strip().lower()
-
-
-def linkedin_post_index():
-    """Normalized post text -> folders of existing LinkedIn Post articles with that text."""
-    index = {}
-    for folder in Path(CONTENT_DIR).iterdir():
-        if not folder.is_dir() or (read_meta(folder).get("type") or "").strip().lower() != LINKEDIN_POST_TYPE.lower():
-            continue
-        key = linkedin_text_key(read_file(folder / "content.md")[0])
-        if key:
-            index.setdefault(key, []).append(folder)
-    return index
-
-
-def linkedin_fold_into(keep, tags=(), citations=(), urns=(), contributors=()):
-    """Add tags/citations/URNs from a duplicate post onto the article we keep."""
-    path = keep / "meta.json"
-    raw = path.read_text(encoding="utf-8-sig")
-    km = json.loads(raw)
-    for field, values in (("tags", tags), ("citations", citations), ("contributors", contributors)):
-        have = km.setdefault(field, [])
-        have.extend(v for v in values if v and v not in have)
-    extra = km.setdefault("linkedinReblogUrns", [])
-    extra.extend(u for u in km.pop("linkedinUrns", []) if u not in extra)
-    extra.extend(u for u in urns if u and u != km.get("linkedinUrn") and u not in extra)
-    if extra:
-        km["postReblogCount"] = len(extra)
-    else:
-        del km["linkedinReblogUrns"]
-    path.write_text(json.dumps(km, ensure_ascii=False, indent=2 if "\n" in raw.strip() else None), encoding="utf-8")
-
-
-def dedupe_linkedin_posts():
-    groups = [g for g in linkedin_post_index().values() if len(g) > 1]
-    print(f"{green('LinkedIn'.ljust(10))} {tally((len(groups), 'posts with identical text'),)}")
-    if not groups:
-        return
-    photo_pages = {}
-    for folder in Path(CONTENT_DIR).iterdir():
-        if folder.is_dir():
-            m = read_meta(folder)
-            if (m.get("type") or "").strip().lower() == "photos" and (m.get("title") or "").startswith("LinkedIn Post "):
-                photo_pages[m["title"]] = folder
-    for group in groups:
-        metas = {f: read_meta(f) for f in group}
-        keep = min(group, key=lambda f: (metas[f].get("postTime") or "9999", f.name))
-        print(cyan("Duplicate LinkedIn post (same text, different URNs = reblogs):"))
-        for f in group:
-            m = metas[f]
-            print(f"  {cyan(f.name)}  {green('original') if f == keep else yellow('reblog  ')}  {m.get('postTime')}  {' | '.join(m.get('tags') or [])}  {dim('images')} {len(m.get('postImages') or [])}")
-        if not ask(f"Keep original {keep.name} and fold the other {len(group) - 1} in as reblog(s)?"):
-            continue
-        for o in group:
-            if o == keep:
-                continue
-            om = metas[o]
-            linkedin_fold_into(keep, om.get("tags") or [], om.get("citations") or [],
-                               [om.get("linkedinUrn")] + list(om.get("linkedinReblogUrns") or []) + list(om.get("linkedinUrns") or []),
-                               om.get("contributors") or [])
-            for title in list(om.get("postImages") or []) + list(om.get("postReshareImages") or []):
-                if title in photo_pages and photo_pages[title].exists():
-                    change("Removed", photo_pages[title].name, dim("reblog photo page"), yellow)
-                    shutil.rmtree(photo_pages[title])
-            shutil.rmtree(o)
-            change("Merged", keep.name, f"{dim('<-')} {o.name}")
-
-
-def add_linkedin_posts():
-    if not Path(CONTENT_DIR).is_dir():
-        print(red(f"Content dir '{CONTENT_DIR}' not found"), file=sys.stderr)
-        return
-    if not LINKEDIN_ACCOUNTS:
-        print(yellow("LINKEDIN_ACCOUNTS is empty"))
-        return
-    rejected = load_rejected()
-    site_titles = load_site_data()[0]
-    totals = {"posts": 0, "photos": 0, "merged": 0}
-    index = linkedin_post_index()
-
-    def save(tag, post):
-        key = linkedin_text_key(linkedin_markdown(post))
-        if key and index.get(key):
-            dup = index[key][0]
-            linkedin_fold_into(dup, [tag], [post["publicUrl"]], [post["urn"]])
-            totals["merged"] += 1
-            change("Reblog", dup.name, dim(f"post {post['id']}, tag '{tag}' added"), yellow)
-            return
-        name, n_img = save_linkedin_post(post, tag, site_titles)
-        if key:
-            index.setdefault(key, []).append(Path(CONTENT_DIR) / name)
-        totals["posts"] += 1
-        totals["photos"] += n_img
-        change("Saved", name, dim(f"post {post['id']}, +{n_img} photo pages"))
-
-    try:
-        scrape_linkedin_accounts(rejected, save)
-    except (KeyboardInterrupt, EOFError):
-        print(yellow("\nStopped."))
-    print(f"{green('LinkedIn'.ljust(10))} {tally((totals['posts'], 'posts'), (totals['photos'], 'photo pages'), (totals['merged'], 'reblogs'))}")
-
-
-TWITTER_SPLIT_AT = 200
-TWITTER_COLLECT_JS = r"""
-(handle) => {
-  const out = {};
-  const want = handle.toLowerCase();
-  document.querySelectorAll('article[data-testid="tweet"]').forEach(a => {
-    a.querySelectorAll('a[href*="/status/"]').forEach(l => {
-      const m = (l.getAttribute('href') || '').match(/^\/([A-Za-z0-9_]{1,15})\/status\/(\d+)$/);
-      if (m && m[1].toLowerCase() === want && l.querySelector('time')) out[m[2]] = 1;
-    });
-  });
-  return Object.keys(out);
-}
-"""
-TWITTER_ARTICLES_JS = r"""
-(handle) => {
-  const want = handle.toLowerCase();
-  const out = [];
-  const txt = (el) => el ? (el.innerText || '').trim() : '';
-  const ext = (scope, inner) => [...scope.querySelectorAll('a[href^="http"]')]
-    .map(x => x.href).filter(h => !/^https?:\/\/(x|twitter)\.com\//.test(h));
-  document.querySelectorAll('article[data-testid="tweet"]').forEach(a => {
-    let id = '';
-    for (const l of a.querySelectorAll('a[href*="/status/"]')) {
-      const m = (l.getAttribute('href') || '').match(/^\/([A-Za-z0-9_]{1,15})\/status\/(\d+)$/);
-      if (m && m[1].toLowerCase() === want && l.querySelector('time')) { id = m[2]; break; }
-    }
-    if (!id) return;
-    const quoteBox = [...a.querySelectorAll('div[role="link"]')].find(d => d.querySelector('[data-testid="tweetText"], [data-testid="User-Name"]'));
-    const inQuote = (el) => !!quoteBox && quoteBox.contains(el);
-    const mainText = [...a.querySelectorAll('[data-testid="tweetText"]')].find(e => !inQuote(e));
-    const photos = [...a.querySelectorAll('[data-testid="tweetPhoto"] img')];
-    const mainLinks = mainText ? [...mainText.querySelectorAll('a[href^="http"]')].map(x => x.href).filter(h => !/^https?:\/\/(x|twitter)\.com\//.test(h)) : [];
-    const item = {
-      id,
-      text: txt(mainText),
-      images: photos.filter(i => !inQuote(i)).map(i => i.src),
-      hasVideo: [...a.querySelectorAll('video, [data-testid="videoPlayer"]')].some(v => !inQuote(v)),
-      links: mainLinks,
-      quoted: null,
-    };
-    if (quoteBox) {
-      const qt = quoteBox.querySelector('[data-testid="tweetText"]');
-      const qn = quoteBox.querySelector('[data-testid="User-Name"]');
-      const nameText = txt(qn).split('\n').filter(Boolean);
-      const qlinks = qt ? [...qt.querySelectorAll('a[href^="http"]')].map(x => x.href).filter(h => !/^https?:\/\/(x|twitter)\.com\//.test(h)) : [];
-      item.quoted = {
-        author: nameText.slice(0, 2).join(' '),
-        authorUrl: '',
-        url: '',
-        text: txt(qt),
-        links: qlinks,
-        images: photos.filter(i => inQuote(i)).map(i => i.src),
-        hasVideo: [...quoteBox.querySelectorAll('video, [data-testid="videoPlayer"]')].length > 0,
-      };
-      const handleMatch = nameText.find(x => x.startsWith('@'));
-      if (handleMatch) item.quoted.authorUrl = 'https://x.com/' + handleMatch.slice(1);
-    }
-    out.push(item);
-  });
-  return out;
-}
-"""
-TWITTER_PAGE_JS = r"""
-(id) => {
-  const arts = [...document.querySelectorAll('article[data-testid="tweet"]')];
-  const a = arts.find(x => x.querySelector(`a[href*="/status/${id}"] time`)) || arts[0];
-  if (!a) return null;
-  const t = a.querySelector('[data-testid="tweetText"]');
-  return {
-    text: t ? t.innerText.trim() : '',
-    images: [...a.querySelectorAll('[data-testid="tweetPhoto"] img')].map(i => i.src),
-    hasVideo: !!a.querySelector('video, [data-testid="videoPlayer"]'),
-    links: [...a.querySelectorAll('[data-testid="tweetText"] a[href^="http"]')].map(x => x.href)
-      .filter(h => !/^https?:\/\/(x|twitter)\.com\//.test(h)),
-  };
-}
-"""
-_twitter_lock = threading.Lock()
-_twitter_next = [0.0]
-
-
-def twitter_date_from_id(num):
-    try:
-        return datetime.datetime.fromtimestamp(((int(num) >> 22) + TWITTER_EPOCH_MS) / 1000, datetime.timezone.utc)
-    except Exception:
-        return None
-
-
-def twitter_pause():
-    import random
-    time.sleep(random.uniform(*TWITTER_DELAY))
-
-
-def twitter_needs_login(page):
-    url = page.url.lower()
-    return any(s in url for s in ("/i/flow/login", "/login", "/i/flow/signup", "/account/access"))
-
-
-def twitter_ensure_login(page):
-    """Returns True if the user had to log in (the caller should reload its page)."""
-    if twitter_needs_login(page):
-        print(yellow("X wants a login. Log in in the Chrome window (your session is saved for next time)."))
-        clear_bar()
-        input(yellow("Press Enter here once you are logged in... "))
-        return True
-    return False
-
-
-def twitter_find_chrome():
-    candidates = [TWITTER_CHROME_PATH] if TWITTER_CHROME_PATH else []
-    candidates += [
-        r"C:\Program Files\Google\Chrome\Application\chrome.exe",
-        r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
-        os.path.join(os.environ.get("LOCALAPPDATA", ""), r"Google\Chrome\Application\chrome.exe"),
-        "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
-    ]
-    candidates += [shutil.which(n) for n in ("google-chrome", "google-chrome-stable", "chrome", "chromium")]
-    return next((c for c in candidates if c and os.path.exists(c)), None)
-
-
-def twitter_cdp_up():
-    try:
-        urllib.request.urlopen(f"http://127.0.0.1:{TWITTER_CDP_PORT}/json/version", timeout=2).read()
-        return True
-    except Exception:
-        return False
-
-
-def twitter_launch_chrome():
-    """Starts a normal Chrome with a debugging port. Returns the Popen, or None if one is already running."""
-    if twitter_cdp_up():
-        return None
-    exe = twitter_find_chrome()
-    if not exe:
-        raise RuntimeError("Chrome not found. Set TWITTER_CHROME_PATH.")
-    proc = subprocess.Popen([
-        exe, f"--remote-debugging-port={TWITTER_CDP_PORT}", f"--user-data-dir={TWITTER_CHROME_PROFILE}",
-        "--no-first-run", "--no-default-browser-check", "--disable-gpu", "--log-level=3", "about:blank",
-    ], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    for _ in range(40):
-        if twitter_cdp_up():
-            return proc
-        time.sleep(0.5)
-    raise RuntimeError("Chrome started but its debugging port never came up")
-
-
-def known_twitter_ids():
-    known = set()
-    for folder in Path(CONTENT_DIR).iterdir():
-        if folder.is_dir():
-            tid = read_meta(folder).get("twitterId")
-            if tid:
-                known.add(str(tid))
-    return known
-
-
-def twitter_scan_window(page, handle, since, until):
-    query = f"from:{handle} since:{since} until:{until}" + ("" if TWITTER_INCLUDE_REPLIES else " -filter:replies")
-    url = "https://x.com/search?q=" + urllib.parse.quote(query) + "&src=typed_query&f=live"
-    for attempt in range(6):
-        page.goto(url, wait_until="domcontentloaded", timeout=45000)
-        if twitter_ensure_login(page):
-            continue
-        try:
-            page.wait_for_selector('article[data-testid="tweet"], [data-testid="empty_state_header_text"]', timeout=10000)
-        except Exception:
-            pass
-        try:
-            body = page.inner_text("body")[:3000].lower()
-        except Exception:
-            body = ""
-        if "rate limit" in body:
-            wait = 90 * (attempt + 1)
-            print(yellow(f"\n  rate limited, waiting {wait}s..."))
-            time.sleep(wait)
-            continue
-        if "something went wrong" in body:
-            try:
-                page.locator('[role="button"]:has-text("Retry")').first.click(timeout=2000)
-            except Exception:
-                pass
-            time.sleep(5)
-            continue
-        break
-    found, idle = set(), 0
-    while idle < TWITTER_IDLE_LIMIT:
-        try:
-            ids = page.evaluate(TWITTER_COLLECT_JS, handle)
-        except Exception:
-            ids = []
-        before = len(found)
-        found.update(ids)
-        idle = idle + 1 if len(found) == before else 0
-        page.mouse.wheel(0, 5000)
-        page.keyboard.press("End")
-        page.wait_for_timeout(TWITTER_SCROLL_WAIT_MS)
-    return found
-
-
-def twitter_scan_range(page, handle, a, b, ids):
-    found = twitter_scan_window(page, handle, a, b)
-    ids.update(found)
-    if len(found) >= TWITTER_SPLIT_AT and (b - a).days > 1:
-        mid = a + (b - a) // 2
-        twitter_scan_range(page, handle, a, mid, ids)
-        twitter_scan_range(page, handle, mid, b, ids)
-
-
-def twitter_enumerate(page, handle, start_iso, on_window=None):
-    ids = set()
-    end = datetime.date.today() + datetime.timedelta(days=1)
-    day = datetime.date.fromisoformat(start_iso)
-    windows = []
-    while day < end:
-        nxt = min(day + datetime.timedelta(days=TWITTER_WINDOW_DAYS), end)
-        windows.append((day, nxt))
-        day = nxt
-    print(cyan(f"@{handle}: scanning {len(windows)} windows"))
-    for n, (a, b) in enumerate(windows, 1):
-        twitter_pause()
-        window_ids = set()
-        twitter_scan_range(page, handle, a, b, window_ids)
-        ids.update(window_ids)
-        print(f"{dim(f'[{n}/{len(windows)}]')} {a} -> {b}  {tally((len(window_ids), 'posts'),)}")
-        if on_window:
-            on_window(a, b, window_ids)
-    return ids
-
-
-def twitter_text_key(post):
-    quoted = post.get("quoted") or {}
-    raw = f"{post.get('text') or ''}|{quoted.get('text') or ''}|{len(post.get('images') or [])}|{post['date']}"
-    return re.sub(r"\s+", " ", raw).strip().lower()
-
-
-def twitter_scroll_profile(page, handle, tag, skip, save):
-    import random
-    suffix = "/with_replies" if TWITTER_INCLUDE_REPLIES else ""
-    url = f"https://x.com/{handle}{suffix}"
-    page.goto(url, wait_until="domcontentloaded", timeout=45000)
-    if twitter_ensure_login(page):
-        page.goto(url, wait_until="domcontentloaded", timeout=45000)
-    try:
-        page.wait_for_selector('article[data-testid="tweet"]', timeout=15000)
-    except Exception:
-        pass
-    seen, text_keys, idle, step, saved = set(), set(), 0, 0, 0
-    while idle < TWITTER_PROFILE_IDLE_LIMIT:
-        try:
-            for b in page.locator('[data-testid="tweet-text-show-more-link"]').all():
-                try:
-                    b.click(timeout=800)
-                except Exception:
-                    pass
-            items = page.evaluate(TWITTER_ARTICLES_JS, handle)
-        except Exception:
-            items = []
-        new = 0
-        for item in items:
-            n = item["id"]
-            if n in seen:
-                continue
-            seen.add(n)
-            new += 1
-            if n in skip:
-                continue
-            item["images"] = [re.sub(r"name=\w+", "name=large", i) for i in item["images"]]
-            if item.get("quoted"):
-                item["quoted"]["images"] = [re.sub(r"name=\w+", "name=large", i) for i in item["quoted"]["images"]]
-            core = {k: item[k] for k in ("text", "links", "images", "hasVideo")}
-            post = twitter_finish(n, handle, core, item.get("quoted"), "")
-            key = twitter_text_key(post)
-            if key.strip("|0 ") and key in text_keys:
-                skip.add(n)
-                continue
-            text_keys.add(key)
-            try:
-                save(tag, post)
-                skip.add(n)
-                saved += 1
-            except Exception as e:
-                print(red(f"  Could not save {n}: {e}"))
-        idle = 0 if new else idle + 1
-        try:
-            body = page.inner_text("body")[:3000].lower()
-        except Exception:
-            body = ""
-        if "rate limit" in body:
-            print(yellow("\n  rate limited, waiting 5 minutes..."))
-            time.sleep(300)
-            idle = 0
-        elif "something went wrong" in body:
-            try:
-                page.locator('[role="button"]:has-text("Retry")').first.click(timeout=2000)
-            except Exception:
-                pass
-            time.sleep(10)
-        page.mouse.wheel(0, random.randint(*TWITTER_PROFILE_SCROLL_PX))
-        step += 1
-        if step % TWITTER_PROFILE_LONG_BREAK_EVERY == 0:
-            rest = random.uniform(*TWITTER_PROFILE_LONG_BREAK)
-            print(dim(f"  {len(seen)} posts seen, {saved} saved, resting {rest:.0f}s..."))
-            time.sleep(rest)
-        else:
-            time.sleep(random.uniform(*TWITTER_PROFILE_WAIT))
-    return seen
-
-
-def twitter_detail_throttle():
-    with _twitter_lock:
-        now = time.monotonic()
-        slot = max(now, _twitter_next[0])
-        _twitter_next[0] = slot + TWITTER_DETAIL_INTERVAL
-    if slot > now:
-        time.sleep(slot - now)
-
-
-def twitter_token(num):
-    import math
-    x = (int(num) / 1e15) * math.pi
-    whole, frac, digits = int(x), x - int(x), "0123456789abcdefghijklmnopqrstuvwxyz"
-    s = ""
-    n = whole
-    while n:
-        s = digits[n % 36] + s
-        n //= 36
-    for _ in range(11):
-        frac *= 36
-        d = int(frac)
-        s += digits[d]
-        frac -= d
-    return re.sub(r"0+", "", s)
-
-
-def fetch_twitter_syndication(num):
-    """Returns the tweet dict, {"gone": True} if deleted/protected, or None on transient failure."""
-    empty = False
-    for token in (twitter_token(num), "a"):
-        for attempt in range(5):
-            twitter_detail_throttle()
-            url = f"https://cdn.syndication.twimg.com/tweet-result?id={num}&lang=en&token={token}"
-            try:
-                req = urllib.request.Request(url, headers=PUBLIC_HEADERS)
-                with urllib.request.urlopen(req, timeout=20) as r:
-                    raw = r.read()
-            except urllib.error.HTTPError as e:
-                if e.code == 404:
-                    return {"gone": True}
-                if e.code == 429:
-                    time.sleep(30 * (attempt + 1))
-                    continue
-                break
-            except Exception:
-                time.sleep(3)
-                continue
-            try:
-                data = json.loads(raw)
-            except Exception:
-                break
-            if isinstance(data, dict) and data.get("__typename") == "TweetTombstone":
-                return {"gone": True}
-            if not data:
-                empty = True
-                break
-            return data
-    return {"gone": True} if empty else None
-
-
-def twitter_core(d):
-    text = d.get("text") or ""
-    ents = d.get("entities") or {}
-    for u in ents.get("media") or []:
-        if u.get("url"):
-            text = text.replace(u["url"], "")
-    links = []
-    for u in ents.get("urls") or []:
-        exp = u.get("expanded_url") or ""
-        if u.get("url"):
-            text = text.replace(u["url"], exp or u["url"])
-        if exp and not re.match(r"https?://(x|twitter)\.com/", exp) and exp not in links:
-            links.append(exp)
-    details = d.get("mediaDetails") or []
-    images = [m["media_url_https"] for m in details if m.get("type") == "photo" and m.get("media_url_https")]
-    if not images:
-        images = [p["url"] for p in d.get("photos") or [] if p.get("url")]
-    has_video = bool(d.get("video")) or any(m.get("type") in ("video", "animated_gif") for m in details)
-    return {"text": html.unescape(text).strip(), "links": links, "images": images, "hasVideo": has_video}
-
-
-def twitter_parse_syndication(d, num):
-    user = d.get("user") or {}
-    core = twitter_core(d)
-    quoted = None
-    q = d.get("quoted_tweet")
-    if q:
-        qu = q.get("user") or {}
-        qc = twitter_core(q)
-        qid, qname = q.get("id_str") or "", qu.get("screen_name") or ""
-        quoted = {
-            "author": f"{qu.get('name') or qname} (@{qname})" if qname else "",
-            "authorUrl": f"https://x.com/{qname}" if qname else "",
-            "url": f"https://x.com/{qname}/status/{qid}" if qname and qid else "",
-            **qc,
-        }
-    return twitter_finish(num, user.get("screen_name") or "", core, quoted, d.get("in_reply_to_screen_name") or "")
-
-
-def twitter_finish(num, author, core, quoted, reply_to):
-    dt = twitter_date_from_id(num)
-    return {
-        "id": str(num), "author": author, "replyTo": reply_to, **core, "quoted": quoted,
-        "url": f"https://x.com/{author}/status/{num}" if author else f"https://x.com/i/status/{num}",
-        "date": dt.strftime("%Y-%m-%d") if dt else "0000-00-00",
-        "time": dt.strftime("%Y-%m-%d %H:%M:%S UTC") if dt else "",
-    }
-
-
-def twitter_scrape_page(page, handle, num):
-    try:
-        page.goto(f"https://x.com/{handle}/status/{num}", wait_until="domcontentloaded", timeout=45000)
-        if twitter_ensure_login(page):
-            page.goto(f"https://x.com/{handle}/status/{num}", wait_until="domcontentloaded", timeout=45000)
-        page.wait_for_selector('article[data-testid="tweet"]', timeout=15000)
-        page.wait_for_timeout(1000)
-        data = page.evaluate(TWITTER_PAGE_JS, str(num))
-    except Exception as e:
-        print(red(f"  browser fallback failed for {num}: {e}"))
-        return None
-    if not data:
-        return None
-    data["images"] = [re.sub(r"name=\w+", "name=large", i) for i in data["images"]]
-    return twitter_finish(num, handle, data, None, "")
-
-
-def scrape_twitter_accounts(rejected, save):
-    try:
-        from playwright.sync_api import sync_playwright
-    except ImportError:
-        print(red("Playwright missing: pip install playwright && playwright install chromium"), file=sys.stderr)
-        return
-    skip = known_twitter_ids() | {r[len(TWITTER_REJECT_PREFIX):] for r in rejected if r.startswith(TWITTER_REJECT_PREFIX)}
-    try:
-        chrome = twitter_launch_chrome()
-    except RuntimeError as e:
-        print(red(str(e)), file=sys.stderr)
-        return
-    with sync_playwright() as p:
-        browser = p.chromium.connect_over_cdp(f"http://127.0.0.1:{TWITTER_CDP_PORT}")
-        ctx = browser.contexts[0] if browser.contexts else browser.new_context()
-        page = ctx.pages[0] if ctx.pages else ctx.new_page()
-        try:
-            page.goto("https://x.com/home", wait_until="domcontentloaded", timeout=45000)
-            page.wait_for_timeout(2500)
-            if twitter_needs_login(page) or "x.com/i/flow" in page.url.lower():
-                print(yellow("Not logged in. Log in to X in the Chrome window that just opened (your session is saved for next time)."))
-                clear_bar()
-                input(yellow("Press Enter here once you are logged in... "))
-            for handle, tag, start in TWITTER_ACCOUNTS:
-                print(cyan(f"Listing X @{handle}..."))
-                stats = {"seen": 0, "saved": 0}
-
-                def process_ids(ids, label="", handle=handle, tag=tag):
-                    pending = sorted(set(ids) - skip, key=int, reverse=True)
-                    stats["seen"] += len(ids)
-                    print(f"  {label}{tally((len(ids) - len(pending), 'already handled'), (len(pending), 'to fetch'))}")
-                    for i in range(0, len(pending), 200):
-                        batch = pending[i:i + 200]
-                        with ThreadPoolExecutor(max_workers=TWITTER_DETAIL_WORKERS) as ex:
-                            results = list(ex.map(fetch_twitter_syndication, batch))
-                        for n, raw in zip(batch, results):
-                            if raw and raw.get("gone"):
-                                continue
-                            post = twitter_parse_syndication(raw, n) if raw else None
-                            if post is None:
-                                twitter_pause()
-                                post = twitter_scrape_page(page, handle, n)
-                            if post is None:
-                                print(red(f"  Could not load {n}"))
-                                continue
-                            if post["author"] and post["author"].lower() != handle.lower():
-                                print(dim(f"  {n}: author @{post['author']} != @{handle}, skipping"))
-                                skip.add(n)
-                                continue
-                            try:
-                                save(tag, post)
-                                skip.add(n)
-                                stats["saved"] += 1
-                            except Exception as e:
-                                print(red(f"  Could not save {n}: {e}"))
-
-                if TWITTER_USE_SEARCH:
-                    twitter_enumerate(page, handle, start, lambda a, b, ids: process_ids(ids, f"{a} -> {b}: "))
-                else:
-                    stats["seen"] = len(twitter_scroll_profile(page, handle, tag, skip, save))
-                print(green(f"@{handle}: {stats['seen']} posts seen"))
-        finally:
-            try:
-                browser.close()
-            except Exception:
-                pass
-            if chrome:
-                chrome.terminate()
-
-
-def save_twitter_images(urls, label, post, tag, site_titles):
-    titles = []
-    for i, src in enumerate(urls, 1):
-        title = f"Twitter Post {post['id']} {label} {i}"
-        while title.lower() in {t.lower() for t in site_titles}:
-            title += " (2)"
-        folder = new_content_folder()
-        if not download_linkedin_image(src, folder / "photo.avif"):
-            shutil.rmtree(folder)
-            continue
-        site_titles.add(title)
-        photo_meta = {
-            "title": title,
-            "type": TWITTER_PHOTO_TYPE,
-            "tags": [tag],
-            "startDate": post["date"],
-            "citations": [post["url"]],
-            "contributors": [CONTRIBUTOR],
-        }
-        (folder / "meta.json").write_text(json.dumps(photo_meta, indent=2, ensure_ascii=False), encoding="utf-8")
-        titles.append(title)
-    return titles
-
-
-def save_twitter_post(post, tag, site_titles):
-    quoted = post.get("quoted")
-    image_titles = save_twitter_images(post["images"], "Image", post, tag, site_titles)
-    quoted_titles = save_twitter_images(quoted["images"], "Quoted Image", post, tag, site_titles) if quoted else []
-
-    folder = new_content_folder()
-    meta = {
-        "title": folder.name,
-        "type": TWITTER_POST_TYPE,
-        "tags": [tag],
-        "startDate": post["date"],
-        "postTime": post["time"],
-        "postReshareText": quoted["text"] if quoted else "",
-        "postImages": image_titles,
-        "postHasVideo": post["hasVideo"],
-        "postVideoUrl": post["url"] if post["hasVideo"] else "",
-        "postLinks": post["links"],
-        "postReplyTo": post["replyTo"],
-        "twitterId": post["id"],
-        "citations": [post["url"]],
-        "contributors": [CONTRIBUTOR],
-        "deleted": False,
-    }
-    if quoted:
-        meta.update({
-            "postReshareAuthor": quoted["author"],
-            "postReshareAuthorUrl": quoted["authorUrl"],
-            "postReshareUrl": quoted["url"],
-            "postReshareImages": quoted_titles,
-            "postReshareLinks": quoted["links"],
-            "postReshareHasVideo": quoted["hasVideo"],
-        })
-    (folder / "meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
-    body = linkedin_markdown(post)
-    if body:
-        (folder / "content.md").write_text(body, encoding="utf-8")
-    return folder.name, len(image_titles) + len(quoted_titles)
-
-
-def add_twitter_posts():
-    if not Path(CONTENT_DIR).is_dir():
-        print(red(f"Content dir '{CONTENT_DIR}' not found"), file=sys.stderr)
-        return
-    if not TWITTER_ACCOUNTS:
-        print(yellow("TWITTER_ACCOUNTS is empty"))
-        return
-    rejected = load_rejected()
-    site_titles = load_site_data()[0]
-    totals = {"posts": 0, "photos": 0}
-
-    def save(tag, post):
-        name, n_img = save_twitter_post(post, tag, site_titles)
-        totals["posts"] += 1
-        totals["photos"] += n_img
-        change("Saved", name, dim(f"post {post['id']}, +{n_img} photo pages"))
-
-    try:
-        scrape_twitter_accounts(rejected, save)
-    except (KeyboardInterrupt, EOFError):
-        print(yellow("\nStopped."))
-    print(f"{green('Twitter/X'.ljust(10))} {tally((totals['posts'], 'posts'), (totals['photos'], 'photo pages'))}")
 
 def apply_implied_tags(articles):
     changed = []
@@ -3658,5 +2515,3 @@ def run_solid_build():
 
 if __name__ == '__main__':
     main()
-
-

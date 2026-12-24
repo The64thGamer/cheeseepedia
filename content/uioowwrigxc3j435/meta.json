@@ -1,12 +1,16 @@
 {
-  "title": "DJ Munchs Haunted House Party 2026",
-  "type": "Animatronics",
-  "pageThumbnailFile": "0p8zbq7rpo5qfhlp",
+  "title": "DJ Munchs Haunted House Party 2026 Show",
+  "type": "Showtapes",
+  "pageThumbnailFile": "ij8eg5zw1alofhh9",
   "pageThumbnailVideo": "",
   "downloadLinks": [],
   "citations": [],
-  "tags": [],
-  "startDate": "2026-09-27",
+  "tags": [
+    "Chuck E. Cheese's",
+    "Showtapes",
+    "2026"
+  ],
+  "startDate": "2026-09-28",
   "endDate": "2026-11-01",
   "recommend": false,
   "latitudeLongitude": [
@@ -21,8 +25,11 @@
   "fixtures": [],
   "walkarounds": [],
   "attractions": [],
-  "showtapeFormats": [],
+  "showtapeFormats": [
+    "Media Navori"
+  ],
   "contributors": [
-    "dame0824"
+    "dame0824",
+    "CyberSnout"
   ]
 }

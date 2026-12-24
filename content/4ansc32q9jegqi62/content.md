@@ -25,15 +25,15 @@ Additional unique animatronics would be produced for entertainment around or nea
 
 A large animatronic with a similar base to the main cast would be made for the Cabaret of the restaurant. This would have its costume swapped at certain locations to become other characters.
 
-* [Dolli Dimples (Cabaret)]
-* [Artie Antlers (Cabaret)]
-* [B.B. Bubbles (Cabaret)]
+* [Dolli Dimples (Cabaret Theme)]
+* [Artie Antlers (Cabaret Theme)]
+* [B.B. Bubbles (Cabaret Theme)]
 
 Additional unique characters would be built for the Lounge and Ice Cream Emporium sections of stores.
 
 * [The King / King Kat (Lounge)]
 * [Beagles / Beach Bowsers (Lounge)]
-* [Helen Henny (Lounge)]
-* [Four Little Shavers (Ice Cream Emporium)]
+* [Helen Henny (Lounge Theme)]
+* [Four Little Shavers (Ice Cream Emporium Theme)]
 
 The [Wink (Animatronic)] would later be added to the Cyberamics lineup retroactively from the production of the 3-Stage.

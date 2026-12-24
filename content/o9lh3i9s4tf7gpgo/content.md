@@ -1,0 +1,9 @@
+The **YouTooz Talking Classic Chuck E. Cheese Plush (1ft)** is a modified re-release of the [YouTooz Classic Chuck E. Cheese Plush], now 1ft and featuring a voice box.
+
+## History
+
+The plush was first shown off on YouTooz's TikTok on December 22, 2026, in a video showing the front of the plush with text reading 'Tap Chuck E.!', with Chuck E. Cheese stating his 'Host with da most' line. [1] The plush was released on December 25, 2026, at 3 PM EST, for a May 2027 shipment date. The height for the plush is labeled as 12'', the Colorway is 'EXTRA CHEESE '; there are eight lines featured in the plush[2]. The files for the audio files are titled '80s_Chuck_E_-_Can_t_say_CEC_without_smiling', '80s_Chuck_E_-_Host_with_the_Most', '80s_Chuck_E_-_Lucky', '80s_Chuck_E_-_Chuck_E._s_Place', '80s_Chuck_E_-_Buck_Toothed_Buddy', '80s_Chuck_E_-_Friends'.[3]. All promotional images and artwork of the plush are reused from the [YouTooz Classic Chuck E. Cheese Plush]. The only differences between these plushies are an additional 3'' in height and the voice box[2].
+
+## Description
+
+'Chuck E. Cheese has returned to Youtooz, and he’s got some things to say with our brand-new plush! Sitting at 9 inches tall with a small open smile curling across his pink mouth behind two long teeth and under half lidded eyes, a red and yellow top hat rests between his round ears as short arms and legs stick forward from his grey body. Wearing a yellow and red vest with a black bowtie around his neck, with a thin pink tail curling out from his back, squeeze Chuck’s tummy to hear him squeak out some absolutely iconic cheesy lines! This plush is packed to the seams with 100% PP cotton and is made of the softest minky material with accents of felt, absolutely perfect for cuddling or grabbing a slice with!'[2] 

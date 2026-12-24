@@ -1,4 +1,4 @@
-***Artie Antlers*** was a set of Cabaret Piano Cyberamic Animatronics designed after the [Pizza Time Theatre] character [Artie Antlers] that were used as retrofits/replacements to [Dolli Dimples (Cabaret)] Animatronics. The Animatronic was originally created for the character of [Elkton John].
+***Artie Antlers*** was a set of Cabaret Piano Cyberamic Animatronics designed after the [Pizza Time Theatre] character [Artie Antlers] that were used as retrofits/replacements to [Dolli Dimples (Cabaret Theme)] Animatronics. The Animatronic was originally created for the character of [Elkton John].
 
 ## History
 

@@ -1,4 +1,4 @@
-The ***Artie Antlers Showtape*** is a showtape released for the [Artie Antlers (Cabaret)] Cabaret show in 1980.
+The ***Artie Antlers Showtape*** is a showtape released for the [Artie Antlers (Cabaret Theme)] Cabaret show in 1980.
 
 ## Show List
 
