@@ -17,8 +17,8 @@ const TIERS = [
   { min: 75,   max: 99,    start: '#e01b24', end: '#e01b24', rank: 'Article Wizard' },
   { min: 100,  max: 149,   start: '#ff8383', end: '#ff006d', rank: 'Historian' },
   { min: 150,  max: 299,   start: '#aaa8bc', end: '#241f31', rank: 'Guest Star' },
-  { min: 300,  max: 499,   start: '#c97e3c', end: '#3c6f50', rank: 'Super Chuck' },
-  { min: 500,  max: 749,   start: '#ff7800', end: '#703820', rank: 'Phase IV' },
+  { min: 300,  max: 399,   start: '#c97e3c', end: '#3c6f50', rank: 'Super Chuck' },
+  { min: 400,  max: 749,   start: '#ff7800', end: '#703820', rank: 'Phase IV' },
   { min: 750,  max: 999,   start: '#e3e9e8', end: '#5b5f60', rank: 'CEC Master' },
   { min: 1000, max: 99999, start: '#d9d15a', end: '#ce6923', rank: 'The Giant Rat That Makes All of the Rules' },
 ];
@@ -270,7 +270,7 @@ function renderTaggedList(type, ids, data) {
       );
   }
 }
-const FAVICON_BASE = '/viewers/cep-js/compiled-json/favicons';
+const FAVICON_BASE = '/viewers/cep-solid/compiled-json/favicons';
 const plural = (n, unit) => `${n} ${unit}${n === 1 ? '' : 's'} ago`;
 const submissionStatus = (s) => (s.accepted === true ? 'Accepted' : s.accepted === false ? 'Rejected' : 'Pending');
 const stripProto = (s) => s.replace(/^https?:\/\/(www\.)?/, '');

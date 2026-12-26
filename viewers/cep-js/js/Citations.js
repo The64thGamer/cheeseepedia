@@ -1,4 +1,4 @@
-const FAV = '/viewers/cep-js/compiled-json/favicons';
+const FAV = '/viewers/cep-solid/compiled-json/favicons';
 
 const safeName  = d => d.replace(/^https?:\/\/(www\.)?/,'').replace(/[^\w\-.]/g,'_')+'.png';
 const stripProto = s => s.replace(/^https?:\/\/(www\.)?/,'');

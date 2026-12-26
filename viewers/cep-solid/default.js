@@ -3885,13 +3885,13 @@ var Xa = /*#__PURE__*/ P("<span>"), Za = /*#__PURE__*/ P("<img class=UserAvatar>
 	},
 	{
 		min: 300,
-		max: 499,
+		max: 399,
 		start: "#c97e3c",
 		end: "#3c6f50",
 		rank: "Super Chuck"
 	},
 	{
-		min: 500,
+		min: 400,
 		max: 749,
 		start: "#ff7800",
 		end: "#703820",
@@ -4302,7 +4302,7 @@ function vl(e, t, n) {
 		});
 	}
 }
-var yl = "/viewers/cep-js/compiled-json/favicons", bl = (e, t) => `${e} ${t}${e === 1 ? "" : "s"} ago`, xl = (e) => e.accepted === !0 ? "Accepted" : e.accepted === !1 ? "Rejected" : "Pending", Sl = (e) => e.replace(/^https?:\/\/(www\.)?/, ""), Cl = (e) => Sl(e).replace(/[^\w\-.]/g, "_") + ".png", wl = (e) => /^https?:\/\//i.test(e), Tl = (e) => {
+var yl = "/viewers/cep-solid/compiled-json/favicons", bl = (e, t) => `${e} ${t}${e === 1 ? "" : "s"} ago`, xl = (e) => e.accepted === !0 ? "Accepted" : e.accepted === !1 ? "Rejected" : "Pending", Sl = (e) => e.replace(/^https?:\/\/(www\.)?/, ""), Cl = (e) => Sl(e).replace(/[^\w\-.]/g, "_") + ".png", wl = (e) => /^https?:\/\//i.test(e), Tl = (e) => {
 	try {
 		return new URL(e).hostname.replace(/^www\./, "");
 	} catch {

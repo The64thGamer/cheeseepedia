@@ -1,6 +1,6 @@
 import { renderArticleCard } from '/viewers/cep-js/js/CardRenderer.js';
 
-const EXCLUDE_TYPES = new Set(['photos','videos','reviews','user','meta','transcriptions']);
+const EXCLUDE_TYPES = new Set(['photos','videos','reviews','user','meta','transcriptions',"linkedin post", "twitter post", "steam comment"]);
 
 export async function loadRandomCards(app) {
   const container = app.querySelector('#RandomCards');

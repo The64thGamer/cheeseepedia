@@ -297,6 +297,14 @@ COUNTRY_RE = re.compile(
     r"(?<![A-Za-z])(" + "|".join(re.escape(k) for k in sorted(COUNTRY_NAMES, key=len, reverse=True)) + r")(?![A-Za-z])",
     re.I,
 )
+
+YT_CITATION_HOSTS = {
+    "youtu.be",
+    "youtube.com",
+    "www.youtube.com",
+    "m.youtube.com",
+    "music.youtube.com",
+}
 OUT_RECENT_FAN_VIDEOS = os.path.join(os.path.dirname(__file__), "..", "compiled-json/recentfanvideos.json")
 OUT_RECENT_OFFICIAL_VIDEOS = os.path.join(os.path.dirname(__file__), "..", "compiled-json/recentofficialvideos.json")
 RECENT_VIDEOS_COUNT = 15
@@ -334,7 +342,7 @@ PUBLIC_MIN_INTERVAL = 0.35
 _throttle_lock = threading.Lock()
 _next_slot = {False: 0.0, True: 0.0}
 BADGE_TIERS = [
-    (1000, 123), (750, 122), (500, 121), (300, 120), (150, 119), (100, 118), (75, 117),
+    (1000, 123), (750, 122), (400, 121), (300, 120), (150, 119), (100, 118), (75, 117),
     (50, 116), (25, 115), (10, 114), (5, 113), (2, 112), (1, 111),
 ]
 THUMB_FIELD = "pageThumbnailVideo"
@@ -356,6 +364,13 @@ TAG_CLOSED = "Closed/Shut Down/Production Stopped"
 USE_COLOR = sys.stdout.isatty() and "NO_COLOR" not in os.environ
 if USE_COLOR and os.name == "nt":
     os.system("")
+YT_SHORT_PATH_RE = re.compile(r"^/(shorts|embed|live)/([^/]+)")
+OUT_CITATION_LINKS = os.path.join(COMPILED_DIR, "citation_links.json")
+OUT_DOWNLOAD_LINKS = os.path.join(COMPILED_DIR, "download_links.json")
+OUT_FAVICON_FAILED = os.path.join(COMPILED_DIR, "citation_favicons_failed.json")
+FAVICON_DIR = os.path.join(COMPILED_DIR, "favicons")
+FAVICON_HEADERS = {"User-Agent": "Mozilla/5.0"}
+
 
 
 def color(text, code):
@@ -486,6 +501,7 @@ def main():
     apply_implied_tags(articles)
 
     step("Building indexes", 60)
+    sync_youtube_citation_pages(articles)
     title_to_id = build_title_to_id_map(articles)
     id_to_title = build_id_to_title_map(title_to_id)
     type_to_ids = build_type_to_ids(articles)
@@ -495,6 +511,7 @@ def main():
     write_json(sort_keys, OUT_SORT_KEYS)
     tags, id_tags = build_tags(articles)
     tagged_by = build_tagged_by(tags, articles)
+    build_citation_favicons(articles)
     write_json(tagged_by, OUT_TAGGED_BY)
     write_json(tags, OUT_TAGS)
     write_json(id_tags, OUT_ID_TO_TAGS)
@@ -2512,6 +2529,186 @@ def run_solid_build():
     if result.returncode != 0:
         print(red(f"npm run build:solid failed with exit code {result.returncode}"), file=sys.stderr)
         sys.exit(result.returncode)
+
+
+
+def extract_citation_video_id(url):
+    if not isinstance(url, str):
+        return None
+    try:
+        parsed = urllib.parse.urlparse(url.strip())
+    except Exception:
+        return None
+    host = (parsed.hostname or "").lower()
+    if host not in YT_CITATION_HOSTS:
+        return None
+    if host == "youtu.be":
+        vid = parsed.path.strip("/").split("/")[0]
+        return vid or None
+    if parsed.path == "/watch":
+        vid = urllib.parse.parse_qs(parsed.query).get("v", [None])[0]
+        return vid or None
+    m = YT_SHORT_PATH_RE.match(parsed.path)
+    return m.group(2) if m else None
+
+
+def sync_youtube_citation_pages(articles, content_dir=CONTENT_DIR):
+    root = Path(content_dir)
+    existing_names = {a["id"] for a in articles} | {
+        p.name for p in root.iterdir() if p.is_dir()
+    }
+    existing_video_articles = {}
+    video_citing_titles = {}
+
+    for a in articles:
+        meta = a["meta"]
+        if a["kind"] == "videos":
+            vid = extract_citation_video_id(meta.get(THUMB_FIELD))
+            if vid:
+                if vid in existing_video_articles and existing_video_articles[vid]["id"] != a["id"]:
+                    print(yellow(f"  ! duplicate video {vid}: {existing_video_articles[vid]['id']} & {a['id']}"))
+                else:
+                    existing_video_articles[vid] = a
+
+        page_title = (meta.get("title") or a["id"]).strip()
+        for cite in meta.get("citations") or []:
+            if not isinstance(cite, str) or not cite.strip():
+                continue
+            vid = extract_citation_video_id(cite)
+            if vid:
+                video_citing_titles.setdefault(vid, set()).add(page_title)
+
+    for vid, existing_art in existing_video_articles.items():
+        titles = video_citing_titles.get(vid)
+        if titles:
+            titles.discard(existing_art["meta"].get("title"))
+
+    created = updated = unchanged = 0
+    for vid, citing_titles in video_citing_titles.items():
+        if not citing_titles:
+            continue
+        canonical = f"https://youtu.be/{vid}"
+        if vid in existing_video_articles:
+            art = existing_video_articles[vid]
+            meta = art["meta"]
+            current = list(meta.get("tags") or [])
+            seen = {str(t).strip().lower() for t in current}
+            added = []
+            for t in sorted(citing_titles):
+                if t.lower() not in seen:
+                    current.append(t)
+                    seen.add(t.lower())
+                    added.append(t)
+            if added:
+                meta["tags"] = current
+                if art.get("indent") is None:
+                    art["indent"] = 2
+                write_meta(art)
+                change("YT Tag", art["id"], dim(", ".join(added)))
+                updated += 1
+            else:
+                unchanged += 1
+        else:
+            while True:
+                folder_id = "".join(secrets.choice(ID_ALPHABET) for _ in range(16))
+                if folder_id not in existing_names:
+                    existing_names.add(folder_id)
+                    break
+            folder = root / folder_id
+            folder.mkdir(parents=True, exist_ok=False)
+            meta = {
+                "title": canonical,
+                "type": "Videos",
+                "tags": sorted(citing_titles),
+                THUMB_FIELD: canonical,
+            }
+            meta_path = folder / "meta.json"
+            meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+            articles.append({
+                "id": folder_id,
+                "folder": folder,
+                "meta": meta,
+                "kind": "videos",
+                "indent": 2,
+                "mtime": file_time(meta_path),
+                "body_tags": [],
+            })
+            change("YT Page", folder_id, dim(canonical))
+            created += 1
+
+    print(f"{green('YT Pages'.ljust(10))} " + tally((created, "created"), (updated, "updated"), (unchanged, "unchanged")))
+
+
+
+def favicon_filename(domain):
+    cleaned = re.sub(r"^https?://(www\.)?", "", domain)
+    return re.sub(r"[^\w\-.]", "_", cleaned) + ".png"
+
+
+def build_citation_favicons(articles, workers=16, skip_network=False):
+    os.makedirs(FAVICON_DIR, exist_ok=True)
+    failed = set(load_json_file(OUT_FAVICON_FAILED) if os.path.exists(OUT_FAVICON_FAILED) else [])
+
+    all_links, all_domains, all_downloads, seen_downloads = set(), set(), [], set()
+    for a in articles:
+        meta = a["meta"]
+        for c in meta.get("citations") or []:
+            if isinstance(c, str) and re.match(r"^https?://", c.strip(), re.I):
+                url = c.strip()
+                all_links.add(url)
+                parsed = urllib.parse.urlparse(url)
+                if parsed.scheme and parsed.netloc:
+                    all_domains.add(f"{parsed.scheme}://{parsed.netloc}")
+        page_title = (meta.get("title") or "").strip() or a["id"]
+        for dl in meta.get("downloadLinks") or []:
+            if not isinstance(dl, dict):
+                continue
+            url = (dl.get("url") or "").strip()
+            label = (dl.get("label") or "").strip()
+            if not url or not re.match(r"^https?://", url, re.I) or url in seen_downloads:
+                continue
+            seen_downloads.add(url)
+            all_downloads.append({
+                "url": url,
+                "label": label or url,
+                "page": a["id"],
+                "pageTitle": page_title,
+            })
+
+    new_failed = set()
+    fetched = 0
+    if not skip_network:
+        todo = sorted(
+            d for d in all_domains
+            if not os.path.exists(os.path.join(FAVICON_DIR, favicon_filename(d))) and d not in failed
+        )
+
+        def fetch_one(domain):
+            fpath = os.path.join(FAVICON_DIR, favicon_filename(domain))
+            for path in ("/favicon.ico", "/favicon.png"):
+                try:
+                    req = urllib.request.Request(domain.rstrip("/") + path, headers=FAVICON_HEADERS)
+                    with urllib.request.urlopen(req, timeout=5) as r:
+                        data = r.read()
+                    if len(data) > 100:
+                        write_bytes(data, fpath)
+                        return domain, True
+                except Exception:
+                    continue
+            return domain, False
+
+        if todo:
+            with ThreadPoolExecutor(max_workers=min(workers, 16)) as ex:
+                for domain, ok in ex.map(fetch_one, todo):
+                    if ok:
+                        fetched += 1
+                    else:
+                        new_failed.add(domain)
+
+    write_json(sorted(failed | new_failed), OUT_FAVICON_FAILED)
+    write_json(sorted(all_links), OUT_CITATION_LINKS)
+    write_json(all_downloads, OUT_DOWNLOAD_LINKS)
+    print(f"{green('Favicons'.ljust(10))} " + tally((len(all_links), "links"), (fetched, "fetched"), (len(new_failed), "new failed")))
 
 
 if __name__ == '__main__':
