@@ -1,0 +1,1 @@
+***Uncle Klunk My Nose in a Book – Happy New Year, Mr. Kates*** is an [Uncle Klunk] showtape released on December 25th, 2026 by animatronicswarehouse, advertising Bob Pondillo's book *"Happy New Year, Mr. Kates".*

@@ -1,7 +1,7 @@
 {
   "title": "Captain Andy's Rivertowne",
   "type": "Companies/Brands",
-  "pageThumbnailFile": "ctqx0ltotlaor5mc",
+  "pageThumbnailFile": "ejvcsxstpui8lp2u",
   "pageThumbnailVideo": "",
   "downloadLinks": [],
   "citations": [
@@ -24,13 +24,34 @@
     "Captain Andy's Rivertowne"
   ],
   "startDate": "1981-00-00",
-  "endDate": "",
+  "endDate": "1984-00-00",
   "recommend": false,
   "latitudeLongitude": [
     "",
     ""
   ],
-  "credits": [],
+  "credits": [
+    {
+      "role": "Parent Company",
+      "n": "Animated Playhouses Corporations"
+    },
+    {
+      "role": "Co-Founder",
+      "n": "Ralph Kennard"
+    },
+    {
+      "role": "Co-Founder",
+      "n": "Edward Whelan"
+    },
+    {
+      "role": "Co-Founder",
+      "n": " Andrew Whelan"
+    },
+    {
+      "role": "Designers",
+      "n": "Sequoia Creative"
+    }
+  ],
   "stages": [],
   "remodels": [],
   "franchisees": [],

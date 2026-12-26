@@ -60,6 +60,7 @@ FAN_CHANNELS = [
     "@Cheezyfacts",
     "@PizzaTimeTheatre1977",
     "@gizmo.archive",
+    "@fastpassfacts",
     "@ShowSelectorAudio",
     "@CECNewYork",
     "@RetroPizzaFan",
