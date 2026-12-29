@@ -4,8 +4,8 @@
   "tags": [
     "Jungle Jim's"
   ],
-  "startDate": "",
-  "endDate": "0000-00-00",
+  "startDate": "1988-00-00",
+  "endDate": "",
   "contributors": [
     "CyberSnout",
     "sudo-trans-pony"
@@ -36,5 +36,9 @@
     "https://www.newspapers.com/clip/79897864/jj/",
     "https://www.flickr.com/photos/tskirvin/3129419949/in/album-72157611473614497/"
   ],
-  "pageThumbnailFile": "EifT1FBagyLX3ChYEU6m.avif"
+  "pageThumbnailFile": "EifT1FBagyLX3ChYEU6m.avif",
+  "latitudeLongitude": [
+    "",
+    ""
+  ]
 }

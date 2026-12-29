@@ -1,1 +1,1 @@
-Penfield Balcony stage with Broadway Helen
+The [Balcony Stage] at [Penfield, NY (1614 Penfield Rd)] with the [Broadway (Balcony Stage Theme)].

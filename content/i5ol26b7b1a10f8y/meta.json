@@ -10,7 +10,11 @@
     },
     {
       "n": "CEC 2.0 Remodel Program",
-      "s": "0000-00-00"
+      "s": "2021-10-00"
+    },
+    {
+      "n": "CEC 2000's Remodel Program",
+      "s": "2005-10-00"
     }
   ],
   "stages": [
@@ -18,7 +22,7 @@
       "n": "2-Stage",
       "s": "1992-08-00",
       "e": "2021-10-00",
-      "desc": "One of 5 installed in Massachusetts. Replaced by Chuck E. Live Stage (Dance Floor). Last 2-Stage in the state."
+      "desc": "One of 5 installed in Massachusetts. Replaced by Chuck E. Live Stage (Dance Floor). Last 2-Stage in the state. Was in Decent Condition."
     },
     {
       "n": "Chuck E. Live Stage (Dance Floor)",
@@ -33,7 +37,9 @@
     "-71.74894408"
   ],
   "citations": [],
-  "contributors": [],
+  "contributors": [
+    "dylanbal"
+  ],
   "downloadLinks": [],
   "pageThumbnailFile": "bgVpICVmW0qXLxpbR_bJ.avif",
   "type": "Locations",

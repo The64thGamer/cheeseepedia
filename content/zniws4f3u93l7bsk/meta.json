@@ -18,55 +18,55 @@
   "attractions": [
     {
       "n": "Asteroids",
-      "desc": "",
+      "desc": "Atari, Inc. (1979)",
       "s": "1980-11-00",
       "e": "0000-00-00"
     },
     {
       "n": "Fire Truck - Atari",
-      "desc": "",
+      "desc": "Atari, Inc. (1978)",
       "s": "1980-11-00",
       "e": "0000-00-00"
     },
     {
       "n": "Targ",
-      "desc": "",
+      "desc": "Exidy, Inc. (1980)",
       "s": "1980-11-00",
       "e": "0000-00-00"
     },
     {
       "n": "Crazy Climber",
-      "desc": "",
+      "desc": "Taito (1980)",
       "s": "1980-00-00",
       "e": "0000-00-00"
     },
     {
       "n": "Pac-Man",
-      "desc": "",
+      "desc": "Midway (1980)",
       "s": "1980-11-00",
       "e": "0000-00-00"
     },
     {
       "n": "Sprint 2",
-      "desc": "",
+      "desc": "Kee Games (1976)",
       "s": "1980-11-00",
       "e": "0000-00-00"
     },
     {
       "n": "Drag Race",
-      "desc": "",
+      "desc": "Kee Games (1977)",
       "s": "1980-11-00",
       "e": "0000-00-00"
     },
     {
       "n": "Night Driver",
-      "desc": "Sit-down Arcade Style",
+      "desc": "Atari, Inc. (1976) (Sit-down Cockpit Cabinet)",
       "s": "1980-11-00",
       "e": "0000-00-00"
     },
     {
       "n": "Tempest",
-      "desc": "",
+      "desc": "Atari, Inc. (1981)",
       "s": "1981-00-00",
       "e": "0000-00-00"
     },
@@ -78,7 +78,7 @@
     },
     {
       "n": "Pizza Time Theatre Musical Ferris Wheel",
-      "desc": "",
+      "desc": "Kiddie-Rides",
       "s": "1980-11-00",
       "e": "0000-00-00"
     },
@@ -90,13 +90,13 @@
     },
     {
       "n": "Chuck E. Cheese Carousel",
-      "desc": "",
+      "desc": "Kiddie-Rides",
       "s": "1980-11-00",
       "e": "0000-00-00"
     },
     {
       "n": "Chuck Wagon",
-      "desc": "",
+      "desc": "Kiddie-Rides",
       "s": "0000-00-00",
       "e": "0000-00-00"
     }

@@ -31,36 +31,36 @@
   "attractions": [
     {
       "n": "Asteroids",
-      "desc": "",
+      "desc": "Atari, Inc. (1979)",
       "s": "1981-06-03",
       "e": "0000-00-00"
     },
     {
       "n": "Dozer",
-      "desc": "",
+      "desc": "American (1970)",
       "s": "1981-06-03",
       "e": "0000-00-00"
     },
     {
       "n": "Head-On",
-      "desc": "",
+      "desc": "Sega/Gremlin (1979)",
       "s": "1981-06-03",
       "e": "0000-00-00"
     },
     {
       "n": "Fire Truck - Atari",
-      "desc": "",
+      "desc": "Atari, Inc. (1978)",
       "s": "1981-06-03",
       "e": "0000-00-00"
     },
     {
-      "n": "Night Rider ",
-      "desc": "",
+      "n": "Night Driver",
+      "desc": "Atari, Inc. (1976) (Sit-Down Cockpit Cabinet)",
       "s": "1981-06-03",
       "e": "0000-00-00"
     },
     {
-      "n": "Skee-Ball",
+      "n": "Skee-Roll",
       "desc": "",
       "s": "1981-06-03",
       "e": "0000-00-00"
@@ -85,7 +85,7 @@
     },
     {
       "n": "Cheese Crawl",
-      "desc": "Kiddie-Rides",
+      "desc": "",
       "s": "1981-06-03",
       "e": "0000-00-00"
     },

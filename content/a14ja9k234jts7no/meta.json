@@ -40,6 +40,12 @@
       "desc": "",
       "s": "0000-00-00",
       "e": "0000-00-00"
+    },
+    {
+      "n": "Chuck E. Cheese Carousel",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "0000-00-00"
     }
   ],
   "sqft": "",
@@ -47,7 +53,9 @@
     "33.97181327",
     "-117.3505469"
   ],
-  "citations": [],
+  "citations": [
+    "https://cdnc.ucr.edu/?a=d&d=UCR19820309.2.36&srpos=13&e=-------en--20--1--txt-txIN-%22Pizza+Time+Theatre%22-------"
+  ],
   "contributors": [
     "HeyItzGabriel",
     "Getretrofit"

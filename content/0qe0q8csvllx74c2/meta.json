@@ -4,8 +4,15 @@
   "tags": [
     "York, PA (351 Loucks Rd)"
   ],
-  "startDate": "0000-00-00",
+  "startDate": "1983-08-27",
   "citations": [
     "https://archive.org/search?query=creator%3A%22PTT1977%22"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Getretrofit"
   ]
 }

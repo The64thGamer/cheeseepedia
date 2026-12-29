@@ -31,7 +31,7 @@
   "attractions": [
     {
       "n": "Pac-Man",
-      "desc": "",
+      "desc": "Midway (1980)",
       "s": "0000-00-00",
       "e": "0000-00-00"
     },
@@ -55,25 +55,25 @@
     },
     {
       "n": "Track & Field",
-      "desc": "",
+      "desc": "Centuri (1983)",
       "s": "1983-00-00",
       "e": "0000-00-00"
     },
     {
       "n": "Tapper",
-      "desc": "",
+      "desc": "Bally Midway (1983)",
       "s": "1983-00-00",
       "e": "0000-00-00"
     },
     {
       "n": "Chuck E. Cheese Carousel",
-      "desc": "",
+      "desc": "Kiddie-Rides",
       "s": "0000-00-00",
       "e": "0000-00-00"
     },
     {
       "n": "Donkey Kong",
-      "desc": "",
+      "desc": "Nintendo (1981)",
       "s": "1981-00-00",
       "e": "0000-00-00"
     }

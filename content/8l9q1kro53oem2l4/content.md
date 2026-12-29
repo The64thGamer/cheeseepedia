@@ -1,0 +1,1 @@
+San Bernardino's Photo Found In An Opening Article For Riverside (Chicago Ave)

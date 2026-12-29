@@ -1,1 +1,1 @@
-Penfield's ball pit in the early 80's
+The ball pit at [Cheektowaga, NY (Thruway Mall)].

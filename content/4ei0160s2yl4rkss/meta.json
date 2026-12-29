@@ -2,12 +2,17 @@
   "title": "4ei0160s2yl4rkss.avif",
   "type": "Photos",
   "tags": [
-    "Waterbury, CT (983 Wolcott St)",
-    "Southington, CT (774 Queen St)",
-    "Orange, CT (260 Bull Hill Lane)"
+    "Southington, CT (774 Queen St)"
   ],
-  "startDate": "0000-00-00",
+  "startDate": "1983-07-07",
   "citations": [
     "https://archive.org/search?query=creator%3A%22PTT1977%22"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Getretrofit"
   ]
 }

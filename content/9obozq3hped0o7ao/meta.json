@@ -3,10 +3,18 @@
   "type": "Photos",
   "tags": [
     "ShowBiz Pizza Place",
-    "Cincinnati, OH (8801 Colerain Ave)"
+    "Cincinnati, OH (8801 Colerain Ave)",
+    "Ticket Muncher"
   ],
   "startDate": "2010-00-00",
   "citations": [
     "https://archive.org/details/CEC_Colerain_Photos/CECcolerain116.JPG/"
+  ],
+  "latitudeLongitude": [
+    "",
+    ""
+  ],
+  "contributors": [
+    "Front-Row-Joe"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "title": "Dothan, AL (3400 Ross Clark Circle)",
   "storeNumber": "",
-  "startDate": "1983-12-00",
+  "startDate": "1983-12-18",
   "endDate": "1998-04-00",
   "remodels": [
     {
@@ -16,7 +16,7 @@
   "stages": [
     {
       "n": "Classic Stage",
-      "s": "1983-12-00",
+      "s": "1983-12-18",
       "e": "0000-00-00",
       "desc": "8th or 9th ShowBiz Pizza Place in Alabama."
     },
@@ -35,7 +35,9 @@
     "-85.43017083"
   ],
   "citations": [],
-  "contributors": [],
+  "contributors": [
+    "Getretrofit"
+  ],
   "downloadLinks": [],
   "pageThumbnailFile": "YQAiKNEDE36ULJnU5uMf.avif",
   "type": "Locations",
