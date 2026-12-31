@@ -13,7 +13,7 @@
     {
       "n": "Balcony Stage",
       "s": "1981-06-01",
-      "e": "1985-00-00"
+      "e": "1984-05-00"
     }
   ],
   "franchisees": [
@@ -23,7 +23,50 @@
       "e": "1984-05-00"
     }
   ],
-  "attractions": [],
+  "attractions": [
+    {
+      "n": "Pac-Man - Midway",
+      "desc": "",
+      "s": "1981-06-01",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Fire Truck - Atari",
+      "desc": "",
+      "s": "1981-06-01",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Venture - Exidy",
+      "desc": "",
+      "s": "1981-06-01",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Defender - Williams ",
+      "desc": "",
+      "s": "1981-06-01",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Stratovox - Taito",
+      "desc": "",
+      "s": "1981-06-01",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Pizza Time Theatre Musical Ferris Wheel",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "0000-00-00"
+    },
+    {
+      "n": "Whac-A-Munch",
+      "desc": "",
+      "s": "0000-00-00",
+      "e": "0000-00-00"
+    }
+  ],
   "sqft": "",
   "latitudeLongitude": [
     "39.07384167",

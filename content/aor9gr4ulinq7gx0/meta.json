@@ -12,6 +12,19 @@
   "stages": [
     {
       "n": "Balcony Stage",
+      "desc": "",
+      "s": "1981-08-00",
+      "e": "1985-00-00"
+    },
+    {
+      "n": "The Beagles (Lounge Theme)",
+      "desc": "",
+      "s": "1981-08-00",
+      "e": "1985-00-00"
+    },
+    {
+      "n": "Dolli Dimples (Cabaret Theme)",
+      "desc": "",
       "s": "1981-08-00",
       "e": "1985-00-00"
     }
@@ -19,7 +32,7 @@
   "franchisees": [
     {
       "n": "The Northwest Company",
-      "s": "1981-00-00",
+      "s": "1981-08-00",
       "e": "1985-00-00"
     }
   ],
@@ -31,12 +44,15 @@
   ],
   "citations": [],
   "contributors": [
-    "Getretrofit"
+    "Getretrofit",
+    "Brendongamez87"
   ],
   "downloadLinks": [],
-  "pageThumbnailFile": "ebf9jz8q0vt7xz5u",
+  "pageThumbnailFile": "0a7v93l8h1d0mbmh",
   "type": "Locations",
   "tags": [
     "Pizza Time Theatre"
-  ]
+  ],
+  "credits": [],
+  "walkarounds": []
 }
