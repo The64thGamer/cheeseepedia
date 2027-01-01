@@ -20,7 +20,20 @@ Even with this setup, the site's SPA 'viewer' is fully modular. Arbitrary viewer
 * **index.html** sets up the basic page before a viewer is loaded.
 * **index.js** handles which viewer will be switched to upon loading a page. New viewers have to be explicitly defined in this file. Viewers are started by their default.js file.
 
-### CEP-JS
+### CEP-Solid
+
+The current viewer for CEP
+
+* **index.jsx** directs the user to which type of page renderer needs to be called, alongside attributing the view count
+* **/src/** has all of the scripts that make up the site's rendering, with Renderers.jsx holding most of the article layouts.
+* **/css/** contains page styling, with main.css having most site features, and extra.css containing legacy styling from cep-js.
+* **/scripts/** contains a script used for generating .json files for the site to use.
+* **/compiled-json/** has the pre-compiled .json files used for linking articles, the search, items from the forums, and other non-article data. It can be deleted and generated fresh by compile.py without issue.
+* **/permanent-json/** has .json files either generated offsite or by compile.py that cannot just be regenerated with a clean compile, as they stack multiple commits worth of information.
+
+### ~~CEP-JS~~
+
+This is a soon to be discontinued viewer for the site,
 
 * **default.js** is the first script accessed in the viewer, which takes over the loading and unloading of various other scripts, alongside dealing with global code to the viewer.
 * **Home.html** contains the content present only on the homepage.
@@ -28,7 +41,7 @@ Even with this setup, the site's SPA 'viewer' is fully modular. Arbitrary viewer
 * **Card.html** contains the div structure used for the large card display of articles.
 * **main.css** has all styling for the viewer.
 * **/js/** contains all javascript files for the pages.
-* **/scripts/** contains scripts used for generating .json files for the site to use.
+* **/scripts/** contains a script used for generating .json files for the site to use.
 * **/compiled-json/** has the pre-compiled .json files used for linking articles, the search, items from the forums, and other non-article data.
 * **/assets/** contains logos, fonts, and other images not inside articles.
 

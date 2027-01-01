@@ -4,7 +4,7 @@ import { createMap, loadPins } from './MapRenderer';
 
 const MAP_TYPES = new Set(['locations', 'cancelled locations']);
 const MNAMES=['','Jan. ','Feb. ','Mar. ','Apr. ','May ','Jun. ','Jul. ','Aug. ','Sep. ','Oct. ','Nov. ','Dec.'];
-const DEFAULT_PINS = ['2zcr9lyoaq2ifmmf', 'bds7nm5tkdgnikq4', 'w4vtcv03ctirl55h'];
+const DEFAULT_PINS = ['2zcr9lyoaq2ifmmf', 'bds7nm5tkdgnikq4', 'w4vtcv03ctirl55h','krf2yql5ew4fhjm1'];
 
 export async function fetchMeta(folderID) {
   if (!folderID) return { type: 'home' };
