@@ -38,7 +38,7 @@ On July 14th the site would begin work on another rework of the editing system, 
 
 ### cep-solid
 
-On September 10th, a new branch of the SPA called 'cep-solid' would begin work, aiming to replace the main site viewer with one written in Solid-JS for a faster way to visually implement new sections across the site. This was done after frustration with adding a set of Steam Forum posts as a new article type on September 5th, and plans were to have further archives of social media posts have an easier way to be created in the site's code due to each requiring a custom layout to display all the quirks of their site's CSS and content. In October the alternative viewer would be advertised on the homepage for testing, with plans to finish by years end.
+On September 10th, a new branch of the SPA called 'cep-solid' would begin work, aiming to replace the main site viewer with one written in Solid-JS for a faster way to visually implement new sections across the site. This was done after frustration with adding a set of Steam Forum posts as a new article type on September 5th, and plans were to have further archives of social media posts have an easier way to be created in the site's code due to each requiring a custom layout to display all the quirks of their site's CSS and content. In October the alternative viewer would be advertised on the homepage for testing, with it being fully integrated by late November.
 
 ### Changes Timeline
 
@@ -180,3 +180,18 @@ Prior to this in 2016, a Google spreadsheet would begin being worked on by CEC M
 Due to the lack of a dedicated forum, little progress being made on the info site, and a sharp decline in the interest of the company's current output, a centralized place for documentation of all historical info wouldn't be anywhere for enthusiastic members to go to. Most info would instead be shared amongst users in group chats and social media, leaving critical pieces scattered amongst the internet and in private discussions.
 Cheese-E-Pedia is now the new centralized place for community members to begin documenting years of info that was held stagnant due to many circumstances, alongside allowing categories for archiving new information previously unexplored. The open nature of the platform should also ensure that any member of the community can contribute to information, getting areas done faster and allowing enthusiasts to write about their niche no matter the outward circumstances of the fandom and its general interest.
 Previous sites and forums however are still great resources for citing sources, reading, and finding topics yet to be detailed on the wiki. It would not be without the previous 20 years of hard work that the current community would be existing and thriving in archived content.
+
+## Other Information Sites
+
+* [cecartarchive.com](http://cecartarchive.com)
+* [pizzatimearchives.miraheze.org](http://pizzatimearchives.miraheze.org)
+* [showbizpizza.com](http://showbizpizza.com)
+* [animatronicvault.miraheze.org](http://animatronicvault.miraheze.org)
+* [cectoken.com](http://cectoken.com)
+* [cectokencollectors.com](http://cectokencollectors.com)
+* [cecuniversity.miraheze.org](http://cecuniversity.miraheze.org)
+* [cecvault.pages.dev](https://cecvault.pages.dev/#home)
+* [chuckepedia.miraheze.org](http://chuckepedia.miraheze.org)
+* [animatronic-programming-games.fandom.com](http://animatronic-programming-games.fandom.com)
+* [chucke.fandom.com](http://chucke.fandom.com)
+* [showbizpizza.fandom.com](http://showbizpizza.fandom.com)

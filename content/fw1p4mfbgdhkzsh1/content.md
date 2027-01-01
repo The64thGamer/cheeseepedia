@@ -8,11 +8,13 @@ Intermission 1
 2. Chuck E. & Friends - 'Do Re Mi'
 3. Chuck E. & Friends - 'What Would We Do Without Christmas?'
 4. Pasqually - 'Loopins-Boopin-Fakin-Doopin-Floppen-Loopen-Funnin's Day'
-5. A Chuck E. Cheese Christmas Clip 1 - 'Partymobile to the Rescue'
-6. Chuck E. & Friends - 'Bubble Bubble Pop!'
-7. KIDZ BOP - 'Gabriela'
-8. A Chuck E. Cheese Christmas Clip 2 - 'A Surprise Party for Santa Claus!'
-9. Chuck E. & Friends - '¡A Divertirnos!'
+5. A Chuck E Cheese Christmas Short Trailer 
+6. A Chuck E. Cheese Christmas Clip 1 - 'Partymobile to the Rescue'
+7. Chuck E. & Friends - 'Bubble Bubble Pop!'
+8. KIDZ BOP - 'Gabriela'
+9. A Chuck E Cheese Christmas Short Trailer
+10. A Chuck E. Cheese Christmas Clip 2 - 'A Surprise Party for Santa Claus!'
+11. Chuck E. & Friends - '¡A Divertirnos!'
 
 Skit 1
 
@@ -25,7 +27,8 @@ Intermission 2
 3. KIDZ BOP - 'Golden'
 4. DJ Munch - 'Let's Have a Party' (Remix)
 5. Helen & Bella - 'You Got This'
-6. A Chuck E. Cheese Christmas Clip 3 - 'Planning Santa's Surprise!'
+6. A Chuck E Cheese Christmas Short Trailer 
+7. A Chuck E. Cheese Christmas Clip 3 - 'Planning Santa's Surprise!'
 
 Skit 2
 

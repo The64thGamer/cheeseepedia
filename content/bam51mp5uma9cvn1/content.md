@@ -15,11 +15,13 @@
 11. A Chuck E. Cheese Christmas Official Trailer
 12. Chuck E. Cheese - Hippoplatypus
 13. KIDZ BOP - Golden
-14. DJ Munch - Let's Have a Party (Remix)
-15. Helen & Bella - You Got This
-16. A Chuck E. Cheese Christmas Clip 3: Planning Santa's Surprise!
-17. Chuck E. & Friends - Chuck E.'s Middle Name
-18. KIDZ BOP - Vois sur ton chemin
+14. A Chuck E Cheese Christmas Short Trailer 
+15. A Chuck E Cheese Christmas Trailer-Is Santa Sick?
+16. DJ Munch - Let's Have a Party (Remix)
+17. Helen & Bella - You Got This
+18. A Chuck E. Cheese Christmas Clip 3: Planning Santa's Surprise!
+19. Chuck E. & Friends - Chuck E.'s Middle Name
+20. KIDZ BOP - Vois sur ton chemin
 
 ## Lives:
 

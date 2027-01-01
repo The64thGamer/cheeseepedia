@@ -108,6 +108,7 @@ FAN_CHANNELS = [
     "@funtownfollies6313",
     "@ItzaRob",
     "@WatootsiJenkins",
+    "@LoganCarreiro",
     "@GallaRM",
     "@animatronicswarehouse",
     "@anthonysadventures1977",
